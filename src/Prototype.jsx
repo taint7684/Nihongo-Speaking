@@ -3,6 +3,8 @@ import CourseScreen from "./components/CourseScreen.jsx";
 import { ProgressScreen, ReflexScreen } from "./components/StudyScreens.jsx";
 import { initializeStudyData } from "./data/studyStore.js";
 
+const P5Screens = React.lazy(() => import("./features/p5/P5Screens.jsx"));
+
 const screens = [
   { id: "today", label: "Hôm nay", icon: "home" },
   { id: "lesson", label: "Bài học", icon: "book" },
@@ -16,9 +18,9 @@ const screenTitles = {
   today: ["Hôm nay", "Bắt đầu bằng một câu tiếng Nhật."],
   lesson: ["Bài học", "Luyện từng bước, nói thành lời."],
   reflex: ["Phản xạ", "Nói câu trả lời, tự đánh giá và lưu lịch ôn offline."],
-  speaking: ["Tự nói", "Nói theo chủ đề, không cần dịch từng câu."],
-  conversation: ["Hội thoại", "Tập tương tác trong tình huống quen thuộc."],
-  progress: ["Tiến bộ", "Nhìn lại nhịp học và bước tiếp theo."],
+  speaking: ["Tự nói", "Bốn level nói theo 50 Reference của lộ trình."],
+  conversation: ["Hội thoại", "Nhập vai theo kịch bản Reference, không dùng AI."],
+  progress: ["Tiến bộ", "Theo dõi lịch ôn P3 và quy trình nói P5."],
 };
 
 function Icon({ name }) {
@@ -50,17 +52,21 @@ function PrototypeBadge() {
 function ScreenHeading({ screen }) {
   const [title, subtitle] = screenTitles[screen];
   const isP3 = screen === "reflex" || screen === "progress";
+  const isP5 = screen === "speaking" || screen === "conversation";
+  const phaseLabel = screen === "progress" ? "P3 + P5" : isP3 ? "P3" : isP5 ? "P5" : screen === "lesson" ? "P2" : "P1";
   return (
     <div className="screen-heading">
       <div>
-        <p className="screen-kicker">NIHONGO SPEAKING · {screen === "lesson" ? "P2" : isP3 ? "P3" : "P1"}</p>
+        <p className="screen-kicker">NIHONGO SPEAKING · {phaseLabel}</p>
         <h1>{title}</h1>
         <p>{subtitle}</p>
       </div>
       {screen === "lesson"
         ? <span className="p2-draft-badge">NỘI DUNG DRAFT</span>
         : isP3
-          ? <span className="p3-phase-badge">LƯU CỤC BỘ</span>
+          ? <span className={screen === "progress" ? "p5-phase-badge" : "p3-phase-badge"}>{screen === "progress" ? "P3 + P5" : "LƯU CỤC BỘ"}</span>
+          : isP5
+            ? <span className="p5-phase-badge">REFERENCE THẬT · DRAFT</span>
           : <PrototypeBadge />}
     </div>
   );
@@ -116,113 +122,15 @@ function TodayScreen({ onStart }) {
   );
 }
 
-function LessonScreen() {
-  return <CourseScreen />;
+function LessonScreen({ lesson, onLessonChange }) {
+  const courseLesson = lesson <= 5 ? lesson : 1;
+  return <CourseScreen lessonNumber={courseLesson} onLessonChange={onLessonChange} />;
 }
 
-function SpeakingScreen() {
-  const [level, setLevel] = useState(1);
-  const levels = [
-    { title: "Tả", prompt: "何がありますか？", meaning: "Có những gì ở đây?" },
-    { title: "Ý kiến", prompt: "どう思いますか？", meaning: "Bạn nghĩ thế nào?" },
-    { title: "Kể chuyện", prompt: "何をしましたか？", meaning: "Chuyện gì đã xảy ra?" },
-    { title: "Dạy lại", prompt: "友だちに説明してください。", meaning: "Hãy giải thích lại cho bạn." },
-  ];
-
-  return (
-    <>
-      <section className="surface-card topic-heading">
-        <div><span className="muted-pill">[MOCK] CHỦ ĐỀ HÔM NAY</span><h2>Một buổi sáng ở quán cà phê</h2></div>
-        <span className="time-pill">Tự nói · 1–2 phút</span>
-      </section>
-      <div className="content-grid speaking-grid">
-        <section className="scene-card" aria-label="Minh họa quán cà phê, nội dung mẫu">
-          <div className="scene-window"><span className="scene-sun" /><span className="scene-cloud" /></div>
-          <div className="scene-shelf"><span className="scene-cup">☕</span><span className="scene-plant">♧</span></div>
-          <span className="scene-caption">[MOCK] Khung cảnh quán cà phê</span>
-        </section>
-        <section className="surface-card level-card">
-          <p className="screen-kicker">CHỌN MỘT CÁCH KỂ</p>
-          <div className="level-tabs" role="tablist" aria-label="Bốn mức mô tả ảnh">
-            {levels.map((item, index) => (
-              <button
-                aria-selected={level === index + 1}
-                className={level === index + 1 ? "level-tab selected" : "level-tab"}
-                key={item.title}
-                onClick={() => setLevel(index + 1)}
-                role="tab"
-                type="button"
-              >
-                <span>0{index + 1}</span>{item.title}
-              </button>
-            ))}
-          </div>
-          <div className="speaking-prompt">
-            <span className="prompt-tag">[MOCK] GỢI Ý TIẾNG NHẬT</span>
-            <p lang="ja">{levels[level - 1].prompt}</p>
-            <small>{levels[level - 1].meaning}</small>
-          </div>
-          <div className="speak-steps">
-            <span className="active">Nghĩ ý</span><i /><span>Nói thành câu</span><i /><span>Thêm chi tiết</span>
-          </div>
-          <a className="button-primary full-button" href="/mic-test">Thử ghi âm trên thiết bị <Icon name="arrow" /></a>
-        </section>
-      </div>
-    </>
-  );
-}
-
-function ConversationScreen() {
-  const [choice, setChoice] = useState("");
-  const choices = [
-    { id: "repeat", text: "もう一度お願いします。", meaning: "Xin nói lại một lần nữa." },
-    { id: "slow", text: "ゆっくりお願いします。", meaning: "Xin nói chậm lại." },
-  ];
-
-  return (
-    <div className="content-grid conversation-grid">
-      <section className="surface-card roleplay-card">
-        <div className="card-heading">
-          <div><p className="screen-kicker">NHẬP VAI · [MOCK]</p><h2>Ở quầy thông tin</h2></div>
-          <span className="type-pill">Kịch bản rẽ nhánh</span>
-        </div>
-        <div className="roleplay-context">
-          <span className="speaker speaker-alt">B</span>
-          <div><small>Nhân viên</small><p lang="ja">すみません、もう一度言ってください。</p><span>Xin lỗi, hãy nói lại lần nữa.</span></div>
-        </div>
-        <p className="choice-label">Bạn sẽ đáp thế nào? <span>[MOCK]</span></p>
-        <div className="choice-list">
-          {choices.map((item) => (
-            <button
-              aria-pressed={choice === item.id}
-              className={choice === item.id ? "choice-button chosen" : "choice-button"}
-              key={item.id}
-              onClick={() => setChoice(item.id)}
-              type="button"
-            >
-              <span lang="ja">{item.text}</span><small>{item.meaning}</small>
-              {choice === item.id && <Icon name="check" />}
-            </button>
-          ))}
-        </div>
-        {choice && <p className="prototype-feedback" role="status">Lựa chọn đã ghi nhận trong prototype. Chưa có AI hoặc chấm điểm.</p>}
-      </section>
-      <aside className="surface-card people-card">
-        <p className="screen-kicker">TỪ TỰ TẬP ĐẾN NGƯỜI THẬT · [MOCK]</p>
-        <h2>Tập an toàn, rồi kết nối.</h2>
-        <ol className="people-ladder">
-          <li className="ladder-current"><span>01</span><div><b>Tự ghi âm</b><small>Luyện một mình trước</small></div><Icon name="check" /></li>
-          <li><span>02</span><div><b>HelloTalk</b><small>Trao đổi ngắn với bạn học</small></div><Icon name="chevron" /></li>
-          <li><span>03</span><div><b>italki</b><small>Luyện hội thoại có hướng dẫn</small></div><Icon name="chevron" /></li>
-        </ol>
-      </aside>
-    </div>
-  );
-}
-
-function renderScreen(screen, setScreen, study) {
+function renderScreen(screen, setScreen, study, p5) {
   switch (screen) {
-    case "lesson": return <LessonScreen />;
+    case "lesson":
+      return <LessonScreen lesson={p5.lesson} onLessonChange={p5.setLesson} />;
     case "reflex": return (
       <ReflexScreen
         initialMode={study.initialMode}
@@ -230,8 +138,18 @@ function renderScreen(screen, setScreen, study) {
         studyReady={study.ready}
       />
     );
-    case "speaking": return <SpeakingScreen />;
-    case "conversation": return <ConversationScreen />;
+    case "speaking":
+    case "conversation":
+      return (
+        <React.Suspense fallback={<p className="p3-inline-status" role="status">Đang tải Reference…</p>}>
+          <P5Screens
+            lesson={p5.lesson}
+            onLessonChange={p5.setLesson}
+            onNavigate={setScreen}
+            screen={screen}
+          />
+        </React.Suspense>
+      );
     case "progress": return (
       <ProgressScreen
         onStartReview={study.startReview}
@@ -249,6 +167,7 @@ export default function Prototype() {
   const [studyReady, setStudyReady] = useState(false);
   const [studyError, setStudyError] = useState("");
   const [initialStudyMode, setInitialStudyMode] = useState("lesson");
+  const [p5Lesson, setP5Lesson] = useState(1);
 
   React.useEffect(() => {
     let cancelled = false;
@@ -267,6 +186,10 @@ export default function Prototype() {
 
   function navigateTo(screen) {
     if (screen === "reflex") setInitialStudyMode("lesson");
+    if (screen === "lesson" && p5Lesson > 5) setP5Lesson(1);
+    if ((screen === "speaking" || screen === "conversation") && p5Lesson < 1) {
+      setP5Lesson(1);
+    }
     setActiveScreen(screen);
     setMenuOpen(false);
   }
@@ -313,8 +236,12 @@ export default function Prototype() {
           <div className="topbar-actions">
             {activeScreen === "lesson"
               ? <span className="p2-draft-badge">P2 · DRAFT</span>
-              : activeScreen === "reflex" || activeScreen === "progress"
+              : activeScreen === "reflex"
                 ? <span className="p3-phase-badge">P3</span>
+                : activeScreen === "progress"
+                  ? <span className="p5-phase-badge">P3 + P5</span>
+                : activeScreen === "speaking" || activeScreen === "conversation"
+                  ? <span className="p5-phase-badge">P5 · REAL REFERENCE</span>
                 : <PrototypeBadge />}
             <OfflineBadge />
             <a className="mic-test-link" href="/mic-test"><Icon name="mic" /><span>Thử micro</span></a>
@@ -327,6 +254,9 @@ export default function Prototype() {
             initialMode: initialStudyMode,
             ready: studyReady,
             startReview,
+          }, {
+            lesson: p5Lesson,
+            setLesson: setP5Lesson,
           })}
         </main>
       </div>

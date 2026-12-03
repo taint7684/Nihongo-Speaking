@@ -3807,3 +3807,462 @@ button.kana-cell:disabled {
     justify-self: start;
   }
 }
+
+.p5-phase-badge {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #e9f0e7;
+  color: #426b4c;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.p5-screen-layout {
+  display: grid;
+  gap: 14px;
+}
+
+.p5-heading-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.p5-heading-card h2 {
+  margin: 0;
+  color: #34523d;
+  font-size: 18px;
+}
+
+.p5-heading-card > div > p:last-child {
+  margin: 7px 0 0;
+  color: #718078;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.p5-lesson-selector {
+  min-width: min(100%, 285px);
+  display: grid;
+  gap: 6px;
+  color: #5e7064;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.p5-lesson-selector select {
+  width: 100%;
+  min-height: 39px;
+  padding: 8px 10px;
+  border: 1px solid #dce3da;
+  border-radius: 9px;
+  background: #fffefa;
+  color: #344b3b;
+  font: inherit;
+}
+
+.p5-lesson-actions {
+  min-width: min(100%, 285px);
+  display: grid;
+  justify-items: stretch;
+  gap: 7px;
+}
+
+.p5-furigana-toggle {
+  justify-self: end;
+  padding: 6px 9px;
+  border: 1px solid #dce3da;
+  border-radius: 8px;
+  background: #fffefa;
+  color: #527255;
+  cursor: pointer;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.p5-furigana-toggle[aria-pressed="false"] {
+  color: #718078;
+}
+
+.p5-workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.p5-workflow-steps li button {
+  width: 100%;
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid #e6e9e3;
+  border-radius: 10px;
+  background: #fffefa;
+  color: #718078;
+  cursor: pointer;
+  text-align: left;
+}
+
+.p5-workflow-steps li.tracked button {
+  border-color: #d3e2d2;
+  background: #f3f7f1;
+}
+
+.p5-step-number {
+  width: 27px;
+  height: 27px;
+  flex: 0 0 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #edf2eb;
+  color: #527255;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.p5-step-copy {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.p5-step-copy b {
+  color: #4b5e51;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.p5-step-copy small {
+  color: #87928a;
+  font-size: 8px;
+}
+
+.p5-scene-card {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 25px;
+  text-align: center;
+}
+
+.p5-scene-illustration {
+  width: min(100%, 260px);
+  max-height: 150px;
+  border: 7px solid #f7f4e8;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #dcebe5, #fffefa);
+  box-shadow: 0 8px 15px #3d665017;
+}
+
+.p5-scene-card > b {
+  color: #34523d;
+  font-size: 15px;
+}
+
+.p5-scene-card > p {
+  max-width: 290px;
+  margin: 0;
+  color: #5e7064;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.p5-level-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.p5-speaking-prompt {
+  flex: 1;
+}
+
+.p5-speaking-prompt .p5-level-task {
+  margin-top: 12px;
+  color: #52685a;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.p5-self-rating-note,
+.p5-safety-note,
+.p5-progress-disclaimer {
+  color: #718078;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.p5-guide-card {
+  display: grid;
+  gap: 7px;
+}
+
+.p5-guide-card h3 {
+  margin: 0 0 3px;
+  color: #34523d;
+  font-size: 15px;
+}
+
+.p5-guide-card p {
+  margin: 0;
+  color: #65756a;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.p5-roleplay-card {
+  min-width: 0;
+}
+
+.p5-roleplay-card h3 {
+  margin: 0;
+  color: #34523d;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 17px;
+}
+
+.p5-roleplay-start,
+.p5-roleplay-finished {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.p5-roleplay-start p,
+.p5-roleplay-finished p {
+  margin: 0;
+  color: #65756a;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.p5-roleplay-turn {
+  margin-top: 17px;
+}
+
+.p5-roleplay-turn .roleplay-context {
+  margin: 12px 0;
+}
+
+.p5-branch-reply,
+.p5-hint {
+  margin: 12px 0;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: #f3f5f2;
+}
+
+.p5-branch-reply > span,
+.p5-hint > span {
+  color: #718078;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.p5-branch-reply p,
+.p5-hint p {
+  margin: 6px 0 0;
+  color: #34523d;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.p5-hint {
+  border: 1px solid #e6e1ce;
+  background: #faf8f0;
+}
+
+.p5-roleplay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 13px;
+}
+
+.p5-branch-choices {
+  display: grid;
+  gap: 8px;
+}
+
+.p5-branch-choices > p {
+  margin: 0;
+  color: #65756a;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.p5-branch-choices .choice-button {
+  min-height: 54px;
+}
+
+.p5-branch-choices .choice-button small {
+  color: #4b5e51;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 11px;
+}
+
+.p5-complete-status {
+  margin: 11px 0 0;
+  color: #3c7149;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.p5-people-card {
+  align-self: start;
+}
+
+.p5-people-card h2 {
+  margin: 0;
+  color: #314c3b;
+  font-size: 17px;
+}
+
+.p5-people-ladder li {
+  min-height: 73px;
+}
+
+.p5-people-ladder li > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.p5-people-ladder b,
+.p5-people-ladder small {
+  display: block;
+}
+
+.p5-people-ladder b {
+  color: #4b5e51;
+  font-size: 10px;
+}
+
+.p5-people-ladder small {
+  margin-top: 4px;
+  color: #87928a;
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.p5-people-ladder a {
+  flex: 0 0 auto;
+  color: #477151;
+  font-size: 9px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.p5-people-ladder a:hover {
+  text-decoration: underline;
+}
+
+.p5-progress-card {
+  padding: 23px;
+}
+
+.p5-progress-list {
+  display: grid;
+  max-height: 490px;
+  margin-top: 9px;
+  overflow: auto;
+}
+
+.p5-progress-row {
+  min-height: 61px;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid #eff1ed;
+}
+
+.p5-progress-row:last-child {
+  border-bottom: 0;
+}
+
+.p5-progress-row > div {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.p5-progress-row b {
+  color: #4b5e51;
+  font-size: 9px;
+}
+
+.p5-progress-row small {
+  color: #87928a;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.p5-progress-disclaimer {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 900px) {
+  .p5-workflow-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .p5-heading-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .p5-lesson-selector {
+    min-width: 0;
+  }
+
+  .p5-workflow-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .p5-roleplay-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .p5-progress-card {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 370px) {
+  .p5-progress-row {
+    grid-template-columns: 31px minmax(0, 1fr);
+    gap: 7px;
+    padding: 8px 0;
+  }
+
+  .p5-progress-row .p3-status-pill {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .p5-people-ladder li {
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
+  .p5-people-ladder a {
+    margin-left: 42px;
+  }
+}

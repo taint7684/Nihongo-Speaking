@@ -213,15 +213,17 @@ function ShadowingPanel({ reference, lessonSentences }) {
   );
 }
 
-export default function CourseScreen() {
-  const [selectedLesson, setSelectedLesson] = useState(1);
+export default function CourseScreen({ lessonNumber, onLessonChange }) {
+  const [localSelectedLesson, setLocalSelectedLesson] = useState(1);
+  const selectedLesson = lessonNumber ?? localSelectedLesson;
   const [activeTab, setActiveTab] = useState("sentences");
   const lesson = lessonCatalog.find((item) => item.lesson === selectedLesson) ?? lessonCatalog[0];
   const lessonSentences = sentences.filter((sentence) => sentence.lesson === selectedLesson);
   const reference = references.find((item) => item.lesson === selectedLesson);
 
   function chooseLesson(lessonNumber) {
-    setSelectedLesson(lessonNumber);
+    if (onLessonChange) onLessonChange(lessonNumber);
+    else setLocalSelectedLesson(lessonNumber);
     setActiveTab(lessonNumber === 0 ? "sounds" : "sentences");
   }
 

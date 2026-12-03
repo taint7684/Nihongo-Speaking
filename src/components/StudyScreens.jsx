@@ -10,6 +10,11 @@ import {
 
 const sentenceById = new Map(sentences.map((sentence) => [sentence.id, sentence]));
 const SyncPanel = lazy(() => import("./SyncPanel.jsx"));
+const P5ProgressPanel = lazy(() =>
+  import("../features/p5/P5Screens.jsx").then((module) => ({
+    default: module.P5ProgressPanel,
+  })),
+);
 
 const ratings = [
   { value: Rating.Again, label: "Chưa nhớ", detail: "Cần học lại" },
@@ -380,6 +385,9 @@ export function ProgressScreen({ studyReady, studyError, onStartReview }) {
           </ul>
         </section>
       )}
+      <Suspense fallback={<p className="p3-inline-status" role="status">Đang tải tiến độ P5…</p>}>
+        <P5ProgressPanel />
+      </Suspense>
       <Suspense fallback={<p className="p3-inline-status" role="status">Đang tải phần đồng bộ…</p>}>
         <SyncPanel />
       </Suspense>

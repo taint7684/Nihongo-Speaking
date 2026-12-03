@@ -1,0 +1,2011 @@
+{
+  "handover": {
+    "grammar_scope": null,
+    "created_docs_or_data_files": [],
+    "notes": [
+      "Chưa tạo data/grammar-scope.json. Chưa ghi file vào repo.",
+      "Bài 1 là bản sửa lần 2 đã gửi riêng. Bài 2–50 là bản nháp bàn giao từ nội dung đã soạn trong chat, chưa rà theo grammar-scope.json và chưa nộp lô 1–5 để duyệt."
+    ]
+  },
+  "references": [
+    {
+      "id": "REF-L01",
+      "lesson": 1,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "初めまして",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "初めまして。リンです。ハノイ大学の学生です。ベトナム人です。",
+          "furigana": "はじめまして。リンです。ハノイだいがくの がくせいです。ベトナムじんです。",
+          "vi": "Rất vui được gặp bạn. Tôi là Linh. Tôi là sinh viên Trường Đại học Hà Nội. Tôi là người Việt Nam."
+        },
+        {
+          "speaker": "B",
+          "ja": "初めまして。マイです。私もベトナム人です。",
+          "furigana": "はじめまして。マイです。わたしも ベトナムじんです。",
+          "vi": "Rất vui được gặp bạn. Tôi là Mai. Tôi cũng là người Việt Nam."
+        },
+        {
+          "speaker": "A",
+          "ja": "マイさんも学生ですか。",
+          "furigana": "マイさんも がくせいですか。",
+          "vi": "Mai cũng là sinh viên à?"
+        },
+        {
+          "speaker": "B",
+          "ja": "いいえ、学生じゃありません。会社員です。どうぞよろしくお願いします。",
+          "furigana": "いいえ、がくせいじゃ ありません。かいしゃいんです。どうぞ よろしく おねがいします。",
+          "vi": "Không, tôi là nhân viên công ty. Rất mong được làm quen với bạn."
+        },
+        {
+          "speaker": "A",
+          "ja": "こちらこそ、よろしくお願いします。",
+          "furigana": "こちらこそ、よろしく おねがいします。",
+          "vi": "Tôi cũng rất mong được làm quen với bạn."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Giới thiệu tên, quốc tịch và nghề nghiệp với ベトナムじん (người Việt Nam), がくせい (sinh viên) và かいしゃいん (nhân viên công ty). Dùng NのN để nói mình thuộc trường hoặc tổ chức nào, như ハノイだいがくの がくせい. Dùng も khi nói hoặc hỏi về điểm chung, ですか để đặt câu hỏi và じゃありません để phủ định.",
+        "how_to_communicate": "Chào bằng はじめまして → nói tên, trường hoặc nghề nghiệp và quốc tịch → hỏi lại bằng マイさんも がくせいですか → kết lời giới thiệu bằng どうぞ よろしく おねがいします. Khi người kia nói câu này trước, có thể đáp こちらこそ、よろしく おねがいします。",
+        "tips": "Thêm さん sau tên người đối diện khi gọi lịch sự và nói tên mình trực tiếp khi tự giới thiệu. Nói chậm ở phần tên và tên trường để người nghe dễ nắm."
+      },
+      "target_grammar": ["Nです", "NのN", "Nも", "～ですか", "Nじゃありません"],
+      "review_status": "draft",
+      "version": 2
+    },
+    {
+      "id": "REF-L02",
+      "lesson": 2,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "手帳とボールペン",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "それは手帳ですか、ノートですか。",
+          "furigana": "それは てちょうですか、ノートですか。",
+          "vi": "Đó là sổ tay hay vở vậy?"
+        },
+        {
+          "speaker": "B",
+          "ja": "手帳です。アンさんのです。",
+          "furigana": "てちょうです。アンさんのです。",
+          "vi": "Là sổ tay của An."
+        },
+        {
+          "speaker": "A",
+          "ja": "このボールペンもアンさんのですか。",
+          "furigana": "この ボールペンも アンさんのですか。",
+          "vi": "Chiếc bút bi này cũng của An à?"
+        },
+        {
+          "speaker": "B",
+          "ja": "いいえ、それは私のです。",
+          "furigana": "いいえ、それは わたしのです。",
+          "vi": "Không, cái đó là của tôi."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Hỏi về đồ cá nhân như てちょう, ノート, ボールペン. Dùng これ・それ・あれ để chỉ đồ vật và の để nói đồ của ai.",
+        "how_to_communicate": "Chỉ vật cần hỏi → hỏi tên bằng それは てちょうですか、ノートですか → xác nhận chủ đồ bằng アンさんのですか。",
+        "tips": "Chọn これ khi vật gần mình và それ khi vật gần người nghe. Với この, hãy nói thêm tên vật, như この ボールペン."
+      },
+      "target_grammar": [
+        "これ／それ／あれ",
+        "この＋N",
+        "Aですか、Bですか",
+        "Nのです"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L03",
+      "lesson": 3,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "デパート",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "ネクタイの売り場は何階ですか。",
+          "furigana": "ネクタイの うりばは なんがいですか。",
+          "vi": "Quầy cà vạt ở tầng mấy ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "四階です。エレベーターはあちらです。",
+          "furigana": "よんかいです。エレベーターは あちらです。",
+          "vi": "Ở tầng 4 ạ. Thang máy ở phía kia."
+        },
+        {
+          "speaker": "A",
+          "ja": "このネクタイはいくらですか。",
+          "furigana": "この ネクタイは いくらですか。",
+          "vi": "Chiếc cà vạt này giá bao nhiêu ạ?"
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Tìm quầy hàng với うりば, なんがい, あちら và hỏi giá với いくら.",
+        "how_to_communicate": "Hỏi tầng bằng ～は なんがいですか → nghe số tầng và hướng đi → chỉ món đã chọn rồi hỏi この ネクタイは いくらですか。",
+        "tips": "Đọc 四階 là よんかい. Khi nghe số tầng chưa rõ, nhắc lại số tầng kèm ですか để xác nhận."
+      },
+      "target_grammar": ["Nは何階ですか", "Nはあちらです", "Nはいくらですか"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L04",
+      "lesson": 4,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "図書館の時間",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "図書館は土曜日も午前九時からですか。",
+          "furigana": "としょかんは どようびも ごぜん くじからですか。",
+          "vi": "Thứ Bảy thư viện cũng mở từ 9 giờ sáng ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "土曜日は午前十時からです。",
+          "furigana": "どようびは ごぜん じゅうじからです。",
+          "vi": "Thứ Bảy mở từ 10 giờ sáng ạ."
+        },
+        {
+          "speaker": "A",
+          "ja": "何時までですか。",
+          "furigana": "なんじまでですか。",
+          "vi": "Đến mấy giờ ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "午後四時までです。",
+          "furigana": "ごご よじまでです。",
+          "vi": "Đến 4 giờ chiều ạ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Hỏi giờ mở cửa với としょかん, ごぜん, ごご, なんじ. Dùng から cho giờ bắt đầu và まで cho giờ kết thúc.",
+        "how_to_communicate": "Nêu ngày định đến → hỏi giờ mở cửa bằng ～は なんじからですか → hỏi tiếp なんじまでですか。",
+        "tips": "Đọc 九時 là くじ và 四時 là よじ. Khi nhắc lại giờ, giữ ごぜん hoặc ごご để người nghe biết rõ buổi."
+      },
+      "target_grammar": ["時刻＋から", "時刻＋まで", "曜日＋も"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L05",
+      "lesson": 5,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "土曜日、京都へ",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "土曜日、どこへ行きますか。",
+          "furigana": "どようび、どこへ いきますか。",
+          "vi": "Thứ Bảy bạn đi đâu?"
+        },
+        {
+          "speaker": "B",
+          "ja": "友達と京都へ行きます。",
+          "furigana": "ともだちと きょうとへ いきます。",
+          "vi": "Tôi đi Kyoto với một người bạn."
+        },
+        {
+          "speaker": "A",
+          "ja": "新幹線で行きますか。",
+          "furigana": "しんかんせんで いきますか。",
+          "vi": "Bạn đi bằng tàu Shinkansen à?"
+        },
+        {
+          "speaker": "B",
+          "ja": "いいえ、バスで行きます。日曜日に帰ります。",
+          "furigana": "いいえ、バスで いきます。にちようびに かえります。",
+          "vi": "Không, tôi đi bằng xe buýt. Chủ nhật tôi về."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói điểm đến, phương tiện, người đi cùng và ngày về với いきます, かえります, バス, ともだち.",
+        "how_to_communicate": "Hỏi どこへ いきますか → hỏi phương tiện, chẳng hạn しんかんせんで いきますか → nói ngày về bằng にちようびに かえります。",
+        "tips": "Trợ từ へ đọc là え. Dùng と khi đi cùng người khác và で khi nêu phương tiện."
+      },
+      "target_grammar": [
+        "場所＋へ行きます",
+        "乗り物＋で",
+        "人＋と",
+        "曜日＋に"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L06",
+      "lesson": 6,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "明日の昼ごはん",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "明日、一緒に昼ごはんを食べませんか。",
+          "furigana": "あした、いっしょに ひるごはんを たべませんか。",
+          "vi": "Mai mình ăn trưa cùng nhau nhé?"
+        },
+        {
+          "speaker": "B",
+          "ja": "いいですね。どこで食べますか。",
+          "furigana": "いいですね。どこで たべますか。",
+          "vi": "Hay đấy. Mình ăn ở đâu?"
+        },
+        {
+          "speaker": "A",
+          "ja": "駅のレストランで食べましょう。",
+          "furigana": "えきの レストランで たべましょう。",
+          "vi": "Mình ăn ở nhà hàng tại ga nhé."
+        },
+        {
+          "speaker": "B",
+          "ja": "はい。十二時に駅で会いましょう。",
+          "furigana": "はい。じゅうにじに えきで あいましょう。",
+          "vi": "Được. Mình gặp nhau ở ga lúc 12 giờ nhé."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Rủ đi ăn và hẹn chỗ gặp với ひるごはん, たべます, あいます. Dùng を cho đối tượng và で cho nơi diễn ra hành động.",
+        "how_to_communicate": "Mời bằng いっしょに ひるごはんを たべませんか → hỏi どこで たべますか → chốt giờ và nơi gặp bằng ～ましょう。",
+        "tips": "Nêu hoạt động cụ thể ngay trong lời mời. Khi chốt lịch, nói cả giờ và địa điểm để người nghe dễ xác nhận."
+      },
+      "target_grammar": ["NをVます", "場所＋でVます", "Vませんか", "Vましょう"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L07",
+      "lesson": 7,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "誕生日のプレゼント",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "昨日、母に花をあげました。",
+          "furigana": "きのう、ははに はなを あげました。",
+          "vi": "Hôm qua tôi tặng hoa cho mẹ."
+        },
+        {
+          "speaker": "A",
+          "ja": "友達に誕生日のカードをもらいました。",
+          "furigana": "ともだちに たんじょうびの カードを もらいました。",
+          "vi": "Tôi nhận được thiệp sinh nhật từ một người bạn."
+        },
+        {
+          "speaker": "B",
+          "ja": "お母さんにもう写真を送りましたか。",
+          "furigana": "おかあさんに もう しゃしんを おくりましたか。",
+          "vi": "Bạn đã gửi ảnh cho mẹ chưa?"
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Kể chuyện tặng, nhận và gửi đồ với はな, カード, しゃしん, あげます, もらいます, おくります.",
+        "how_to_communicate": "Khi kể việc tặng quà, nêu người nhận rồi món quà → khi kể việc nhận quà, nêu người tặng rồi món quà → hỏi việc đã làm chưa bằng もう しゃしんを おくりましたか。",
+        "tips": "Dùng はは khi nói với người khác về mẹ mình và おかあさん khi nói về mẹ của họ. Với あげます, người trước に nhận quà, còn với もらいます, người đó cho quà."
+      },
+      "target_grammar": [
+        "人にNをあげます",
+        "人にNをもらいます",
+        "もうVましたか"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L08",
+      "lesson": 8,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "町と食べ物",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "神戸はどんな町ですか。",
+          "furigana": "こうべは どんな まちですか。",
+          "vi": "Kobe là thành phố như thế nào?"
+        },
+        {
+          "speaker": "B",
+          "ja": "きれいな町です。そして、にぎやかです。",
+          "furigana": "きれいな まちです。そして、にぎやかです。",
+          "vi": "Đó là một thành phố đẹp và nhộn nhịp."
+        },
+        {
+          "speaker": "B",
+          "ja": "食べ物は高くないです。とてもおいしいです。",
+          "furigana": "たべものは たかくないです。とても おいしいです。",
+          "vi": "Đồ ăn không đắt. Rất ngon."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Miêu tả thành phố và đồ ăn với きれい, にぎやか, たかい, おいしい. Luyện tính từ đứng trước danh từ và dạng phủ định.",
+        "how_to_communicate": "Hỏi どんな まちですか → trả lời bằng một đặc điểm như きれいな まちです → bổ sung một nhận xét cụ thể về đồ ăn.",
+        "tips": "Luyện theo cặp きれいです và きれいな まち. Với たかい, đổi い thành くない để nói không đắt."
+      },
+      "target_grammar": [
+        "どんなN",
+        "ナ形容詞＋な＋N",
+        "イ形容詞＋くないです",
+        "とても＋形容詞"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L09",
+      "lesson": 9,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "日曜日のコンサート",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "アンさんはクラシックが好きですか。",
+          "furigana": "アンさんは クラシックが すきですか。",
+          "vi": "An có thích nhạc cổ điển không?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい、とても好きです。",
+          "furigana": "はい、とても すきです。",
+          "vi": "Có, tôi rất thích."
+        },
+        {
+          "speaker": "A",
+          "ja": "日曜日、一緒にコンサートへ行きませんか。",
+          "furigana": "にちようび、いっしょに コンサートへ いきませんか。",
+          "vi": "Chủ nhật mình đi nghe hòa nhạc cùng nhau nhé?"
+        },
+        {
+          "speaker": "B",
+          "ja": "すみません。日曜日はちょっと……。約束がありますから。",
+          "furigana": "すみません。にちようびは ちょっと……。やくそくが ありますから。",
+          "vi": "Xin lỗi, Chủ nhật thì hơi khó… Tôi có hẹn rồi."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Hỏi sở thích và nêu lý do với クラシック, コンサート, すき, やくそく. Dùng が với すきです và あります.",
+        "how_to_communicate": "Hỏi người kia có thích hoạt động đó không → mời bằng ～ませんか → nếu bận, nói にちようびは ちょっと…… rồi nêu lý do bằng ～から。",
+        "tips": "Ngắt nhẹ sau ちょっと khi từ chối. Nếu đã rõ lời mời nào đang được nói tới, một câu lý do ngắn thường đủ."
+      },
+      "target_grammar": ["Nが好きです", "Nがあります", "理由＋から"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L10",
+      "lesson": 10,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "事務所の人と物",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "コピー機は事務所の奥にあります。",
+          "furigana": "コピーきは じむしょの おくに あります。",
+          "vi": "Máy photocopy ở phía trong cùng của văn phòng."
+        },
+        {
+          "speaker": "A",
+          "ja": "受付の前にアンさんがいます。",
+          "furigana": "うけつけの まえに アンさんが います。",
+          "vi": "An đang ở trước quầy lễ tân."
+        },
+        {
+          "speaker": "A",
+          "ja": "机の上に手帳や鉛筆があります。",
+          "furigana": "つくえの うえに てちょうや えんぴつが あります。",
+          "vi": "Trên bàn có sổ tay, bút chì và vài thứ khác."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Chỉ chỗ với おく, まえ, うえ và các mốc như じむしょ, うけつけ, つくえ. Dùng あります cho vật và います cho người hoặc động vật.",
+        "how_to_communicate": "Khi chỉ vị trí một vật đã biết, nói tên vật trước → nêu mốc và vị trí như じむしょの おくに → dùng が khi giới thiệu ai hoặc vật gì có ở nơi đó.",
+        "tips": "Nói mốc trước rồi mới nói vị trí, như うけつけの まえ. Dùng や khi chỉ kể vài món tiêu biểu."
+      },
+      "target_grammar": [
+        "物は場所にあります",
+        "場所に人がいます",
+        "場所に物があります",
+        "NやN"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L11",
+      "lesson": 11,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "買い物と勉強",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "りんごを三つと卵を六つ買いました。",
+          "furigana": "りんごを みっつと たまごを むっつ かいました。",
+          "vi": "Tôi đã mua ba quả táo và sáu quả trứng."
+        },
+        {
+          "speaker": "A",
+          "ja": "切手を四枚ください。",
+          "furigana": "きってを よんまい ください。",
+          "vi": "Cho tôi bốn con tem ạ."
+        },
+        {
+          "speaker": "A",
+          "ja": "一週間に三回、日本語を勉強します。",
+          "furigana": "いっしゅうかんに さんかい、にほんごを べんきょうします。",
+          "vi": "Tôi học tiếng Nhật ba lần một tuần."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Đếm đồ bằng みっつ, むっつ và ～まい. Nói tần suất bằng khoảng thời gian cộng số lần.",
+        "how_to_communicate": "Nêu món trước rồi thêm số lượng khi mua, như きってを よんまい ください → khi nói lịch học, nêu khoảng thời gian trước, như いっしゅうかんに さんかい。",
+        "tips": "Dùng ～まい cho đồ dẹt như tem. Luyện đọc liền cụm số lượng để nghe rõ âm ngắt trong みっつ và むっつ."
+      },
+      "target_grammar": ["Nを数量詞V", "数量詞＋ください", "期間に～回"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L12",
+      "lesson": 12,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "天気と季節",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "昨日の朝は寒かったです。",
+          "furigana": "きのうの あさは さむかったです。",
+          "vi": "Sáng hôm qua trời lạnh."
+        },
+        {
+          "speaker": "A",
+          "ja": "今日は昨日より暖かいです。",
+          "furigana": "きょうは きのうより あたたかいです。",
+          "vi": "Hôm nay ấm hơn hôm qua."
+        },
+        {
+          "speaker": "A",
+          "ja": "季節の中で春がいちばん好きです。",
+          "furigana": "きせつの なかで はるが いちばん すきです。",
+          "vi": "Trong các mùa, tôi thích mùa xuân nhất."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói về thời tiết và mùa với さむい, あたたかい, はる, きせつ. Luyện tính từ quá khứ, so sánh với より và chọn mức cao nhất với いちばん.",
+        "how_to_communicate": "Nêu thời điểm đã qua và nhận xét → đặt mốc so sánh sau より → nêu nhóm trước khi chọn thứ mình thích nhất.",
+        "tips": "Trong きのうより あたたかい, hôm qua là mốc so sánh. Luyện cặp さむいです và さむかったです theo hai mốc hôm nay, hôm qua."
+      },
+      "target_grammar": [
+        "イ形容詞＋かったです",
+        "AはBより～",
+        "範囲でNがいちばん～"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L13",
+      "lesson": 13,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "買い物と週末",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "新しいかばんが欲しいです。",
+          "furigana": "あたらしい かばんが ほしいです。",
+          "vi": "Tôi muốn có một chiếc túi mới."
+        },
+        {
+          "speaker": "A",
+          "ja": "週末は家族と映画を見たいです。",
+          "furigana": "しゅうまつは かぞくと えいがを みたいです。",
+          "vi": "Cuối tuần tôi muốn xem phim cùng gia đình."
+        },
+        {
+          "speaker": "A",
+          "ja": "午後、デパートへ靴を買いに行きます。",
+          "furigana": "ごご、デパートへ くつを かいに いきます。",
+          "vi": "Buổi chiều tôi đi cửa hàng bách hóa mua giày."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói về đồ mình muốn có, việc mình muốn làm và mục đích đi đâu với ほしい, ～たい và ～に いきます.",
+        "how_to_communicate": "Nêu vật mong muốn bằng ～が ほしいです → nói việc muốn làm như えいがを みたいです → khi đã có kế hoạch, nêu nơi đến và việc sẽ làm ở đó.",
+        "tips": "Tạo みたい từ みます bằng cách bỏ ます rồi thêm たい. Trong かいに いきます, かい cho biết mục đích chuyến đi."
+      },
+      "target_grammar": ["Nが欲しいです", "Vたいです", "Vます語幹＋に行きます"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L14",
+      "lesson": 14,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "荷物とタクシー",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "すみません。この荷物を持ってください。",
+          "furigana": "すみません。この にもつを もって ください。",
+          "vi": "Xin nhờ anh/chị cầm hành lý này giúp tôi."
+        },
+        {
+          "speaker": "B",
+          "ja": "そのかばんも持ちましょうか。",
+          "furigana": "その かばんも もちましょうか。",
+          "vi": "Tôi cầm giúp chiếc túi đó luôn nhé?"
+        },
+        {
+          "speaker": "A",
+          "ja": "友達は駅の前でタクシーを待っています。",
+          "furigana": "ともだちは えきの まえで タクシーを まって います。",
+          "vi": "Bạn tôi đang đợi taxi trước ga."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nhờ giúp, đề nghị giúp và nói việc đang diễn ra với にもつ, もちます, まちます.",
+        "how_to_communicate": "Mở lời bằng すみません rồi nhờ bằng もって ください → nếu chủ động giúp, hỏi もちましょうか → dùng まって います khi báo người kia đang đợi.",
+        "tips": "Luyện cặp もちます → もって và まちます → まって. Khi nhờ cầm đồ, chỉ rõ món bằng この hoặc その."
+      },
+      "target_grammar": ["Vてください", "Vましょうか", "Vています"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L15",
+      "lesson": 15,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "美術館で写真",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "すみません。ここで写真を撮ってもいいですか。",
+          "furigana": "すみません。ここで しゃしんを とっても いいですか。",
+          "vi": "Xin hỏi, tôi chụp ảnh ở đây được không ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "ここでは撮ってはいけません。",
+          "furigana": "ここでは とっては いけません。",
+          "vi": "Ở đây không được chụp ạ."
+        },
+        {
+          "speaker": "A",
+          "ja": "美術館の前では撮ってもいいですか。",
+          "furigana": "びじゅつかんの まえでは とっても いいですか。",
+          "vi": "Tôi chụp trước bảo tàng mỹ thuật được không ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい、いいですよ。",
+          "furigana": "はい、いいですよ。",
+          "vi": "Vâng, được ạ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Xin phép và hiểu nội quy với しゃしんを とります, びじゅつかん, ここ. Phân biệt ～ても いいですか và ～ては いけません.",
+        "how_to_communicate": "Nêu nơi và hành động cần xin phép → nghe câu trả lời → nếu cần, hỏi lại về một vị trí cụ thể khác.",
+        "tips": "Hỏi trước khi chụp. Chú ý phần chỉ nơi trong câu trả lời để biết quy định áp dụng ở đâu."
+      },
+      "target_grammar": ["Vてもいいですか", "Vてはいけません", "場所では"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L16",
+      "lesson": 16,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "朝から大学へ",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "朝ごはんを食べて、歯を磨いて、うちを出ます。",
+          "furigana": "あさごはんを たべて、はを みがいて、うちを でます。",
+          "vi": "Tôi ăn sáng, đánh răng rồi ra khỏi nhà."
+        },
+        {
+          "speaker": "A",
+          "ja": "駅で友達に会ってから、大学へ行きます。",
+          "furigana": "えきで ともだちに あってから、だいがくへ いきます。",
+          "vi": "Sau khi gặp bạn ở ga, tôi đến trường đại học."
+        },
+        {
+          "speaker": "A",
+          "ja": "大学の図書館は静かで、明るいです。",
+          "furigana": "だいがくの としょかんは しずかで、あかるいです。",
+          "vi": "Thư viện trường đại học yên tĩnh và sáng sủa."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nối hoạt động với thể て, đánh dấu việc xảy ra trước bằng ～てから và nối hai đặc điểm bằng で sau tính từ nhóm な.",
+        "how_to_communicate": "Kể các việc buổi sáng theo thứ tự → dùng あってから nếu muốn nói rõ gặp bạn xong mới đi → thêm nhận xét về nơi đến.",
+        "tips": "Đặt dạng lịch sự ở động từ cuối chuỗi. Với しずか, dùng しずかで để nối sang đặc điểm tiếp theo."
+      },
+      "target_grammar": ["Vて、Vて、Vます", "Vてから", "ナ形容詞＋で"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L17",
+      "lesson": 17,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "風邪と薬",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "熱があります。明日、会社へ行ってもいいですか。",
+          "furigana": "ねつが あります。あした、かいしゃへ いっても いいですか。",
+          "vi": "Tôi bị sốt. Ngày mai tôi đi làm được không ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "明日は会社へ行かないでください。",
+          "furigana": "あしたは かいしゃへ いかないで ください。",
+          "vi": "Ngày mai anh/chị đừng đến công ty."
+        },
+        {
+          "speaker": "A",
+          "ja": "薬を飲まなければなりませんか。",
+          "furigana": "くすりを のまなければ なりませんか。",
+          "vi": "Tôi có phải uống thuốc không ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい。明日は病院へ来なくてもいいです。",
+          "furigana": "はい。あしたは びょういんへ こなくても いいです。",
+          "vi": "Có. Ngày mai anh/chị không cần đến bệnh viện."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Mô tả triệu chứng và xác nhận hướng dẫn với ねつ, くすり, びょういん. Dùng thể ない để diễn đạt đừng, phải và không cần.",
+        "how_to_communicate": "Nói triệu chứng bằng ねつが あります → hỏi việc nào bắt buộc bằng ～なければ なりませんか → nghe xem việc nào không cần làm.",
+        "tips": "Luyện riêng いきます → いかない và きます → こない. Để ý phần cuối câu để phân biệt yêu cầu tránh làm với việc được phép bỏ qua."
+      },
+      "target_grammar": [
+        "Vないでください",
+        "Vなければなりません",
+        "Vなくてもいいです"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L18",
+      "lesson": 18,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "趣味と夜の時間",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "趣味は山の写真を撮ることです。",
+          "furigana": "しゅみは やまの しゃしんを とる ことです。",
+          "vi": "Sở thích của tôi là chụp ảnh núi."
+        },
+        {
+          "speaker": "A",
+          "ja": "妹はギターを弾くことができます。",
+          "furigana": "いもうとは ギターを ひく ことが できます。",
+          "vi": "Em gái tôi biết chơi đàn ghi-ta."
+        },
+        {
+          "speaker": "A",
+          "ja": "寝る前に、日記を書きます。",
+          "furigana": "ねる まえに、にっきを かきます。",
+          "vi": "Trước khi ngủ, tôi viết nhật ký."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng thể từ điển với こと để nói sở thích và khả năng, với まえに để nói việc làm trước một mốc.",
+        "how_to_communicate": "Giới thiệu sở thích bằng しゅみは ～ことです → chia sẻ khả năng bằng ～ことが できます → thêm thời điểm bằng ねる まえに。",
+        "tips": "Giữ thể từ điển ngay trước こと và まえに. Nhớ cả cụm ギターを ひく để luyện động từ cùng đối tượng."
+      },
+      "target_grammar": [
+        "趣味はV辞書形＋ことです",
+        "V辞書形＋ことができます",
+        "V辞書形＋前に"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L19",
+      "lesson": 19,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "北海道と休みの日",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "北海道で馬に乗ったことがあります。",
+          "furigana": "ほっかいどうで うまに のった ことが あります。",
+          "vi": "Tôi từng cưỡi ngựa ở Hokkaido."
+        },
+        {
+          "speaker": "A",
+          "ja": "休みの日は掃除したり、映画を見たりします。",
+          "furigana": "やすみの ひは そうじしたり、えいがを みたり します。",
+          "vi": "Ngày nghỉ tôi làm những việc như dọn dẹp và xem phim."
+        },
+        {
+          "speaker": "A",
+          "ja": "最近、朝の電車がすいています。仕事が少し楽になりました。",
+          "furigana": "さいきん、あさの でんしゃが すいて います。しごとが すこし らくに なりました。",
+          "vi": "Gần đây tàu buổi sáng khá vắng. Công việc cũng đã nhẹ nhàng hơn một chút."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói trải nghiệm với ～た ことが あります, kể ví dụ hoạt động với ～たり và diễn đạt thay đổi với ～に なります.",
+        "how_to_communicate": "Kể một việc từng làm như うまに のった ことが あります → nêu vài hoạt động ngày nghỉ → nói điều đã thay đổi bằng らくに なりました。",
+        "tips": "Dùng mẫu trải nghiệm khi muốn nói mình đã từng làm việc đó. Dùng たり khi chỉ đưa ra vài hoạt động tiêu biểu."
+      },
+      "target_grammar": [
+        "Vたことがあります",
+        "Vたり、Vたりします",
+        "ナ形容詞＋になります"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L20",
+      "lesson": 20,
+      "level": "N5",
+      "ref_type": "dialogue",
+      "situation_ja": "友達と日曜日の話",
+      "register": "casual",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "日曜日、暇？",
+          "furigana": "にちようび、ひま？",
+          "vi": "Chủ nhật cậu rảnh không?"
+        },
+        {
+          "speaker": "B",
+          "ja": "うん、暇。映画、見ない？",
+          "furigana": "うん、ひま。えいが、みない？",
+          "vi": "Ừ, rảnh. Xem phim không?"
+        },
+        {
+          "speaker": "A",
+          "ja": "いいね。何時に会う？",
+          "furigana": "いいね。なんじに あう？",
+          "vi": "Hay đấy. Mấy giờ gặp?"
+        },
+        {
+          "speaker": "B",
+          "ja": "二時に駅で会おう。",
+          "furigana": "にじに えきで あおう。",
+          "vi": "Hai giờ gặp ở ga nhé."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Trò chuyện thân mật với bạn bè bằng câu hỏi ngắn, うん và thể thường. Luyện các cụm ひま？, みない？ và なんじに あう？",
+        "how_to_communicate": "Hỏi người kia có rảnh không → rủ xem phim bằng えいが、みない？ → chốt giờ và nơi gặp.",
+        "tips": "Dùng lối nói thân mật khi hai bên đã quen và thường nói như vậy. Lên giọng nhẹ ở cuối câu hỏi ngắn."
+      },
+      "target_grammar": ["普通体の会話", "Vない？", "疑問詞＋普通形"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L21",
+      "lesson": 21,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "試合の話",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "明日の試合はおもしろいと思います。",
+          "furigana": "あしたの しあいは おもしろいと おもいます。",
+          "vi": "Tôi nghĩ trận đấu ngày mai sẽ thú vị."
+        },
+        {
+          "speaker": "A",
+          "ja": "アンさんは「うちで見ます」と言いました。",
+          "furigana": "アンさんは「うちで みます」と いいました。",
+          "vi": "An nói: “Tôi sẽ xem ở nhà.”"
+        },
+        {
+          "speaker": "A",
+          "ja": "試合は七時からでしょう？",
+          "furigana": "しあいは しちじからでしょう？",
+          "vi": "Trận đấu bắt đầu lúc 7 giờ phải không?"
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nêu ý kiến, thuật lời và xác nhận thông tin với しあい, ～と おもいます, ～と いいました và ～でしょう？",
+        "how_to_communicate": "Nêu nhận xét của mình → nếu cần, thuật lại đúng câu người kia đã nói → xác nhận giờ bằng しちじからでしょう？",
+        "tips": "Đặt nội dung ý kiến ngay trước と おもいます. Khi trích trực tiếp, giữ nguyên cách nói của người được trích."
+      },
+      "target_grammar": [
+        "普通形＋と思います",
+        "直接引用＋と言いました",
+        "～でしょう？"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L22",
+      "lesson": 22,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "部屋を探します",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "駅に近い部屋を探しています。",
+          "furigana": "えきに ちかい へやを さがして います。",
+          "vi": "Tôi đang tìm phòng gần ga."
+        },
+        {
+          "speaker": "A",
+          "ja": "ここは朝、日が入る部屋です。",
+          "furigana": "ここは あさ、ひが はいる へやです。",
+          "vi": "Đây là căn phòng có nắng chiếu vào buổi sáng."
+        },
+        {
+          "speaker": "A",
+          "ja": "昨日見た部屋は台所が広かったです。",
+          "furigana": "きのう みた へやは だいどころが ひろかったです。",
+          "vi": "Căn phòng tôi xem hôm qua có bếp rộng."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Miêu tả phòng bằng cụm đứng trước danh từ, như えきに ちかい, ひが はいる và きのう みた.",
+        "how_to_communicate": "Nói tiêu chí tìm phòng → miêu tả một điểm của căn đang xem → nhắc lại căn đã xem bằng きのう みた へや。",
+        "tips": "Đặt cả cụm miêu tả trước へや. Dùng みた trước danh từ và giữ đuôi lịch sự ở cuối câu."
+      },
+      "target_grammar": ["連体修飾", "動詞普通形＋名詞", "修飾節内のが"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L23",
+      "lesson": 23,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "駅から銀行へ",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "銀行へ行くとき、この道を通ります。",
+          "furigana": "ぎんこうへ いく とき、この みちを とおります。",
+          "vi": "Khi đi đến ngân hàng, tôi đi qua đường này."
+        },
+        {
+          "speaker": "A",
+          "ja": "二つ目の信号を右へ曲がると、左に銀行があります。",
+          "furigana": "ふたつめの しんごうを みぎへ まがると、ひだりに ぎんこうが あります。",
+          "vi": "Rẽ phải ở đèn giao thông thứ hai thì ngân hàng nằm bên trái."
+        },
+        {
+          "speaker": "A",
+          "ja": "道がわからないとき、駅の人に聞きます。",
+          "furigana": "みちが わからない とき、えきの ひとに ききます。",
+          "vi": "Khi không biết đường, tôi hỏi nhân viên ở ga."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Chỉ đường với みち, しんごう, まがります và とおります. Dùng ～とき để nêu tình huống và ～と để nói địa điểm sẽ thấy sau một thao tác.",
+        "how_to_communicate": "Nêu điểm đến → đếm mốc và nói hướng rẽ → nói địa điểm nằm bên nào.",
+        "tips": "Đọc rõ cụm ふたつめの しんごう trước khi nói hướng rẽ. Ghép hướng với động từ như みぎへ まがる để dễ nghe."
+      },
+      "target_grammar": ["普通形＋とき", "V辞書形＋と", "経路＋を"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L24",
+      "lesson": 24,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "引っ越しの手伝い",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "アンさんが引っ越しを手伝ってくれました。",
+          "furigana": "アンさんが ひっこしを てつだって くれました。",
+          "vi": "An đã giúp tôi chuyển nhà."
+        },
+        {
+          "speaker": "A",
+          "ja": "私はアンさんに荷物を運んでもらいました。",
+          "furigana": "わたしは アンさんに にもつを はこんで もらいました。",
+          "vi": "Tôi được An giúp chuyển hành lý."
+        },
+        {
+          "speaker": "A",
+          "ja": "弟に新しい家を案内してあげました。",
+          "furigana": "おとうとに あたらしい うちを あんないして あげました。",
+          "vi": "Tôi đã dẫn em trai đi xem nhà mới."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Kể về việc giúp đỡ với ひっこし, てつだいます, はこびます và あんないします. Luyện ba góc nhìn với くれます, もらいます và あげます.",
+        "how_to_communicate": "Nêu người chủ động giúp bằng ～て くれました → khi kể từ phía người nhận, dùng ～て もらいました → khi kể việc mình làm cho em trai, dùng ～て あげました。",
+        "tips": "Với くれました, người giúp đứng trước が. Khi nói trực tiếp với người vừa giúp, có thể cảm ơn bằng ありがとうございます."
+      },
+      "target_grammar": ["Vてくれます", "Vてもらいます", "Vてあげます"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L25",
+      "lesson": 25,
+      "level": "N5",
+      "ref_type": "model_phrase",
+      "situation_ja": "週末の予定と雨",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "仕事が終わったら、駅へ行きます。",
+          "furigana": "しごとが おわったら、えきへ いきます。",
+          "vi": "Xong việc thì tôi ra ga."
+        },
+        {
+          "speaker": "A",
+          "ja": "時間があったら、駅の喫茶店で会いませんか。",
+          "furigana": "じかんが あったら、えきの きっさてんで あいませんか。",
+          "vi": "Nếu có thời gian, mình gặp ở quán cà phê tại ga nhé?"
+        },
+        {
+          "speaker": "A",
+          "ja": "雨が降っても、友達と映画を見に行きます。",
+          "furigana": "あめが ふっても、ともだちと えいがを みに いきます。",
+          "vi": "Dù trời mưa, tôi vẫn đi xem phim cùng bạn."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói việc xảy ra sau một mốc hoặc khi có điều kiện bằng ～たら. Dùng ～ても để nói kế hoạch vẫn thực hiện trong hoàn cảnh đã nêu.",
+        "how_to_communicate": "Nêu mốc xong việc → đưa lời mời có điều kiện bằng じかんが あったら → xác nhận kế hoạch nếu trời mưa.",
+        "tips": "Trong おわったら, việc kết thúc xảy ra trước việc ra ga. Với ふっても, nói tiếp kế hoạch bạn vẫn định làm."
+      },
+      "target_grammar": ["Vたら", "Nがあったら", "Vても"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L26",
+      "lesson": 26,
+      "level": "N4",
+      "ref_type": "dialogue",
+      "situation_ja": "銀行で口座",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "口座を作りたいんですが、何を持って来たらいいですか。",
+          "furigana": "こうざを つくりたいんですが、なにを もって きたら いいですか。",
+          "vi": "Tôi muốn mở tài khoản. Tôi cần mang gì đến ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "パスポートを持って来てください。",
+          "furigana": "パスポートを もって きて ください。",
+          "vi": "Anh/chị vui lòng mang hộ chiếu đến."
+        },
+        {
+          "speaker": "A",
+          "ja": "この紙の書き方を教えていただけませんか。",
+          "furigana": "この かみの かきかたを おしえて いただけませんか。",
+          "vi": "Anh/chị có thể chỉ tôi cách điền tờ này được không ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい。ここに名前を書いてください。",
+          "furigana": "はい。ここに なまえを かいて ください。",
+          "vi": "Vâng. Anh/chị điền tên vào đây ạ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nêu hoàn cảnh và nhờ hướng dẫn với こうざ, パスポート, かきかた, ～んですが và ～て いただけませんか。",
+        "how_to_communicate": "Nói mục đích bằng こうざを つくりたいんですが → hỏi cần mang gì → chỉ vào tờ giấy và nhờ hướng dẫn cách điền.",
+        "tips": "Sau ～んですが, nói rõ điều đang cần hỏi hoặc nhờ. Khi nhờ hướng dẫn, đưa đúng tờ giấy cho người nghe xem."
+      },
+      "target_grammar": [
+        "～んです",
+        "～んですが",
+        "疑問詞＋Vたらいいですか",
+        "Vていただけませんか"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L27",
+      "lesson": 27,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "海の近くのホテル",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "このホテルの部屋から海が見えます。",
+          "furigana": "この ホテルの へやから うみが みえます。",
+          "vi": "Từ phòng của khách sạn này có thể nhìn thấy biển."
+        },
+        {
+          "speaker": "A",
+          "ja": "窓を開けると、鳥の声が聞こえます。",
+          "furigana": "まどを あけると、とりの こえが きこえます。",
+          "vi": "Mở cửa sổ ra thì nghe thấy tiếng chim."
+        },
+        {
+          "speaker": "A",
+          "ja": "ここのプールでは午後だけ泳げます。",
+          "furigana": "ここの プールでは ごごだけ およげます。",
+          "vi": "Ở hồ bơi này chỉ có thể bơi vào buổi chiều."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói điều nhìn thấy, nghe thấy và hoạt động có thể làm với みえます, きこえます, およげます và だけ.",
+        "how_to_communicate": "Nêu điểm nhìn bằng へやから → mô tả âm thanh nghe thấy → cho biết hoạt động có thể làm và khung giờ.",
+        "tips": "Dùng みえます cho thứ lọt vào tầm nhìn và きこえます cho âm thanh nghe thấy. Đặt だけ ngay sau phần muốn giới hạn, như ごごだけ."
+      },
+      "target_grammar": ["可能動詞", "見えます", "聞こえます", "Nだけ"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L28",
+      "lesson": 28,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "毎日の勉強",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "毎朝、ラジオを聞きながら朝ごはんを食べます。",
+          "furigana": "まいあさ、ラジオを ききながら あさごはんを たべます。",
+          "vi": "Mỗi sáng tôi vừa nghe radio vừa ăn sáng."
+        },
+        {
+          "speaker": "A",
+          "ja": "毎晩、うちで日本語を勉強しています。",
+          "furigana": "まいばん、うちで にほんごを べんきょうして います。",
+          "vi": "Tối nào tôi cũng học tiếng Nhật ở nhà."
+        },
+        {
+          "speaker": "A",
+          "ja": "図書館は静かだし、明るいし、よくあそこで勉強します。",
+          "furigana": "としょかんは しずかだし、あかるいし、よく あそこで べんきょうします。",
+          "vi": "Thư viện vừa yên tĩnh vừa sáng nên tôi thường học ở đó."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói hai việc song song bằng ～ながら, nói thói quen bằng ～て います và nêu nhiều lý do bằng ～し.",
+        "how_to_communicate": "Kể một cặp hoạt động diễn ra cùng lúc → nêu lịch học thường ngày → giải thích vì sao hay học ở thư viện.",
+        "tips": "Đặt việc chính ở cuối câu với ながら. Sau tính từ nhóm な, dùng だし, như しずかだし."
+      },
+      "target_grammar": ["Vます語幹＋ながら", "習慣のVています", "普通形＋し"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L29",
+      "lesson": 29,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "事務所の窓と鍵",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "事務所の窓が少し開いています。",
+          "furigana": "じむしょの まどが すこし あいて います。",
+          "vi": "Cửa sổ văn phòng đang hé mở."
+        },
+        {
+          "speaker": "A",
+          "ja": "この椅子は壊れています。",
+          "furigana": "この いすは こわれて います。",
+          "vi": "Chiếc ghế này bị hỏng."
+        },
+        {
+          "speaker": "A",
+          "ja": "事務所の鍵をなくしてしまいました。",
+          "furigana": "じむしょの かぎを なくして しまいました。",
+          "vi": "Tôi lỡ làm mất chìa khóa văn phòng rồi."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Báo tình trạng đồ vật với あきます, こわれます và ～て います. Báo sự cố đã xảy ra với ～て しまいました。",
+        "how_to_communicate": "Nêu đồ vật → mô tả tình trạng hiện tại như まどが あいて います → nếu mình lỡ làm mất đồ, nói かぎを なくして しまいました。",
+        "tips": "Khi báo sự cố, nêu rõ món đồ trước động từ. Dùng あいて います khi điều cần báo là cửa hiện đang mở."
+      },
+      "target_grammar": ["自動詞＋ています", "Vてしまいました"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L30",
+      "lesson": 30,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "会議の準備",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "会議の資料は机の上に置いてあります。",
+          "furigana": "かいぎの しりょうは つくえの うえに おいて あります。",
+          "vi": "Tài liệu họp đã được đặt sẵn trên bàn."
+        },
+        {
+          "speaker": "A",
+          "ja": "会議の前に、部屋の窓を開けておきます。",
+          "furigana": "かいぎの まえに、へやの まどを あけて おきます。",
+          "vi": "Tôi sẽ mở sẵn cửa sổ trước cuộc họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "この椅子はそのままにしておいてください。",
+          "furigana": "この いすは そのままに して おいて ください。",
+          "vi": "Vui lòng cứ để nguyên chiếc ghế này."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói về chuẩn bị với しりょう, おきます và そのまま. Dùng ～て あります cho kết quả còn thấy được và ～て おきます cho việc làm trước.",
+        "how_to_communicate": "Báo tài liệu đã đặt ở đâu → nói việc mình sẽ chuẩn bị trước → chỉ rõ món cần giữ nguyên.",
+        "tips": "Gắn phần vị trí với mẫu おいて あります để người nghe dễ tìm. Dùng そのまま khi muốn người kia giữ nguyên hiện trạng."
+      },
+      "target_grammar": [
+        "他動詞＋てあります",
+        "Vておきます",
+        "そのままにしておきます"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L31",
+      "lesson": 31,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "夏休みの計画",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "夏休みに北海道へ行こうと思っています。",
+          "furigana": "なつやすみに ほっかいどうへ いこうと おもって います。",
+          "vi": "Tôi đang định đi Hokkaido vào kỳ nghỉ hè."
+        },
+        {
+          "speaker": "A",
+          "ja": "一週間、友達のうちに泊まるつもりです。",
+          "furigana": "いっしゅうかん、ともだちの うちに とまる つもりです。",
+          "vi": "Tôi định ở nhà bạn một tuần."
+        },
+        {
+          "speaker": "A",
+          "ja": "金曜日の夜に帰る予定です。",
+          "furigana": "きんようびの よるに かえる よていです。",
+          "vi": "Theo lịch, tôi sẽ về vào tối thứ Sáu."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói dự định và lịch trình với なつやすみ, とまります, つもり và よてい. Luyện thể ý hướng như いこう.",
+        "how_to_communicate": "Mở đầu bằng chuyến đi đang dự tính → nói mình định ở đâu và bao lâu → thông báo ngày giờ về theo lịch.",
+        "tips": "Sau つもり và よてい, giữ です để lời nói lịch sự. Dùng よてい khi muốn nhấn mạnh thông tin thuộc lịch trình."
+      },
+      "target_grammar": [
+        "意向形＋と思っています",
+        "V辞書形＋つもりです",
+        "V辞書形＋予定です"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L32",
+      "lesson": 32,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "風邪と明日の天気",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "熱がありますから、今日は早く寝たほうがいいです。",
+          "furigana": "ねつが ありますから、きょうは はやく ねた ほうが いいです。",
+          "vi": "Vì đang sốt nên hôm nay bạn nên ngủ sớm."
+        },
+        {
+          "speaker": "A",
+          "ja": "明日は雪が降るでしょう。",
+          "furigana": "あしたは ゆきが ふるでしょう。",
+          "vi": "Ngày mai có lẽ sẽ có tuyết."
+        },
+        {
+          "speaker": "A",
+          "ja": "電車が遅れるかもしれません。",
+          "furigana": "でんしゃが おくれるかも しれません。",
+          "vi": "Tàu có thể sẽ đến muộn."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Đưa lời khuyên với ～た ほうが いいです và dự đoán với ～でしょう, ～かも しれません.",
+        "how_to_communicate": "Nêu tình trạng rồi đưa một lời khuyên cụ thể → khi nói thời tiết, dùng でしょう → khi báo một khả năng, dùng かも しれません。",
+        "tips": "Nêu lý do trước giúp lời khuyên dễ tiếp nhận. Dùng かも しれません khi thông tin mới là một khả năng."
+      },
+      "target_grammar": [
+        "Vたほうがいいです",
+        "普通形＋でしょう",
+        "普通形＋かもしれません"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L33",
+      "lesson": 33,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "駐車場と伝言",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "あそこに「止まれ」と書いてあります。",
+          "furigana": "あそこに「とまれ」と かいて あります。",
+          "vi": "Ở đằng kia có biển ghi “Dừng lại”."
+        },
+        {
+          "speaker": "A",
+          "ja": "「入るな」は入ってはいけないという意味です。",
+          "furigana": "「はいるな」は はいっては いけないと いう いみです。",
+          "vi": "“入るな” có nghĩa là không được vào."
+        },
+        {
+          "speaker": "A",
+          "ja": "ミンさんに、車は駐車場にあると伝えていただけませんか。",
+          "furigana": "ミンさんに、くるまは ちゅうしゃじょうに あると つたえて いただけませんか。",
+          "vi": "Anh/chị có thể nhắn với Minh rằng xe đang ở bãi đỗ được không ạ?"
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Đọc biển báo, giải thích ý nghĩa và nhờ chuyển lời với とまれ, はいるな, いみ, つたえます.",
+        "how_to_communicate": "Đọc nguyên văn phần trên biển → giải thích bằng ～という いみです → khi nhờ chuyển lời, nêu người nhận và nội dung cần nhắn.",
+        "tips": "Luyện nhận diện dạng mệnh lệnh trong biển báo. Với lời nhờ trực tiếp, dùng mẫu lịch sự ～て いただけませんか."
+      },
+      "target_grammar": [
+        "命令形",
+        "禁止形",
+        "～と書いてあります",
+        "～という意味です",
+        "～と伝えていただけませんか"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L34",
+      "lesson": 34,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "晩ごはんの準備",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "説明書のとおりに、肉を焼いてください。",
+          "furigana": "せつめいしょの とおりに、にくを やいて ください。",
+          "vi": "Hãy nướng thịt theo tờ hướng dẫn."
+        },
+        {
+          "speaker": "A",
+          "ja": "肉を焼いたあとで、野菜を切ります。",
+          "furigana": "にくを やいた あとで、やさいを きります。",
+          "vi": "Sau khi nướng thịt, tôi sẽ cắt rau."
+        },
+        {
+          "speaker": "A",
+          "ja": "今日はしょうゆをつけないで食べます。",
+          "furigana": "きょうは しょうゆを つけないで たべます。",
+          "vi": "Hôm nay tôi ăn mà không chấm nước tương."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Làm theo chỉ dẫn và nói thứ tự thao tác với せつめいしょ, やきます, きります và しょうゆ.",
+        "how_to_communicate": "Nêu nguồn hướng dẫn bằng ～の とおりに → nói việc làm sau bằng ～た あとで → diễn tả cách ăn bằng ～ないで たべます。",
+        "tips": "Đặt việc hoàn thành trước ngay trước あとで. Nói cả động từ cuối câu với ～ないで để người nghe biết việc chính cần làm."
+      },
+      "target_grammar": ["Nのとおりに", "Vたあとで", "VないでV"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L35",
+      "lesson": 35,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "駅への行き方",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "このバスに乗れば、駅まで行けます。",
+          "furigana": "この バスに のれば、えきまで いけます。",
+          "vi": "Nếu đi xe buýt này, bạn có thể đến ga."
+        },
+        {
+          "speaker": "A",
+          "ja": "時間があれば、駅まで歩けます。",
+          "furigana": "じかんが あれば、えきまで あるけます。",
+          "vi": "Nếu có thời gian, bạn có thể đi bộ đến ga."
+        },
+        {
+          "speaker": "A",
+          "ja": "日曜日なら、友達の車で行けます。",
+          "furigana": "にちようびなら、ともだちの くるまで いけます。",
+          "vi": "Nếu là Chủ nhật thì tôi có thể đi xe của bạn."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nêu điều kiện chọn phương tiện với のれば, あれば và danh từ cộng なら.",
+        "how_to_communicate": "Nêu tuyến xe có thể đi → đưa phương án đi bộ nếu có thời gian → khi đã biết ngày, dùng にちようびなら để nêu phương án phù hợp.",
+        "tips": "Nói điều kiện trước và phương án sau. Luyện cặp のる → のれば và ある → あれば."
+      },
+      "target_grammar": ["Vば", "Nなら", "条件形＋可能表現"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L36",
+      "lesson": 36,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "電話と日本語",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "日本語で電話ができるように、毎晩練習しています。",
+          "furigana": "にほんごで でんわが できるように、まいばん れんしゅうして います。",
+          "vi": "Tôi luyện mỗi tối để có thể gọi điện bằng tiếng Nhật."
+        },
+        {
+          "speaker": "A",
+          "ja": "最近、電話で予約できるようになりました。",
+          "furigana": "さいきん、でんわで よやくできるように なりました。",
+          "vi": "Gần đây tôi đã có thể đặt chỗ qua điện thoại."
+        },
+        {
+          "speaker": "A",
+          "ja": "電話では早く話さないようにしています。",
+          "furigana": "でんわでは はやく はなさないように して います。",
+          "vi": "Khi gọi điện, tôi cố giữ thói quen không nói nhanh."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói mục tiêu, khả năng mới và thói quen có chủ ý với でんわ, よやく và ba mẫu dùng ように.",
+        "how_to_communicate": "Nêu mục tiêu rồi cách luyện → mô tả khả năng đã đạt bằng ～ように なりました → nói điều mình cố duy trì bằng ～ように して います。",
+        "tips": "Đặt khả năng mong muốn trước ように khi nói mục tiêu. Khi báo tiến bộ, chọn một việc cụ thể như đặt chỗ qua điện thoại."
+      },
+      "target_grammar": [
+        "可能形＋ように",
+        "Vようになります",
+        "Vないようにしています"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L37",
+      "lesson": 37,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "会社の書類と会議",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "昨日、部長に会議の時間を聞かれました。",
+          "furigana": "きのう、ぶちょうに かいぎの じかんを きかれました。",
+          "vi": "Hôm qua trưởng phòng hỏi tôi giờ họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "電車で足を踏まれました。",
+          "furigana": "でんしゃで あしを ふまれました。",
+          "vi": "Tôi bị giẫm lên chân trên tàu."
+        },
+        {
+          "speaker": "A",
+          "ja": "この本は三つのことばに翻訳されています。",
+          "furigana": "この ほんは みっつの ことばに ほんやくされて います。",
+          "vi": "Cuốn sách này đã được dịch sang ba ngôn ngữ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng bị động khi kể việc người khác làm liên quan đến mình hoặc khi nói về một tác phẩm. Từ chính gồm きかれます, ふまれます và ほんやくされます.",
+        "how_to_communicate": "Kể ai hỏi mình điều gì → khi nói việc ảnh hưởng đến mình, nêu bộ phận hoặc đồ vật liên quan → khi giới thiệu tác phẩm, đưa tác phẩm lên đầu.",
+        "tips": "Với ぶちょうに きかれました, に chỉ người hỏi. Có thể lược người thực hiện nếu người nói không biết hoặc thông tin đó không cần thiết."
+      },
+      "target_grammar": ["直接受身", "持ち主の受身", "物を主語にする受身"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L38",
+      "lesson": 38,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "料理と買い物",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "家族と晩ごはんを作るのが好きです。",
+          "furigana": "かぞくと ばんごはんを つくるのが すきです。",
+          "vi": "Tôi thích nấu bữa tối cùng gia đình."
+        },
+        {
+          "speaker": "A",
+          "ja": "きのうは卵を買うのを忘れました。",
+          "furigana": "きのうは たまごを かうのを わすれました。",
+          "vi": "Hôm qua tôi quên mua trứng."
+        },
+        {
+          "speaker": "A",
+          "ja": "晩ごはんを作ったのは弟です。",
+          "furigana": "ばんごはんを つくったのは おとうとです。",
+          "vi": "Người nấu bữa tối là em trai tôi."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng の để đưa một hành động vào câu. Luyện ～のが すき, ～のを わすれます và ～のは Nです。",
+        "how_to_communicate": "Nói việc mình thích làm → kể việc đã quên → làm rõ ai đã nấu bằng つくったのは おとうとです。",
+        "tips": "Nói trọn cụm hành động trước の, như たまごを かう. Dùng trợ từ sau の theo động từ hoặc mẫu câu chính."
+      },
+      "target_grammar": [
+        "V普通形＋のが好きです",
+        "V辞書形＋のを忘れます",
+        "V普通形＋のはNです"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L39",
+      "lesson": 39,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "台風の日の連絡",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "台風で電車が止まりました。",
+          "furigana": "たいふうで でんしゃが とまりました。",
+          "vi": "Tàu đã ngừng chạy vì bão."
+        },
+        {
+          "speaker": "A",
+          "ja": "電車が来なくて、会議に間に合いませんでした。",
+          "furigana": "でんしゃが こなくて、かいぎに まにあいませんでした。",
+          "vi": "Vì tàu không đến nên tôi không kịp dự cuộc họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "道が混んでいるので、少し遅れます。",
+          "furigana": "みちが こんで いるので、すこし おくれます。",
+          "vi": "Vì đường đang đông nên tôi sẽ đến muộn một chút."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Báo lý do và kết quả với たいふう, とまります, まにあいます, おくれます. Luyện nguyên nhân với danh từ cộng で, ～なくて và ～ので.",
+        "how_to_communicate": "Nêu sự cố → nói việc mình không kịp làm hoặc thời gian bị ảnh hưởng → khi báo trước, dùng ～ので、すこし おくれます。",
+        "tips": "Ưu tiên nói sớm phần ảnh hưởng đến người nghe khi gọi báo trễ. Dùng ので để nối nguyên nhân với thông báo một cách tự nhiên."
+      },
+      "target_grammar": ["原因のNで", "Vなくて", "普通形＋ので"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L40",
+      "lesson": 40,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "旅行の前の確認",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "ホテルまで何分かかるか、調べます。",
+          "furigana": "ホテルまで なんぷん かかるか、しらべます。",
+          "vi": "Tôi sẽ kiểm tra xem đến khách sạn mất bao nhiêu phút."
+        },
+        {
+          "speaker": "A",
+          "ja": "日曜日もバスがあるかどうか、駅で聞きます。",
+          "furigana": "にちようびも バスが あるか どうか、えきで ききます。",
+          "vi": "Tôi sẽ hỏi ở ga xem Chủ nhật có xe buýt hay không."
+        },
+        {
+          "speaker": "A",
+          "ja": "今度、この道を歩いてみます。",
+          "furigana": "こんど、この みちを あるいて みます。",
+          "vi": "Lần tới tôi sẽ thử đi bộ theo đường này."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Đưa câu hỏi vào một câu lớn bằng か hoặc かどうか. Dùng ～て みます khi muốn thử làm gì.",
+        "how_to_communicate": "Nêu thông tin cần tra bằng なんぷん かかるか → hỏi có xe hay không bằng あるか どうか → nói phương án muốn thử.",
+        "tips": "Khi đã có từ hỏi như なんぷん, dùng か để kết thúc phần câu hỏi bên trong. Dùng か どうか cho câu hỏi có hay không."
+      },
+      "target_grammar": ["疑問詞＋普通形＋か", "普通形＋かどうか", "Vてみます"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L41",
+      "lesson": 41,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "先生とお祝い",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "先生にお祝いのカードをいただきました。",
+          "furigana": "せんせいに おいわいの カードを いただきました。",
+          "vi": "Tôi được thầy/cô tặng một tấm thiệp chúc mừng."
+        },
+        {
+          "speaker": "A",
+          "ja": "先生が作文を読んでくださいました。",
+          "furigana": "せんせいが さくぶんを よんで くださいました。",
+          "vi": "Thầy/cô đã đọc giúp tôi bài văn."
+        },
+        {
+          "speaker": "A",
+          "ja": "そのあと、犬に餌をやりました。",
+          "furigana": "その あと、いぬに えさを やりました。",
+          "vi": "Sau đó tôi cho chó ăn."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Kể việc nhận quà và được giúp với いただきます, ～て くださいます. Dùng やります trong tình huống cho vật nuôi ăn.",
+        "how_to_communicate": "Nêu người tặng và món nhận được → nhắc việc thầy cô đã làm giúp → khi kể chăm vật nuôi, dùng いぬに えさを やりました。",
+        "tips": "Với いただきました, đặt người cho trước に. Với くださいました, đặt người đã giúp trước が."
+      },
+      "target_grammar": [
+        "Nをいただきます",
+        "Vてくださいます",
+        "NにNをやります"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L42",
+      "lesson": 42,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "留学の準備",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "日本に留学するために、お金をためています。",
+          "furigana": "にほんに りゅうがくする ために、おかねを ためて います。",
+          "vi": "Tôi đang dành dụm tiền để đi du học Nhật Bản."
+        },
+        {
+          "speaker": "A",
+          "ja": "この辞書は作文を書くのに便利です。",
+          "furigana": "この じしょは さくぶんを かくのに べんりです。",
+          "vi": "Cuốn từ điển này tiện cho việc viết bài văn."
+        },
+        {
+          "speaker": "A",
+          "ja": "このかばんは教科書を運ぶのに使います。",
+          "furigana": "この かばんは きょうかしょを はこぶのに つかいます。",
+          "vi": "Tôi dùng chiếc túi này để mang sách giáo khoa."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nói mục đích chuẩn bị với りゅうがく, ためます và ～ために. Nói đồ vật tiện hoặc dùng cho việc gì với ～のに.",
+        "how_to_communicate": "Nêu mục tiêu du học → nói việc đang làm để đạt mục tiêu → giới thiệu một đồ dùng và công dụng cụ thể.",
+        "tips": "Với ～ために, nói mục tiêu trước hành động chuẩn bị. Với ～のに べんりです, nêu rõ việc mà đồ vật giúp thực hiện."
+      },
+      "target_grammar": [
+        "V辞書形＋ために",
+        "V辞書形＋のに便利です",
+        "V辞書形＋のに使います"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L43",
+      "lesson": 43,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "昼ごはんと空の様子",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "この魚はおいしそうです。",
+          "furigana": "この さかなは おいしそうです。",
+          "vi": "Món cá này trông ngon đấy."
+        },
+        {
+          "speaker": "A",
+          "ja": "雨が降りそうです。",
+          "furigana": "あめが ふりそうです。",
+          "vi": "Trông có vẻ sắp mưa."
+        },
+        {
+          "speaker": "A",
+          "ja": "車から傘を持って来ます。",
+          "furigana": "くるまから かさを もって きます。",
+          "vi": "Tôi ra xe lấy ô mang vào đây."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nhận xét theo điều quan sát được với ～そうです và nói việc đi lấy đồ rồi mang về với ～て きます.",
+        "how_to_communicate": "Nhận xét món ăn bằng おいしそうです → khi nhìn trời, báo あめが ふりそうです → nói mình sẽ ra xe lấy ô.",
+        "tips": "Bỏ い cuối おいしい để tạo おいしそう. Với ふります, lấy phần ふり rồi thêm そうです."
+      },
+      "target_grammar": [
+        "イ形容詞語幹＋そうです",
+        "Vます語幹＋そうです",
+        "Vて来ます"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L44",
+      "lesson": 44,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "買い物と部屋の準備",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "この靴は小さすぎます。",
+          "furigana": "この くつは ちいさすぎます。",
+          "vi": "Đôi giày này nhỏ quá."
+        },
+        {
+          "speaker": "A",
+          "ja": "こちらの靴は歩きやすいです。",
+          "furigana": "こちらの くつは あるきやすいです。",
+          "vi": "Đôi giày này đi bộ thoải mái."
+        },
+        {
+          "speaker": "A",
+          "ja": "この字をもう少し大きくしてください。",
+          "furigana": "この じを もう すこし おおきく して ください。",
+          "vi": "Vui lòng làm chữ này to thêm một chút."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Diễn đạt mức quá nhiều, độ dễ khi sử dụng và thay đổi theo yêu cầu với ～すぎます, ～やすい và ～く します.",
+        "how_to_communicate": "Nêu điểm chưa phù hợp bằng ちいさすぎます → nhận xét về thao tác bằng あるきやすいです → khi cần chỉnh, nêu rõ đối tượng và mức thay đổi.",
+        "tips": "Với ～やすい, chọn động từ nói đúng cách sử dụng, như あるきます. Thêm もう すこし để yêu cầu mức chỉnh nhỏ."
+      },
+      "target_grammar": [
+        "～すぎます",
+        "Vます語幹＋やすいです",
+        "イ形容詞＋くします"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L45",
+      "lesson": 45,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "会議の連絡",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "会議に遅れる場合は、事務所に電話してください。",
+          "furigana": "かいぎに おくれる ばあいは、じむしょに でんわして ください。",
+          "vi": "Nếu đến họp muộn, vui lòng gọi cho văn phòng."
+        },
+        {
+          "speaker": "A",
+          "ja": "道がわからない場合は、駅で聞いてください。",
+          "furigana": "みちが わからない ばあいは、えきで きいて ください。",
+          "vi": "Nếu không biết đường, hãy hỏi ở ga."
+        },
+        {
+          "speaker": "A",
+          "ja": "時間を知らせたのに、まだ返事が来ません。",
+          "furigana": "じかんを しらせたのに、まだ へんじが きません。",
+          "vi": "Tôi đã báo giờ rồi mà vẫn chưa có hồi âm."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Nêu tình huống dự phòng với ばあい và nói kết quả trái mong đợi với ～のに. Từ chính gồm おくれます, しらせます và へんじ.",
+        "how_to_communicate": "Nêu tình huống có thể xảy ra → chỉ rõ ai cần được gọi hoặc hỏi ở đâu → khi báo việc chưa như mong đợi, nêu điều đã làm trước のに.",
+        "tips": "Dùng ばあいは khi đưa hướng dẫn cho một trường hợp cụ thể. Dùng のに khi muốn bộc lộ sự bất ngờ hoặc tiếc nuối về kết quả."
+      },
+      "target_grammar": ["V普通形＋場合は", "普通形＋のに"],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L46",
+      "lesson": 46,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "会議の進み方",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "今から会議を始めるところです。",
+          "furigana": "いまから かいぎを はじめる ところです。",
+          "vi": "Chúng tôi sắp bắt đầu cuộc họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "部長は今、資料をコピーしているところです。",
+          "furigana": "ぶちょうは いま、しりょうを コピーして いる ところです。",
+          "vi": "Trưởng phòng đang photocopy tài liệu."
+        },
+        {
+          "speaker": "A",
+          "ja": "アンさんは昼ごはんを食べたばかりです。二時には来るはずです。",
+          "furigana": "アンさんは ひるごはんを たべた ばかりです。にじには くる はずです。",
+          "vi": "An mới ăn trưa xong. Theo dự kiến thì 2 giờ An sẽ đến."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Báo sắp làm hoặc đang làm với ～ところです, báo việc mới xong với ～た ばかりです và nói dự kiến có căn cứ bằng ～はずです.",
+        "how_to_communicate": "Nêu cuộc họp sắp bắt đầu → báo việc người phụ trách đang làm → nếu có lịch hoặc thông tin hẹn, nói giờ dự kiến người còn lại sẽ đến.",
+        "tips": "Dùng いまから với việc sắp bắt đầu và いま với việc đang làm. Dùng はずです khi có căn cứ như giờ đã hẹn."
+      },
+      "target_grammar": [
+        "V辞書形＋ところです",
+        "Vている＋ところです",
+        "Vたばかりです",
+        "普通形＋はずです"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L47",
+      "lesson": 47,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "天気と駅の様子",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "天気予報によると、明日の朝は雪だそうです。",
+          "furigana": "てんきよほうに よると、あしたの あさは ゆきだ そうです。",
+          "vi": "Theo dự báo thời tiết, sáng mai sẽ có tuyết."
+        },
+        {
+          "speaker": "A",
+          "ja": "駅の人の話によると、バスは動いているそうです。",
+          "furigana": "えきの ひとの はなしに よると、バスは うごいて いる そうです。",
+          "vi": "Theo lời nhân viên nhà ga, xe buýt vẫn đang chạy."
+        },
+        {
+          "speaker": "A",
+          "ja": "改札の前に人がたくさんいます。電車が遅れているようです。",
+          "furigana": "かいさつの まえに ひとが たくさん います。でんしゃが おくれて いる ようです。",
+          "vi": "Trước cổng soát vé có nhiều người. Hình như tàu đang trễ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Thuật tin với ～そうです và suy đoán từ quan sát với ～ようです. Từ chính gồm てんきよほう, かいさつ và おくれます.",
+        "how_to_communicate": "Nêu nguồn bằng ～に よると → thuật nội dung với ～そうです → nếu tự suy đoán, kể điều quan sát được rồi dùng ～ようです。",
+        "tips": "Giữ だ trong ゆきだ そうです khi thuật tin. Nêu dấu hiệu quan sát trước kết luận để người nghe hiểu căn cứ."
+      },
+      "target_grammar": [
+        "伝聞の普通形＋そうです",
+        "～によると",
+        "推量の～ようです"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L48",
+      "lesson": 48,
+      "level": "N4",
+      "ref_type": "model_phrase",
+      "situation_ja": "新入社員の研修",
+      "register": "polite",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "部長は新入社員を研修に行かせました。",
+          "furigana": "ぶちょうは しんにゅうしゃいんを けんしゅうに いかせました。",
+          "vi": "Trưởng phòng cử nhân viên mới đi tập huấn."
+        },
+        {
+          "speaker": "A",
+          "ja": "部長は私に会議の資料を作らせました。",
+          "furigana": "ぶちょうは わたしに かいぎの しりょうを つくらせました。",
+          "vi": "Trưởng phòng giao cho tôi làm tài liệu họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "私にもこの仕事をさせていただけませんか。",
+          "furigana": "わたしにも この しごとを させて いただけませんか。",
+          "vi": "Anh/chị có thể cho tôi làm công việc này nữa được không ạ?"
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng thể sai khiến để nói việc cử hoặc giao cho ai làm. Dùng ～させて いただけませんか để xin phép được làm.",
+        "how_to_communicate": "Nêu người giao việc → nêu người thực hiện và nhiệm vụ → khi xin tham gia, nói rõ việc muốn làm trước させて いただけませんか。",
+        "tips": "Trong しんにゅうしゃいんを いかせました, nhân viên mới là người đi. Trong わたしに しりょうを つくらせました, tôi là người làm tài liệu."
+      },
+      "target_grammar": [
+        "使役形",
+        "人を＋自動詞の使役",
+        "人に＋他動詞の使役",
+        "Vさせていただけませんか"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L49",
+      "lesson": 49,
+      "level": "N4",
+      "ref_type": "dialogue",
+      "situation_ja": "会社でお客様を迎えます",
+      "register": "honorific",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "田中様はもういらっしゃいましたか。",
+          "furigana": "たなかさまは もう いらっしゃいましたか。",
+          "vi": "Ông/bà Tanaka đã đến chưa ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい。会議室でお待ちです。",
+          "furigana": "はい。かいぎしつで おまちです。",
+          "vi": "Rồi ạ. Ông/bà ấy đang đợi trong phòng họp."
+        },
+        {
+          "speaker": "A",
+          "ja": "資料はもうご覧になりましたか。",
+          "furigana": "しりょうは もう ごらんに なりましたか。",
+          "vi": "Ông/bà ấy đã xem tài liệu chưa ạ?"
+        },
+        {
+          "speaker": "B",
+          "ja": "はい、ご覧になりました。",
+          "furigana": "はい、ごらんに なりました。",
+          "vi": "Vâng, ông/bà ấy đã xem rồi ạ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng tôn kính ngữ khi nói về hành động của khách. Luyện いらっしゃいます, おまちです và ごらんに なります.",
+        "how_to_communicate": "Hỏi khách đã đến chưa bằng もう いらっしゃいましたか → báo nơi khách đang đợi → xác nhận khách đã xem tài liệu bằng ごらんに なりましたか。",
+        "tips": "Trong tiếp khách, dùng 様（さま） sau họ của khách. Xác định chủ thể trước khi chọn động từ tôn kính."
+      },
+      "target_grammar": [
+        "尊敬語",
+        "いらっしゃいます",
+        "おVます語幹＋です",
+        "ご覧になります"
+      ],
+      "review_status": "draft",
+      "version": 1
+    },
+    {
+      "id": "REF-L50",
+      "lesson": 50,
+      "level": "N4",
+      "ref_type": "dialogue",
+      "situation_ja": "会社の受付でお客様を案内します",
+      "register": "humble",
+      "script": [
+        {
+          "speaker": "A",
+          "ja": "お待たせしました。受付のリンと申します。",
+          "furigana": "おまたせしました。うけつけの リンと もうします。",
+          "vi": "Cảm ơn ông/bà đã đợi. Tôi là Linh ở bộ phận lễ tân."
+        },
+        {
+          "speaker": "B",
+          "ja": "田中です。会議室はどちらですか。",
+          "furigana": "たなかです。かいぎしつは どちらですか。",
+          "vi": "Tôi là Tanaka. Phòng họp ở phía nào ạ?"
+        },
+        {
+          "speaker": "A",
+          "ja": "三階です。会議室までご案内します。",
+          "furigana": "さんがいです。かいぎしつまで ごあんないします。",
+          "vi": "Ở tầng 3 ạ. Tôi xin dẫn ông/bà đến phòng họp."
+        },
+        {
+          "speaker": "B",
+          "ja": "じゃ、この荷物もお願いします。",
+          "furigana": "じゃ、この にもつも おねがいします。",
+          "vi": "Vậy nhờ anh/chị giúp cả hành lý này."
+        },
+        {
+          "speaker": "A",
+          "ja": "はい、お持ちします。",
+          "furigana": "はい、おもちします。",
+          "vi": "Vâng, tôi xin cầm giúp ạ."
+        }
+      ],
+      "guide": {
+        "what_to_learn": "Dùng khiêm nhường ngữ khi giới thiệu mình và nói việc mình làm cho khách. Luyện ～と もうします, ごあんないします và おもちします.",
+        "how_to_communicate": "Chào khách đã đợi và giới thiệu tên → báo vị trí phòng → chủ động dẫn đường bằng ごあんないします → nhận lời giúp bằng おもちします。",
+        "tips": "Dùng ～と もうします khi giới thiệu tên mình trong tình huống trang trọng. Dùng おもちします khi chính mình sẽ cầm đồ giúp khách."
+      },
+      "target_grammar": [
+        "謙譲語",
+        "～と申します",
+        "ご＋漢語サ変語幹＋します",
+        "お＋Vます語幹＋します"
+      ],
+      "review_status": "draft",
+      "version": 1
+    }
+  ]
+}
