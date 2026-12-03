@@ -1,5 +1,21 @@
 # Nihongo Speaking
 
+## P2: Bài 0, nội dung 1–5 và luyện nói
+
+Trong màn hình **Bài học**, chọn Bài 0–5 để xem bảng kana, âm đặc biệt, pitch
+accent, 100 câu và năm Reference/Communication Guide. Nội dung câu và hội thoại
+đang ở trạng thái DRAFT. Luyện shadowing có ba nấc; bản ghi micro được so sánh
+giữa các lượt của chính người học, không có điểm phát âm.
+
+Audio tham chiếu VOICEVOX chưa được sinh/cài trong dự án. Vì vậy nút nghe mẫu
+đang bị khóa cho tới khi có file audio và thông tin credit. Phần ghi âm yêu cầu
+quyền micro và HTTPS trên điện thoại.
+
+```powershell
+npm test
+npm run build
+```
+
 ## P1: prototype UI
 
 Mở `/` để xem sáu màn hình mẫu: Hôm nay, Bài học, Phản xạ, Tự nói, Hội thoại

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import CourseScreen from "./components/CourseScreen.jsx";
 
 const screens = [
   { id: "today", label: "Hôm nay", icon: "home" },
@@ -49,11 +50,11 @@ function ScreenHeading({ screen }) {
   return (
     <div className="screen-heading">
       <div>
-        <p className="screen-kicker">NIHONGO SPEAKING · P1</p>
+        <p className="screen-kicker">NIHONGO SPEAKING · {screen === "lesson" ? "P2" : "P1"}</p>
         <h1>{title}</h1>
         <p>{subtitle}</p>
       </div>
-      <PrototypeBadge />
+      {screen === "lesson" ? <span className="p2-draft-badge">NỘI DUNG DRAFT</span> : <PrototypeBadge />}
     </div>
   );
 }
@@ -109,59 +110,7 @@ function TodayScreen({ onStart }) {
 }
 
 function LessonScreen() {
-  return (
-    <>
-      <section className="lesson-overview surface-card">
-        <div>
-          <span className="muted-pill">[MOCK] BÀI 01 · N5</span>
-          <h2>Lời chào đầu tiên</h2>
-          <p>Chào hỏi khi gặp ai đó lần đầu và giới thiệu tên mình.</p>
-        </div>
-        <div className="lesson-steps" aria-label="Quy trình bài học mẫu">
-          {["Nghe", "Nhại", "Thay", "Đáp", "Tự nói"].map((step, index) => (
-            <div className={index === 0 ? "lesson-step current" : "lesson-step"} key={step}>
-              <span>{index + 1}</span><small>{step}</small>
-            </div>
-          ))}
-        </div>
-      </section>
-      <div className="content-grid lesson-grid">
-        <section className="surface-card reference-card">
-          <div className="card-heading">
-            <div><p className="screen-kicker">REFERENCE · [MOCK]</p><h2>Một cuộc gặp ngắn</h2></div>
-            <span className="type-pill">Đối thoại</span>
-          </div>
-          <div className="dialogue-line">
-            <span className="speaker">A</span>
-            <p lang="ja">はじめまして。マイです。</p>
-            <small>Rất vui được gặp. Mình là Mai.</small>
-          </div>
-          <div className="dialogue-line">
-            <span className="speaker speaker-alt">B</span>
-            <p lang="ja">こちらこそ。ケンです。</p>
-            <small>Mình cũng vậy. Mình là Ken.</small>
-          </div>
-          <div className="dialogue-line">
-            <span className="speaker">A</span>
-            <p lang="ja">よろしくお願いします。</p>
-            <small>Mong được giúp đỡ nhé.</small>
-          </div>
-          <div className="guide-callout">
-            <b>Gợi ý giao tiếp · [MOCK]</b>
-            <p>Chào trước, nói tên, rồi kết bằng một lời lịch sự.</p>
-          </div>
-        </section>
-        <section className="surface-card lesson-action">
-          <div className="round-icon"><Icon name="play" /></div>
-          <p className="screen-kicker">BƯỚC 1 TRONG 5</p>
-          <h2>Nghe để bắt nhịp</h2>
-          <p>Chú ý nhịp câu và ngữ điệu. Sau đó nhại lại bằng giọng thoải mái.</p>
-          <a className="button-primary" href="/mic-test">Mở trang thử micro <Icon name="arrow" /></a>
-          <span className="small-note">[MOCK] Nội dung tham khảo minh họa</span>
-        </section>
-      </div>
-    </>
-  );
+  return <CourseScreen />;
 }
 
 function ReflexScreen() {
@@ -401,7 +350,7 @@ export default function Prototype() {
         <header className="app-topbar">
           <div className="breadcrumb">Không gian luyện nói <span>/</span> <b>{screenTitles[activeScreen][0]}</b></div>
           <div className="topbar-actions">
-            <PrototypeBadge />
+            {activeScreen === "lesson" ? <span className="p2-draft-badge">P2 · DRAFT</span> : <PrototypeBadge />}
             <a className="mic-test-link" href="/mic-test"><Icon name="mic" /><span>Thử micro</span></a>
           </div>
         </header>

@@ -1,0 +1,277 @@
+import React, { useMemo, useState } from "react";
+import { lessonCatalog, references, sentences } from "../data/courseContent.js";
+import LessonZero from "./LessonZero.jsx";
+import VoiceComparison from "./VoiceComparison.jsx";
+
+const shadowingStages = [
+  {
+    id: 1,
+    title: "Nghe toàn câu",
+    instruction: "Nghe mẫu một lượt để nắm nhịp và ngữ điệu, chưa cần nhại theo.",
+  },
+  {
+    id: 2,
+    title: "Nghe cụm, nhại lại",
+    instruction: "Nghe từng cụm ngắn rồi nhại lại ngay, giữ nhịp vừa phải.",
+  },
+  {
+    id: 3,
+    title: "Shadowing liền mạch",
+    instruction: "Nói theo sát câu mẫu, không dừng để dịch trong đầu.",
+  },
+];
+
+function JapaneseRuby({ ja, kana }) {
+  return (
+    <ruby lang="ja">
+      {ja}<rp>(</rp><rt>{kana}</rt><rp>)</rp>
+    </ruby>
+  );
+}
+
+function LessonPicker({ selectedLesson, onSelect }) {
+  return (
+    <nav className="p2-lesson-picker" aria-label="Chọn bài học">
+      {lessonCatalog.map((lesson) => (
+        <button
+          aria-current={selectedLesson === lesson.lesson ? "page" : undefined}
+          className={selectedLesson === lesson.lesson ? "p2-lesson-choice selected" : "p2-lesson-choice"}
+          key={lesson.lesson}
+          onClick={() => onSelect(lesson.lesson)}
+          type="button"
+        >
+          <span>{lesson.lesson === 0 ? "B0" : `B${String(lesson.lesson).padStart(2, "0")}`}</span>
+          <b>{lesson.title}</b>
+        </button>
+      ))}
+    </nav>
+  );
+}
+
+function SentenceCard({ sentence }) {
+  return (
+    <article className="p2-sentence-card">
+      <div className="p2-sentence-meta">
+        <span>{sentence.id}</span>
+        <span>{sentence.situation_ja}</span>
+      </div>
+      <p className="p2-japanese-sentence">
+        <JapaneseRuby ja={sentence.ja} kana={sentence.kana} />
+      </p>
+      <p className="p2-vietnamese">{sentence.vi}</p>
+      <div className="p2-sentence-footer">
+        <div className="p2-tags">
+          {sentence.grammar.map((item) => <span key={item}>{item}</span>)}
+        </div>
+        <button className="p2-audio-pending" disabled title="Chưa có tệp audio VOICEVOX trong dự án" type="button">
+          Audio chờ tạo
+        </button>
+      </div>
+    </article>
+  );
+}
+
+function SentencesPanel({ lessonSentences }) {
+  const [query, setQuery] = useState("");
+  const filteredSentences = useMemo(() => {
+    const normalizedQuery = query.trim().toLocaleLowerCase();
+    if (!normalizedQuery) return lessonSentences;
+    return lessonSentences.filter((sentence) =>
+      [sentence.ja, sentence.kana, sentence.vi, sentence.situation_ja]
+        .some((value) => value.toLocaleLowerCase().includes(normalizedQuery)),
+    );
+  }, [lessonSentences, query]);
+
+  return (
+    <section className="p2-sentences-panel" aria-label="Câu giao tiếp">
+      <div className="p2-list-heading">
+        <div>
+          <span className="p2-kicker">CÂU GIAO TIẾP · N5</span>
+          <h3>{lessonSentences.length} câu trong bài</h3>
+        </div>
+        <label className="p2-search">
+          <span className="visually-hidden">Tìm câu</span>
+          <input
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Tìm câu hoặc tình huống"
+            type="search"
+            value={query}
+          />
+        </label>
+      </div>
+      <div className="p2-sentence-list">
+        {filteredSentences.map((sentence) => (
+          <SentenceCard key={sentence.id} sentence={sentence} />
+        ))}
+        {filteredSentences.length === 0 && (
+          <p className="p2-empty-state">Không tìm thấy câu phù hợp trong bài này.</p>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function ReferencePanel({ reference }) {
+  return (
+    <div className="p2-reference-layout">
+      <section className="surface-card p2-reference-card">
+        <div className="p2-card-heading">
+          <div>
+            <span className="p2-kicker">REFERENCE · {reference.id} · DRAFT</span>
+            <h3>{reference.situation_ja}</h3>
+          </div>
+          <span className="p2-content-type">Đối thoại gốc</span>
+        </div>
+        <div className="p2-script">
+          {reference.script.map((turn, index) => (
+            <article className="p2-script-turn" key={`${reference.id}-${index}`}>
+              <span className={turn.speaker === "A" ? "p2-speaker" : "p2-speaker alternate"}>
+                {turn.speaker}
+              </span>
+              <div>
+                <p className="p2-japanese-sentence"><JapaneseRuby ja={turn.ja} kana={turn.kana} /></p>
+                <span className="p2-vietnamese">{turn.vi}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p className="p2-draft-note">Nội dung do dự án biên soạn, trạng thái DRAFT chờ rà soát.</p>
+      </section>
+      <section className="surface-card p2-guide-card" aria-label="Hướng dẫn giao tiếp">
+        <span className="p2-kicker">LESSON COMMUNICATION GUIDE</span>
+        <h3>Giao tiếp trong tình huống này</h3>
+        <div className="p2-guide-section">
+          <span>01</span><div><b>Bài này học về gì?</b><p>{reference.guide.what_to_learn}</p></div>
+        </div>
+        <div className="p2-guide-section">
+          <span>02</span><div><b>Giao tiếp như thế nào?</b><p>{reference.guide.how_to_communicate}</p></div>
+        </div>
+        <div className="p2-guide-section tip">
+          <span>03</span><div><b>Mẹo thực tế</b><p>{reference.guide.tips}</p></div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function ShadowingPanel({ reference, lessonSentences }) {
+  const [stage, setStage] = useState(1);
+  const currentStage = shadowingStages.find((item) => item.id === stage);
+  const practiceText = reference.script[0];
+  const supportingSentence = lessonSentences[0];
+
+  return (
+    <div className="p2-shadowing-layout">
+      <section className="surface-card p2-shadowing-card">
+        <div className="p2-card-heading">
+          <div>
+            <span className="p2-kicker">SHADOWING · 3 NẤC</span>
+            <h3>{currentStage.title}</h3>
+          </div>
+          <span className="p2-content-type">Bài {reference.lesson}</span>
+        </div>
+        <div className="p2-stage-list" role="tablist" aria-label="Ba nấc shadowing">
+          {shadowingStages.map((item) => (
+            <button
+              aria-selected={stage === item.id}
+              className={stage === item.id ? "p2-stage active" : "p2-stage"}
+              key={item.id}
+              onClick={() => setStage(item.id)}
+              role="tab"
+              type="button"
+            >
+              <span>{item.id}</span><b>{item.title}</b>
+            </button>
+          ))}
+        </div>
+        <div className="p2-stage-instruction">
+          <p>{currentStage.instruction}</p>
+          <div className="p2-model-line">
+            <span className="p2-kicker">CÂU MẪU · DRAFT</span>
+            <p className="p2-japanese-sentence"><JapaneseRuby ja={practiceText.ja} kana={practiceText.kana} /></p>
+            <span>{supportingSentence.situation_ja}</span>
+          </div>
+        </div>
+        <div className="p2-audio-block" role="status">
+          <strong>Chưa có audio tham chiếu VOICEVOX</strong>
+          <p>
+            Bước nghe mẫu đang chờ tệp audio được tạo và cấp credit. Không phát giọng
+            thay thế hoặc gọi nội dung này là giọng người bản xứ.
+          </p>
+          <button className="p2-audio-pending large" disabled type="button">Nghe mẫu · chưa khả dụng</button>
+        </div>
+      </section>
+      <div className="p2-warmup-and-record">
+        <section className="p2-warmup-inline">
+          <span className="p2-kicker">KHỞI ĐỘNG KHẨU HÌNH</span>
+          <h3>Nói chậm, miệng không mở quá to.</h3>
+          <p>Thả lỏng hàm; đọc あ・い・う・え・お trong một nhịp thoải mái.</p>
+        </section>
+        <VoiceComparison />
+      </div>
+    </div>
+  );
+}
+
+export default function CourseScreen() {
+  const [selectedLesson, setSelectedLesson] = useState(1);
+  const [activeTab, setActiveTab] = useState("sentences");
+  const lesson = lessonCatalog.find((item) => item.lesson === selectedLesson) ?? lessonCatalog[0];
+  const lessonSentences = sentences.filter((sentence) => sentence.lesson === selectedLesson);
+  const reference = references.find((item) => item.lesson === selectedLesson);
+
+  function chooseLesson(lessonNumber) {
+    setSelectedLesson(lessonNumber);
+    setActiveTab(lessonNumber === 0 ? "sounds" : "sentences");
+  }
+
+  return (
+    <div className="p2-course">
+      <section className="p2-course-banner">
+        <div>
+          <span className="p2-kicker">P2 · LÔ NỘI DUNG 01–05</span>
+          <h2>Học bằng cách nói thành lời.</h2>
+          <p>100 câu giao tiếp gốc, Bài 0 về âm và năm Reference kèm hướng dẫn.</p>
+        </div>
+        <span className="p2-draft-badge">NỘI DUNG DRAFT</span>
+      </section>
+
+      <LessonPicker onSelect={chooseLesson} selectedLesson={selectedLesson} />
+
+      <section className="p2-current-lesson">
+        <div>
+          <span className="p2-kicker">{selectedLesson === 0 ? "BÀI NỀN TẢNG" : `BÀI ${String(selectedLesson).padStart(2, "0")} · N5`}</span>
+          <h2>{lesson.title}</h2>
+          <p>{lesson.subtitle}</p>
+        </div>
+        <span className="p2-sentence-count">
+          {selectedLesson === 0 ? "Âm & khẩu hình" : `${lessonSentences.length} câu giao tiếp`}
+        </span>
+      </section>
+
+      {selectedLesson === 0 ? (
+        <LessonZero />
+      ) : (
+        <>
+          <div className="p2-audio-notice" role="status">
+            <strong>Thiếu audio VOICEVOX trong dự án.</strong>
+            <span>
+              Văn bản, kana, Reference và thu âm của bạn dùng được cục bộ; phần nghe mẫu
+              chưa thể hoàn thành cho đến khi có tệp audio được tạo và ghi credit.
+            </span>
+          </div>
+          <div className="p2-tabs" role="tablist" aria-label={`Nội dung bài ${selectedLesson}`}>
+            <button aria-selected={activeTab === "sentences"} className={activeTab === "sentences" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("sentences")} role="tab" type="button">Câu giao tiếp ({lessonSentences.length})</button>
+            <button aria-selected={activeTab === "reference"} className={activeTab === "reference" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("reference")} role="tab" type="button">Reference & Guide</button>
+            <button aria-selected={activeTab === "shadowing"} className={activeTab === "shadowing" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("shadowing")} role="tab" type="button">Shadowing 3 nấc</button>
+          </div>
+          {activeTab === "sentences" && <SentencesPanel lessonSentences={lessonSentences} />}
+          {activeTab === "reference" && <ReferencePanel reference={reference} />}
+          {activeTab === "shadowing" && (
+            <ShadowingPanel key={selectedLesson} lessonSentences={lessonSentences} reference={reference} />
+          )}
+        </>
+      )}
+    </div>
+  );
+}
