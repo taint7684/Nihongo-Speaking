@@ -15,6 +15,13 @@ studyDb.version(1).stores({
   lessons: "lesson, status, masteryDueAt",
 });
 
+studyDb.version(2).stores({
+  cards: "sentenceId, lesson, due",
+  sessions: "++id, mode, lesson, status, startedAt, completedAt",
+  lessons: "lesson, status, masteryDueAt",
+  syncMeta: "key",
+});
+
 export async function initializeStudyData(now = new Date()) {
   await studyDb.transaction("rw", studyDb.cards, studyDb.lessons, async () => {
     const knownSentenceIds = new Set(await studyDb.cards.toCollection().primaryKeys());
@@ -88,6 +95,7 @@ export async function startSession(mode, lesson, now = new Date(), random = Math
       currentIndex: 0,
       status: "active",
       startedAt: now,
+      updatedAt: now,
       completedAt: null,
       outcome: null,
     };
@@ -175,6 +183,7 @@ export async function answerQuestion(sessionId, sentenceId, rating, now = new Da
         answers,
         currentIndex,
         status: completed ? "completed" : "active",
+        updatedAt: now,
         completedAt: completed ? now : null,
         outcome,
       };

@@ -3655,6 +3655,98 @@ button.kana-cell:disabled {
   white-space: nowrap;
 }
 
+.sync-card {
+  display: grid;
+  gap: 12px;
+  padding: 23px;
+}
+
+.sync-card-heading,
+.sync-account-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.sync-card-heading h2 {
+  margin: 0;
+  color: #34523d;
+  font-size: 16px;
+}
+
+.sync-local-pill {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: #edf3ed;
+  color: #477151;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.sync-description,
+.sync-setup-note,
+.sync-last-time,
+.sync-message {
+  margin: 0;
+  color: #718078;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.sync-setup-note {
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: #f5f4ef;
+}
+
+.sync-account-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #4b5e51;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sync-actions,
+.sync-login-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sync-login-form {
+  display: grid;
+  gap: 7px;
+}
+
+.sync-login-form label {
+  color: #5e7064;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.sync-login-controls input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #dce3da;
+  border-radius: 9px;
+  background: #fffefa;
+  color: #23332f;
+  font: inherit;
+  font-size: 11px;
+}
+
+.sync-card .p3-secondary-button {
+  min-height: 37px;
+}
+
+.sync-message {
+  color: #3c7149;
+}
+
 @media (max-width: 900px) {
   .p3-study-layout {
     grid-template-columns: 1fr;
@@ -3690,6 +3782,16 @@ button.kana-cell:disabled {
 
   .p3-due-summary {
     width: 100%;
+  }
+
+  .sync-card {
+    padding: 17px;
+  }
+
+  .sync-account-row,
+  .sync-login-controls {
+    align-items: stretch;
+    flex-direction: column;
   }
 }
 

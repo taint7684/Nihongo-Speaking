@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import { Rating } from "ts-fsrs";
 import { lessonCatalog, sentences } from "../data/courseContent.js";
 import {
@@ -9,6 +9,7 @@ import {
 } from "../data/studyStore.js";
 
 const sentenceById = new Map(sentences.map((sentence) => [sentence.id, sentence]));
+const SyncPanel = lazy(() => import("./SyncPanel.jsx"));
 
 const ratings = [
   { value: Rating.Again, label: "Chưa nhớ", detail: "Cần học lại" },
@@ -379,6 +380,9 @@ export function ProgressScreen({ studyReady, studyError, onStartReview }) {
           </ul>
         </section>
       )}
+      <Suspense fallback={<p className="p3-inline-status" role="status">Đang tải phần đồng bộ…</p>}>
+        <SyncPanel />
+      </Suspense>
       <p className="honesty-note">
         Điểm là tự đánh giá khả năng nhớ câu; ứng dụng không nhận dạng lời nói hoặc chấm phát âm.
       </p>

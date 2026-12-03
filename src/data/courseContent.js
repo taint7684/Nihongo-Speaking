@@ -1,3 +1,12 @@
+export const REGISTER_VALUES = Object.freeze(["polite", "humble"]);
+
+export function assertRegister(value) {
+  if (!REGISTER_VALUES.includes(value)) {
+    throw new Error(`Unknown register: ${value}`);
+  }
+  return value;
+}
+
 const lessonRows = [
   [
     ["こんにちは。", "こんにちは。", "Xin chào.", "初対面の挨拶", ["あいさつ"], ["こんにちは"]],
@@ -129,7 +138,7 @@ export const sentences = lessonRows.flatMap((rows, lessonIndex) =>
     kana,
     vi,
     situation_ja,
-    register: "polite",
+    register: assertRegister("polite"),
     grammar,
     chunks,
     audio: { url: "", kind: "voicevox" },
@@ -254,4 +263,7 @@ const referenceData = [
   },
 ];
 
-export const references = referenceData;
+export const references = referenceData.map((reference) => ({
+  ...reference,
+  register: assertRegister(reference.register),
+}));

@@ -23,6 +23,31 @@ P3 yêu cầu chủ dự án chạy trọn một phiên 30 phút offline; kiểm
 không thay thế bước xác nhận thời lượng này. Dữ liệu chỉ nằm trong trình duyệt
 hiện tại; xóa dữ liệu trang sẽ xóa cả lịch học.
 
+## P4: đồng bộ nhiều thiết bị (tùy chọn)
+
+Ứng dụng tiếp tục lưu và chạy offline bằng IndexedDB. Đồng bộ dùng Supabase
+Auth email magic link và bảng Postgres có RLS; không bắt buộc đăng nhập khi mở
+app. Mỗi phiên học được lưu theo thiết bị, còn lịch FSRS trên máy nhận được
+dựng lại từ lịch sử câu trả lời để không ghi đè các lượt học đồng thời.
+
+1. Tạo dự án Supabase và chạy
+   `supabase/migrations/20250616000000_create_study_sync_records.sql` trong SQL
+   Editor hoặc qua Supabase CLI.
+2. Trong Authentication > URL Configuration, thêm URL triển khai và
+   `http://localhost:5173` vào Site URL/Redirect URLs để magic link quay về app.
+3. Sao chép `.env.example` thành `.env.local`, rồi điền Project URL và anon
+   (publishable) key từ Supabase. Không dùng `service_role` key trong frontend.
+4. Chạy `npm run dev`, mở **Tiến bộ**, gửi magic link đến email và bấm
+   **Đồng bộ ngay** sau khi đăng nhập.
+5. Mở cùng tài khoản trên thiết bị thứ hai, đăng nhập và đồng bộ. Kiểm tra
+   phiên, lịch ôn và trạng thái bài học trên cả hai thiết bị trước khi xác nhận
+   cổng “hai thiết bị không mất dữ liệu”.
+
+Kiểm thử tự động mô phỏng luồng xuất dữ liệu ở thiết bị này và nhập/ghép trên
+thiết bị kia; xác nhận cloud thực tế cần cấu hình Supabase và thử trên hai
+thiết bị. Kiểm tra offline 30 phút và mobile qua HTTPS vẫn đang chờ chủ dự án
+kiểm tra.
+
 ## P2: Bài 0, nội dung 1–5 và luyện nói
 
 Trong màn hình **Bài học**, chọn Bài 0–5 để xem bảng kana, âm đặc biệt, pitch
@@ -43,7 +68,7 @@ npm run build
 
 Mở `/` để xem sáu màn hình mẫu: Hôm nay, Bài học, Phản xạ, Tự nói, Hội thoại
 và Tiến bộ. Điều hướng và các lựa chọn chính có thể bấm thử; nội dung mẫu được
-đánh dấu `[MOCK]`. AI, đồng bộ, tài khoản và chấm điểm chưa được triển khai.
+đánh dấu `[MOCK]`. AI và chấm điểm chưa được triển khai.
 
 Trang kiểm tra P0 vẫn truy cập được tại `/mic-test`.
 
