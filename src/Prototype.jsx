@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import CourseScreen from "./components/CourseScreen.jsx";
+import { ProgressScreen, ReflexScreen } from "./components/StudyScreens.jsx";
+import { initializeStudyData } from "./data/studyStore.js";
 
 const screens = [
   { id: "today", label: "Hôm nay", icon: "home" },
@@ -13,7 +15,7 @@ const screens = [
 const screenTitles = {
   today: ["Hôm nay", "Bắt đầu bằng một câu tiếng Nhật."],
   lesson: ["Bài học", "Luyện từng bước, nói thành lời."],
-  reflex: ["Phản xạ", "Nghe tình huống, đáp ngay bằng tiếng Nhật."],
+  reflex: ["Phản xạ", "Nói câu trả lời, tự đánh giá và lưu lịch ôn offline."],
   speaking: ["Tự nói", "Nói theo chủ đề, không cần dịch từng câu."],
   conversation: ["Hội thoại", "Tập tương tác trong tình huống quen thuộc."],
   progress: ["Tiến bộ", "Nhìn lại nhịp học và bước tiếp theo."],
@@ -47,14 +49,19 @@ function PrototypeBadge() {
 
 function ScreenHeading({ screen }) {
   const [title, subtitle] = screenTitles[screen];
+  const isP3 = screen === "reflex" || screen === "progress";
   return (
     <div className="screen-heading">
       <div>
-        <p className="screen-kicker">NIHONGO SPEAKING · {screen === "lesson" ? "P2" : "P1"}</p>
+        <p className="screen-kicker">NIHONGO SPEAKING · {screen === "lesson" ? "P2" : isP3 ? "P3" : "P1"}</p>
         <h1>{title}</h1>
         <p>{subtitle}</p>
       </div>
-      {screen === "lesson" ? <span className="p2-draft-badge">NỘI DUNG DRAFT</span> : <PrototypeBadge />}
+      {screen === "lesson"
+        ? <span className="p2-draft-badge">NỘI DUNG DRAFT</span>
+        : isP3
+          ? <span className="p3-phase-badge">LƯU CỤC BỘ</span>
+          : <PrototypeBadge />}
     </div>
   );
 }
@@ -111,43 +118,6 @@ function TodayScreen({ onStart }) {
 
 function LessonScreen() {
   return <CourseScreen />;
-}
-
-function ReflexScreen() {
-  const [showHint, setShowHint] = useState(false);
-  const [responded, setResponded] = useState(false);
-
-  return (
-    <div className="focus-layout">
-      <section className="surface-card reflex-card">
-        <span className="muted-pill">[MOCK] TÌNH HUỐNG 01</span>
-        <p className="screen-kicker">NGHE TÌNH HUỐNG · TRẢ LỜI TỰ NHIÊN</p>
-        <h2 lang="ja">はじめまして。お名前は？</h2>
-        <p className="translation">Rất vui được gặp. Bạn tên gì?</p>
-        <div className="situation-chip"><span className="situation-dot" /> Hai người vừa được giới thiệu</div>
-        <button className="record-button" onClick={() => setResponded(!responded)} type="button">
-          <span className="record-button-icon" />
-          {responded ? "Đã ghi nhận lượt thử · [MOCK]" : "Bấm để thử trả lời"}
-        </button>
-        <p className="supportive-line">Không có điểm số khi bạn đang nói.</p>
-        <div className="hint-row">
-          <button className="text-button" onClick={() => setShowHint(!showHint)} type="button">
-            {showHint ? "Ẩn gợi ý" : "Xem gợi ý"}
-          </button>
-          <span>Gợi ý tiếng Việt chỉ mở khi bạn cần</span>
-        </div>
-        {showHint && <div className="hint-box">Bạn có thể nói tên mình sau 「わたしは…です」. <span>[MOCK]</span></div>}
-        {responded && <p className="prototype-feedback" role="status">Lượt thử đã kết thúc. Đây chỉ là trạng thái mẫu của prototype.</p>}
-      </section>
-      <aside className="side-note">
-        <div className="side-note-icon"><Icon name="spark" /></div>
-        <p className="screen-kicker">MỤC TIÊU · [MOCK]</p>
-        <h3>Nghe xong, đáp ngay.</h3>
-        <p>Luyện câu quen thuộc đến khi bạn không cần dịch trong đầu.</p>
-        <div className="response-window"><span>3 giây</span><small>ngưỡng mục tiêu mẫu</small></div>
-      </aside>
-    </div>
-  );
 }
 
 function SpeakingScreen() {
@@ -250,59 +220,25 @@ function ConversationScreen() {
   );
 }
 
-function ProgressScreen() {
-  const [showReviewNote, setShowReviewNote] = useState(false);
-
-  return (
-    <>
-      <section className="progress-banner">
-        <div><p className="screen-kicker">NHỊP HỌC · [MOCK]</p><h2>Chậm rãi mà đều đặn.</h2><p>Tiến bộ đến từ những lần bạn thật sự mở miệng.</p></div>
-        <div className="week-dots" aria-label="Lịch luyện tập minh họa">
-          {["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((day, index) => (
-            <div className={index < 3 ? "week-day practiced" : "week-day"} key={day}>
-              <span>{day}</span><i>{index < 3 ? <Icon name="check" /> : "·"}</i>
-            </div>
-          ))}
-        </div>
-      </section>
-      <div className="content-grid progress-grid">
-        <section className="surface-card review-card">
-          <p className="screen-kicker">ÔN TẬP HÔM NAY · [MOCK]</p>
-          <h2>Giữ câu nói luôn sẵn sàng</h2>
-          <p>Ôn ngắt quãng giúp gọi lại câu đã học đúng lúc.</p>
-          <div className="review-summary"><strong>03</strong><span>câu mẫu đến hạn ôn<br /><small>Số liệu minh họa</small></span></div>
-          <button
-            className="button-primary"
-            onClick={() => setShowReviewNote(!showReviewNote)}
-            type="button"
-          >
-            {showReviewNote ? "Ẩn lượt ôn mẫu" : "Xem lượt ôn mẫu"} <Icon name="arrow" />
-          </button>
-          {showReviewNote && (
-            <p className="prototype-feedback" role="status">
-              Lượt ôn chỉ minh họa giao diện; lịch ôn thật chưa được triển khai.
-            </p>
-          )}
-        </section>
-        <section className="surface-card milestone-card">
-          <p className="screen-kicker">CỘT MỐC NÓI · [MOCK]</p>
-          <h2>Bước tiếp theo của bạn</h2>
-          <div className="milestone"><span className="milestone-icon">N5</span><div><b>Thử thách nói N5</b><small>Mở sau bài 25 · Chưa mở</small></div><span className="lock-label">CHƯA MỞ</span></div>
-          <div className="milestone"><span className="milestone-icon">N4</span><div><b>Thử thách nói N4</b><small>Mở sau bài 50 · Chưa mở</small></div><span className="lock-label">CHƯA MỞ</span></div>
-        </section>
-      </div>
-      <p className="honesty-note">Các trạng thái và số liệu trên màn này đều là dữ liệu mẫu, chưa phản ánh tiến độ thật.</p>
-    </>
-  );
-}
-
-function renderScreen(screen, setScreen) {
+function renderScreen(screen, setScreen, study) {
   switch (screen) {
     case "lesson": return <LessonScreen />;
-    case "reflex": return <ReflexScreen />;
+    case "reflex": return (
+      <ReflexScreen
+        initialMode={study.initialMode}
+        studyError={study.error}
+        studyReady={study.ready}
+      />
+    );
     case "speaking": return <SpeakingScreen />;
     case "conversation": return <ConversationScreen />;
-    case "progress": return <ProgressScreen />;
+    case "progress": return (
+      <ProgressScreen
+        onStartReview={study.startReview}
+        studyError={study.error}
+        studyReady={study.ready}
+      />
+    );
     default: return <TodayScreen onStart={() => setScreen("lesson")} />;
   }
 }
@@ -310,9 +246,34 @@ function renderScreen(screen, setScreen) {
 export default function Prototype() {
   const [activeScreen, setActiveScreen] = useState("today");
   const [menuOpen, setMenuOpen] = useState(false);
+  const [studyReady, setStudyReady] = useState(false);
+  const [studyError, setStudyError] = useState("");
+  const [initialStudyMode, setInitialStudyMode] = useState("lesson");
+
+  React.useEffect(() => {
+    let cancelled = false;
+    initializeStudyData()
+      .then(() => {
+        if (!cancelled) setStudyReady(true);
+      })
+      .catch((error) => {
+        console.error("Could not initialize local study storage.", error);
+        if (!cancelled) setStudyError(error instanceof Error ? error.message : "Không thể khởi tạo IndexedDB.");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   function navigateTo(screen) {
+    if (screen === "reflex") setInitialStudyMode("lesson");
     setActiveScreen(screen);
+    setMenuOpen(false);
+  }
+
+  function startReview() {
+    setInitialStudyMode("review");
+    setActiveScreen("reflex");
     setMenuOpen(false);
   }
 
@@ -350,13 +311,23 @@ export default function Prototype() {
         <header className="app-topbar">
           <div className="breadcrumb">Không gian luyện nói <span>/</span> <b>{screenTitles[activeScreen][0]}</b></div>
           <div className="topbar-actions">
-            {activeScreen === "lesson" ? <span className="p2-draft-badge">P2 · DRAFT</span> : <PrototypeBadge />}
+            {activeScreen === "lesson"
+              ? <span className="p2-draft-badge">P2 · DRAFT</span>
+              : activeScreen === "reflex" || activeScreen === "progress"
+                ? <span className="p3-phase-badge">P3</span>
+                : <PrototypeBadge />}
+            <OfflineBadge />
             <a className="mic-test-link" href="/mic-test"><Icon name="mic" /><span>Thử micro</span></a>
           </div>
         </header>
         <main className="app-main-content">
           <ScreenHeading screen={activeScreen} />
-          {renderScreen(activeScreen, navigateTo)}
+          {renderScreen(activeScreen, navigateTo, {
+            error: studyError,
+            initialMode: initialStudyMode,
+            ready: studyReady,
+            startReview,
+          })}
         </main>
       </div>
 
@@ -374,5 +345,47 @@ export default function Prototype() {
         ))}
       </nav>
     </div>
+  );
+}
+
+function OfflineBadge() {
+  const [online, setOnline] = useState(navigator.onLine);
+  const [offlineReady, setOfflineReady] = useState(Boolean(navigator.serviceWorker?.controller));
+  const [offlineError, setOfflineError] = useState(false);
+
+  React.useEffect(() => {
+    const updateOnline = () => setOnline(navigator.onLine);
+    const markReady = () => setOfflineReady(true);
+    const markError = () => setOfflineError(true);
+    window.addEventListener("online", updateOnline);
+    window.addEventListener("offline", updateOnline);
+    window.addEventListener("pwa-ready", markReady);
+    window.addEventListener("pwa-error", markError);
+    navigator.serviceWorker?.addEventListener("controllerchange", markReady);
+    return () => {
+      window.removeEventListener("online", updateOnline);
+      window.removeEventListener("offline", updateOnline);
+      window.removeEventListener("pwa-ready", markReady);
+      window.removeEventListener("pwa-error", markError);
+      navigator.serviceWorker?.removeEventListener("controllerchange", markReady);
+    };
+  }, []);
+
+  const label = !online
+    ? "Ngoại tuyến"
+    : offlineError
+      ? "Offline chưa khả dụng"
+      : import.meta.env.PROD
+        ? offlineReady ? "Offline sẵn sàng" : "Đang chuẩn bị offline"
+        : "Dữ liệu lưu cục bộ";
+
+  return (
+    <span
+      className={`network-status${online ? "" : " offline"}`}
+      role="status"
+      title={!online ? "Tiến độ và lịch ôn đang được lưu trên thiết bị này." : label}
+    >
+      {label}
+    </span>
   );
 }

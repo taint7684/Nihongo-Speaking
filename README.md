@@ -1,5 +1,28 @@
 # Nihongo Speaking
 
+## P3: Phản xạ, ôn tập và offline
+
+Màn **Phản xạ** lưu lịch FSRS, lượt đang làm và trạng thái từng bài trong
+IndexedDB. Mỗi phiên phản xạ có 10 câu; người học tự đánh giá, từ 8/10 lượt
+nhớ được thì bài chuyển sang **Đã qua**. Có thể kiểm tra lại sau 7 ngày để
+chuyển sang **Chắc**. Màn **Tiến bộ** hiển thị số câu đến hạn và trạng thái
+đã lưu trên thiết bị. Ứng dụng không tự nhận dạng lời nói hoặc chấm phát âm.
+
+PWA cache app shell và các asset nội bộ khi mở lần đầu có mạng. Để kiểm tra:
+
+```powershell
+npm test
+npm run build
+npm run preview
+```
+
+Mở URL preview khi online, chờ trạng thái **Offline sẵn sàng**, rồi dùng
+DevTools > Network > Offline và tải lại trang. Thực hiện một phiên phản xạ,
+đổi sang **Tiến bộ**, rồi tải lại để xác nhận phiên và tiến độ vẫn còn. Cổng
+P3 yêu cầu chủ dự án chạy trọn một phiên 30 phút offline; kiểm tra tự động
+không thay thế bước xác nhận thời lượng này. Dữ liệu chỉ nằm trong trình duyệt
+hiện tại; xóa dữ liệu trang sẽ xóa cả lịch học.
+
 ## P2: Bài 0, nội dung 1–5 và luyện nói
 
 Trong màn hình **Bài học**, chọn Bài 0–5 để xem bảng kana, âm đặc biệt, pitch

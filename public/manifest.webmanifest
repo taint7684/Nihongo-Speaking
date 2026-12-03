@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Nihongo Speaking",
+  "short_name": "Nihongo",
+  "description": "Luyện nói tiếng Nhật, lưu tiến độ trên thiết bị.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#f5f4ef",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
