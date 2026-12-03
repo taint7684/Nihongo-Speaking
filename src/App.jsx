@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import Prototype from "./Prototype.jsx";
 
 const VAD_THRESHOLD = 0.035;
 
@@ -25,7 +26,7 @@ function getMicrophoneError(error) {
   return `Không thể mở micro: ${error.message || error.name}`;
 }
 
-export default function App() {
+function MicrophoneTest() {
   const [recording, setRecording] = useState(false);
   const [voiceDetected, setVoiceDetected] = useState(false);
   const [level, setLevel] = useState(0);
@@ -242,4 +243,16 @@ export default function App() {
       </footer>
     </main>
   );
+}
+
+export default function App() {
+  const isMicrophoneTest = window.location.pathname === "/mic-test";
+
+  useEffect(() => {
+    document.title = isMicrophoneTest
+      ? "Thử giọng nói | Nihongo Speaking"
+      : "Luyện nói tiếng Nhật | Nihongo Speaking";
+  }, [isMicrophoneTest]);
+
+  return isMicrophoneTest ? <MicrophoneTest /> : <Prototype />;
 }

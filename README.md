@@ -1,5 +1,13 @@
 # Nihongo Speaking
 
+## P1: prototype UI
+
+Mở `/` để xem sáu màn hình mẫu: Hôm nay, Bài học, Phản xạ, Tự nói, Hội thoại
+và Tiến bộ. Điều hướng và các lựa chọn chính có thể bấm thử; nội dung mẫu được
+đánh dấu `[MOCK]`. AI, đồng bộ, tài khoản và chấm điểm chưa được triển khai.
+
+Trang kiểm tra P0 vẫn truy cập được tại `/mic-test`.
+
 ## P0: thử micro, VAD và audio
 
 Yêu cầu: Node.js 20.19+ hoặc 22.12+.
