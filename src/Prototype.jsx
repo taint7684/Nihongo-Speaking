@@ -2,8 +2,7 @@ import React, { useState } from "react";
 import CourseScreen from "./components/CourseScreen.jsx";
 import { ProgressScreen, ReflexScreen } from "./components/StudyScreens.jsx";
 import { initializeStudyData } from "./data/studyStore.js";
-
-const P5Screens = React.lazy(() => import("./features/p5/P5Screens.jsx"));
+import P5Screens from "./features/p5/P5Screens.jsx";
 
 const screens = [
   { id: "today", label: "Hôm nay", icon: "home" },
@@ -19,8 +18,8 @@ const screenTitles = {
   lesson: ["Bài học", "Luyện từng bước, nói thành lời."],
   reflex: ["Phản xạ", "Nói câu trả lời, tự đánh giá và lưu lịch ôn offline."],
   speaking: ["Tự nói", "Bốn level nói theo 50 Reference của lộ trình."],
-  conversation: ["Hội thoại", "Nhập vai theo kịch bản Reference, không dùng AI."],
-  progress: ["Tiến bộ", "Theo dõi lịch ôn P3 và quy trình nói P5."],
+  conversation: ["Hội thoại", "Nhập vai theo kịch bản Reference hoặc luyện Mission với AI tùy chọn."],
+  progress: ["Tiến bộ", "Theo dõi lịch ôn, tiến độ từng bài và kiểm tra nói N5/N4."],
 };
 
 function Icon({ name }) {
@@ -123,8 +122,7 @@ function TodayScreen({ onStart }) {
 }
 
 function LessonScreen({ lesson, onLessonChange }) {
-  const courseLesson = lesson <= 5 ? lesson : 1;
-  return <CourseScreen lessonNumber={courseLesson} onLessonChange={onLessonChange} />;
+  return <CourseScreen lessonNumber={lesson} onLessonChange={onLessonChange} />;
 }
 
 function renderScreen(screen, setScreen, study, p5) {
@@ -133,6 +131,7 @@ function renderScreen(screen, setScreen, study, p5) {
       return <LessonScreen lesson={p5.lesson} onLessonChange={p5.setLesson} />;
     case "reflex": return (
       <ReflexScreen
+        initialLesson={p5.lesson}
         initialMode={study.initialMode}
         studyError={study.error}
         studyReady={study.ready}
@@ -141,14 +140,12 @@ function renderScreen(screen, setScreen, study, p5) {
     case "speaking":
     case "conversation":
       return (
-        <React.Suspense fallback={<p className="p3-inline-status" role="status">Đang tải Reference…</p>}>
-          <P5Screens
-            lesson={p5.lesson}
-            onLessonChange={p5.setLesson}
-            onNavigate={setScreen}
-            screen={screen}
-          />
-        </React.Suspense>
+        <P5Screens
+          lesson={p5.lesson}
+          onLessonChange={p5.setLesson}
+          onNavigate={setScreen}
+          screen={screen}
+        />
       );
     case "progress": return (
       <ProgressScreen
@@ -186,7 +183,6 @@ export default function Prototype() {
 
   function navigateTo(screen) {
     if (screen === "reflex") setInitialStudyMode("lesson");
-    if (screen === "lesson" && p5Lesson > 5) setP5Lesson(1);
     if ((screen === "speaking" || screen === "conversation") && p5Lesson < 1) {
       setP5Lesson(1);
     }
@@ -207,7 +203,7 @@ export default function Prototype() {
           <span className="app-brand-mark">日</span>
           <span>Nihongo<br />Speaking</span>
         </a>
-        <div className="sidebar-course"><span className="course-dot" /> LỘ TRÌNH N5 <span className="mock-inline">[MOCK]</span></div>
+        <div className="sidebar-course"><span className="course-dot" /> LỘ TRÌNH N5–N4</div>
         <nav className="primary-nav" aria-label="Điều hướng chính">
           {screens.map((screen) => (
             <button

@@ -1,5 +1,38 @@
 # Nihongo Speaking
 
+## P7 · 1.000 câu và kiểm tra nói
+
+**Bài học** và **Phản xạ** có nội dung cho cả 50 bài. Mỗi bài có 20 câu giao tiếp
+và một Reference kèm hướng dẫn. Câu mới được lưu theo lô trong
+[`data/sentences`](data/sentences/) và đang ở trạng thái `draft`. Bài 0 về âm
+tiếng Nhật vẫn truy cập được trong **Bài học**.
+
+Trong **Tiến bộ**, bài kiểm tra nói N5 mở khi Bài 25 đạt “Đã qua” và N4 mở
+khi Bài 50 đạt “Đã qua”. Mỗi bài có phản xạ, nói độc thoại và hội thoại theo
+tình huống. Đồng hồ và kết quả tự đánh giá chạy cục bộ.
+
+```powershell
+npm run check:p7
+npm test
+npm run build
+```
+
+## P6 · Free Talk, Coach và Mission
+
+Free Talk và Coach nằm trong **Tự nói**. Mission nằm trong **Hội thoại**.
+AI tắt khi vào nhóm màn luyện và chỉ gửi câu nhập sau khi người dùng đồng ý
+và bấm gửi. Các màn dùng câu gợi ý, hướng dẫn hoặc lượt thoại có sẵn khi AI
+tắt, lỗi hoặc quá thời gian chờ.
+
+1. Dùng dự án Google AI Studio thuộc Free tier và lưu khóa trong Supabase
+   Edge Function Secrets với tên `GEMINI_API_KEY`.
+2. Triển khai `supabase functions deploy gemini-practice --project-ref <project-ref>`.
+3. Cấu hình Supabase frontend như P4, đăng nhập qua **Đồng bộ**, rồi bật AI trong
+   màn luyện để kiểm tra. Function xác thực access token qua Supabase Auth.
+
+Lô câu mới dùng [phạm vi ngữ pháp](data/grammar-scope.json) từ bộ 50 Reference.
+[L01–L05](data/sentences/L01-L05.json) gồm 100 câu ở trạng thái `draft`.
+
 ## P3: Phản xạ, ôn tập và offline
 
 Màn **Phản xạ** lưu lịch FSRS, lượt đang làm và trạng thái từng bài trong

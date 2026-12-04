@@ -1,0 +1,2120 @@
+[
+  {
+    "id": "L31-001",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "図書館で勉強しようと思っています。",
+    "kana": "としょかんでべんきょうしようとおもっています。",
+    "vi": "Tôi đang định học ở thư viện.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "意向形＋と思っています"
+    ],
+    "chunks": [
+      "図書館で勉強しようと思っています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-002",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "週末は美術館へ行くつもりです。",
+    "kana": "しゅうまつはびじゅつかんへいくつもりです。",
+    "vi": "Cuối tuần tôi định đi bảo tàng mỹ thuật.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "週末は美術館へ行くつもりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-003",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "週末は部屋を片付けるつもりです。",
+    "kana": "しゅうまつはへやをかたづけるつもりです。",
+    "vi": "Cuối tuần tôi định dọn phòng.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "週末は部屋を片付けるつもりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-004",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "週末は友達に電話するつもりです。",
+    "kana": "しゅうまつはともだちにでんわするつもりです。",
+    "vi": "Cuối tuần tôi định gọi điện cho bạn.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "週末は友達に電話するつもりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-005",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "週末は駅で会うつもりです。",
+    "kana": "しゅうまつはえきであうつもりです。",
+    "vi": "Cuối tuần tôi định gặp ở ga.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "週末は駅で会うつもりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-006",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "土曜日は図書館で勉強する予定です。",
+    "kana": "どようびはとしょかんでべんきょうするよていです。",
+    "vi": "Theo kế hoạch, thứ Bảy tôi sẽ học ở thư viện.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "土曜日は図書館で勉強する予定です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-007",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "土曜日は美術館へ行く予定です。",
+    "kana": "どようびはびじゅつかんへいくよていです。",
+    "vi": "Theo kế hoạch, thứ Bảy tôi sẽ đi bảo tàng mỹ thuật.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "土曜日は美術館へ行く予定です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-008",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "土曜日は部屋を片付ける予定です。",
+    "kana": "どようびはへやをかたづけるよていです。",
+    "vi": "Theo kế hoạch, thứ Bảy tôi sẽ dọn phòng.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "土曜日は部屋を片付ける予定です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-009",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "土曜日は友達に電話する予定です。",
+    "kana": "どようびはともだちにでんわするよていです。",
+    "vi": "Theo kế hoạch, thứ Bảy tôi sẽ gọi điện cho bạn.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "土曜日は友達に電話する予定です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-010",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "土曜日は駅で会う予定です。",
+    "kana": "どようびはえきであうよていです。",
+    "vi": "Theo kế hoạch, thứ Bảy tôi sẽ gặp ở ga.",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "土曜日は駅で会う予定です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-011",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "何時に図書館で勉強する予定ですか。",
+    "kana": "なんじにとしょかんでべんきょうするよていですか。",
+    "vi": "Bạn dự định học ở thư viện lúc mấy giờ?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "何時に図書館で勉強する予定ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-012",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "何時に美術館へ行く予定ですか。",
+    "kana": "なんじにびじゅつかんへいくよていですか。",
+    "vi": "Bạn dự định đi bảo tàng mỹ thuật lúc mấy giờ?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "何時に美術館へ行く予定ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-013",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "何時に部屋を片付ける予定ですか。",
+    "kana": "なんじにへやをかたづけるよていですか。",
+    "vi": "Bạn dự định dọn phòng lúc mấy giờ?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "何時に部屋を片付ける予定ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-014",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "何時に友達に電話する予定ですか。",
+    "kana": "なんじにともだちにでんわするよていですか。",
+    "vi": "Bạn dự định gọi điện cho bạn lúc mấy giờ?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "何時に友達に電話する予定ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-015",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "何時に駅で会う予定ですか。",
+    "kana": "なんじにえきであうよていですか。",
+    "vi": "Bạn dự định gặp ở ga lúc mấy giờ?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋予定です"
+    ],
+    "chunks": [
+      "何時に駅で会う予定ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-016",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "明日も図書館で勉強するつもりですか。",
+    "kana": "あしたもとしょかんでべんきょうするつもりですか。",
+    "vi": "Ngày mai bạn cũng định học ở thư viện à?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "明日も図書館で勉強するつもりですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-017",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "明日も美術館へ行くつもりですか。",
+    "kana": "あしたもびじゅつかんへいくつもりですか。",
+    "vi": "Ngày mai bạn cũng định đi bảo tàng mỹ thuật à?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "明日も美術館へ行くつもりですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-018",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "明日も部屋を片付けるつもりですか。",
+    "kana": "あしたもへやをかたづけるつもりですか。",
+    "vi": "Ngày mai bạn cũng định dọn phòng à?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "明日も部屋を片付けるつもりですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-019",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "明日も友達に電話するつもりですか。",
+    "kana": "あしたもともだちにでんわするつもりですか。",
+    "vi": "Ngày mai bạn cũng định gọi điện cho bạn à?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "明日も友達に電話するつもりですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L31-020",
+    "lesson": 31,
+    "level": "N4",
+    "ja": "明日も駅で会うつもりですか。",
+    "kana": "あしたもえきであうつもりですか。",
+    "vi": "Ngày mai bạn cũng định gặp ở ga à?",
+    "situation_ja": "夏休みの計画",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋つもりです"
+    ],
+    "chunks": [
+      "明日も駅で会うつもりですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-001",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今日は早く寝たほうがいいです。",
+    "kana": "きょうははやくねたほうがいいです。",
+    "vi": "Hôm nay bạn nên ngủ sớm.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "今日は早く寝たほうがいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-002",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今日は薬を飲んだほうがいいです。",
+    "kana": "きょうはくすりをのんだほうがいいです。",
+    "vi": "Hôm nay bạn nên uống thuốc.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "今日は薬を飲んだほうがいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-003",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今日は水を飲んだほうがいいです。",
+    "kana": "きょうはみずをのんだほうがいいです。",
+    "vi": "Hôm nay bạn nên uống nước.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "今日は水を飲んだほうがいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-004",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今日は病院へ行ったほうがいいです。",
+    "kana": "きょうはびょういんへいったほうがいいです。",
+    "vi": "Hôm nay bạn nên đi bệnh viện.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "今日は病院へ行ったほうがいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-005",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今日は仕事を休んだほうがいいです。",
+    "kana": "きょうはしごとをやすんだほうがいいです。",
+    "vi": "Hôm nay bạn nên nghỉ làm.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "今日は仕事を休んだほうがいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-006",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日も早く寝たほうがいいですか。",
+    "kana": "あしたもはやくねたほうがいいですか。",
+    "vi": "Ngày mai tôi cũng nên ngủ sớm à?",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "明日も早く寝たほうがいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-007",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日も薬を飲んだほうがいいですか。",
+    "kana": "あしたもくすりをのんだほうがいいですか。",
+    "vi": "Ngày mai tôi cũng nên uống thuốc à?",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "明日も薬を飲んだほうがいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-008",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日も水を飲んだほうがいいですか。",
+    "kana": "あしたもみずをのんだほうがいいですか。",
+    "vi": "Ngày mai tôi cũng nên uống nước à?",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "明日も水を飲んだほうがいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-009",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日も病院へ行ったほうがいいですか。",
+    "kana": "あしたもびょういんへいったほうがいいですか。",
+    "vi": "Ngày mai tôi cũng nên đi bệnh viện à?",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "明日も病院へ行ったほうがいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-010",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日も仕事を休んだほうがいいですか。",
+    "kana": "あしたもしごとをやすんだほうがいいですか。",
+    "vi": "Ngày mai tôi cũng nên nghỉ làm à?",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "Vたほうがいいです"
+    ],
+    "chunks": [
+      "明日も仕事を休んだほうがいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-011",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日は雨が降るでしょう。",
+    "kana": "あしたはあめがふるでしょう。",
+    "vi": "Dự báo ngày mai trời mưa.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋でしょう"
+    ],
+    "chunks": [
+      "明日は雨が降るでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-012",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日は風が強くなるでしょう。",
+    "kana": "あしたはかぜがつよくなるでしょう。",
+    "vi": "Dự báo ngày mai gió mạnh lên.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋でしょう"
+    ],
+    "chunks": [
+      "明日は風が強くなるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-013",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日は午後は晴れるでしょう。",
+    "kana": "あしたはごごははれるでしょう。",
+    "vi": "Dự báo ngày mai chiều trời quang.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋でしょう"
+    ],
+    "chunks": [
+      "明日は午後は晴れるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-014",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日は夕方は寒くなるでしょう。",
+    "kana": "あしたはゆうがたはさむくなるでしょう。",
+    "vi": "Dự báo ngày mai chiều tối trời lạnh hơn.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋でしょう"
+    ],
+    "chunks": [
+      "明日は夕方は寒くなるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-015",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "明日は雪が積もるでしょう。",
+    "kana": "あしたはゆきがつもるでしょう。",
+    "vi": "Dự báo ngày mai tuyết đọng lại.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋でしょう"
+    ],
+    "chunks": [
+      "明日は雪が積もるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-016",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今週は雨が降るかもしれません。",
+    "kana": "こんしゅうはあめがふるかもしれません。",
+    "vi": "Tuần này có thể trời mưa.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かもしれません"
+    ],
+    "chunks": [
+      "今週は雨が降るかもしれません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-017",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今週は風が強くなるかもしれません。",
+    "kana": "こんしゅうはかぜがつよくなるかもしれません。",
+    "vi": "Tuần này có thể gió mạnh lên.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かもしれません"
+    ],
+    "chunks": [
+      "今週は風が強くなるかもしれません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-018",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今週は午後は晴れるかもしれません。",
+    "kana": "こんしゅうはごごははれるかもしれません。",
+    "vi": "Tuần này có thể chiều trời quang.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かもしれません"
+    ],
+    "chunks": [
+      "今週は午後は晴れるかもしれません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-019",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今週は夕方は寒くなるかもしれません。",
+    "kana": "こんしゅうはゆうがたはさむくなるかもしれません。",
+    "vi": "Tuần này có thể chiều tối trời lạnh hơn.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かもしれません"
+    ],
+    "chunks": [
+      "今週は夕方は寒くなるかもしれません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L32-020",
+    "lesson": 32,
+    "level": "N4",
+    "ja": "今週は雪が積もるかもしれません。",
+    "kana": "こんしゅうはゆきがつもるかもしれません。",
+    "vi": "Tuần này có thể tuyết đọng lại.",
+    "situation_ja": "風邪と明日の天気",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かもしれません"
+    ],
+    "chunks": [
+      "今週は雪が積もるかもしれません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-001",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「止まれ」です。",
+    "kana": "「とまれ」です。",
+    "vi": "Biển ghi «dừng lại».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "命令形"
+    ],
+    "chunks": [
+      "「止まれ」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-002",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「急げ」です。",
+    "kana": "「いそげ」です。",
+    "vi": "Biển ghi «nhanh lên».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "命令形"
+    ],
+    "chunks": [
+      "「急げ」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-003",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「右へ曲がれ」です。",
+    "kana": "「みぎへまがれ」です。",
+    "vi": "Biển ghi «rẽ phải».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "命令形"
+    ],
+    "chunks": [
+      "「右へ曲がれ」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-004",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「離れろ」です。",
+    "kana": "「はなれろ」です。",
+    "vi": "Biển ghi «lùi ra xa».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "命令形"
+    ],
+    "chunks": [
+      "「離れろ」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-005",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「入るな」です。",
+    "kana": "「はいるな」です。",
+    "vi": "Biển ghi «cấm vào».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "禁止形"
+    ],
+    "chunks": [
+      "「入るな」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-006",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「触るな」です。",
+    "kana": "「さわるな」です。",
+    "vi": "Biển ghi «cấm chạm vào».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "禁止形"
+    ],
+    "chunks": [
+      "「触るな」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-007",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「曲がるな」です。",
+    "kana": "「まがるな」です。",
+    "vi": "Biển ghi «cấm rẽ».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "禁止形"
+    ],
+    "chunks": [
+      "「曲がるな」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-008",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「近づくな」です。",
+    "kana": "「ちかづくな」です。",
+    "vi": "Biển ghi «cấm đến gần».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "禁止形"
+    ],
+    "chunks": [
+      "「近づくな」です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-009",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "看板に「入るな」と書いてあります。",
+    "kana": "かんばんに「はいるな」とかいてあります。",
+    "vi": "Trên biển có ghi «cấm vào».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と書いてあります",
+      "禁止形"
+    ],
+    "chunks": [
+      "看板に「入るな」と書いてあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-010",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "看板に「触るな」と書いてあります。",
+    "kana": "かんばんに「さわるな」とかいてあります。",
+    "vi": "Trên biển có ghi «cấm chạm vào».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と書いてあります",
+      "禁止形"
+    ],
+    "chunks": [
+      "看板に「触るな」と書いてあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-011",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "看板に「曲がるな」と書いてあります。",
+    "kana": "かんばんに「まがるな」とかいてあります。",
+    "vi": "Trên biển có ghi «cấm rẽ».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と書いてあります",
+      "禁止形"
+    ],
+    "chunks": [
+      "看板に「曲がるな」と書いてあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-012",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "看板に「近づくな」と書いてあります。",
+    "kana": "かんばんに「ちかづくな」とかいてあります。",
+    "vi": "Trên biển có ghi «cấm đến gần».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と書いてあります",
+      "禁止形"
+    ],
+    "chunks": [
+      "看板に「近づくな」と書いてあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-013",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「止まれ」は「止まってください」という意味です。",
+    "kana": "「とまれ」は「とまってください」といういみです。",
+    "vi": "«dừng lại» có nghĩa là «vui lòng dừng lại».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～という意味です",
+      "命令形"
+    ],
+    "chunks": [
+      "「止まれ」は「止まってください」という意味です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-014",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「急げ」は「急いでください」という意味です。",
+    "kana": "「いそげ」は「いそいでください」といういみです。",
+    "vi": "«nhanh lên» có nghĩa là «vui lòng nhanh lên».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～という意味です",
+      "命令形"
+    ],
+    "chunks": [
+      "「急げ」は「急いでください」という意味です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-015",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「右へ曲がれ」は「右へ曲がってください」という意味です。",
+    "kana": "「みぎへまがれ」は「みぎへまがってください」といういみです。",
+    "vi": "«rẽ phải» có nghĩa là «vui lòng rẽ phải».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～という意味です",
+      "命令形"
+    ],
+    "chunks": [
+      "「右へ曲がれ」は「右へ曲がってください」という意味です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-016",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「離れろ」は「離れてください」という意味です。",
+    "kana": "「はなれろ」は「はなれてください」といういみです。",
+    "vi": "«lùi ra xa» có nghĩa là «vui lòng lùi ra xa».",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～という意味です",
+      "命令形"
+    ],
+    "chunks": [
+      "「離れろ」は「離れてください」という意味です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-017",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「会議は延期です」と伝えていただけませんか。",
+    "kana": "「かいぎはえんきです」とつたえていただけませんか。",
+    "vi": "Anh/chị nhắn giúp «cuộc họp hoãn lại» được không ạ?",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と伝えていただけませんか"
+    ],
+    "chunks": [
+      "「会議は延期です」と伝えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-018",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「明日は休みです」と伝えていただけませんか。",
+    "kana": "「あしたはやすみです」とつたえていただけませんか。",
+    "vi": "Anh/chị nhắn giúp «ngày mai nghỉ» được không ạ?",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と伝えていただけませんか"
+    ],
+    "chunks": [
+      "「明日は休みです」と伝えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-019",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「入口は東側です」と伝えていただけませんか。",
+    "kana": "「いりぐちはひがしがわです」とつたえていただけませんか。",
+    "vi": "Anh/chị nhắn giúp «lối vào ở phía đông» được không ạ?",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と伝えていただけませんか"
+    ],
+    "chunks": [
+      "「入口は東側です」と伝えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L33-020",
+    "lesson": 33,
+    "level": "N4",
+    "ja": "「受付は九時からです」と伝えていただけませんか。",
+    "kana": "「うけつけはくじからです」とつたえていただけませんか。",
+    "vi": "Anh/chị nhắn giúp «quầy tiếp nhận mở từ chín giờ» được không ạ?",
+    "situation_ja": "駐車場と伝言",
+    "register": "polite",
+    "grammar": [
+      "～と伝えていただけませんか"
+    ],
+    "chunks": [
+      "「受付は九時からです」と伝えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-001",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "レシピのとおりにスープを作ります。",
+    "kana": "れしぴのとおりにすーぷをつくります。",
+    "vi": "Tôi làm súp theo công thức.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Nのとおりに"
+    ],
+    "chunks": [
+      "レシピのとおりにスープを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-002",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "写真のとおりにサラダを作ります。",
+    "kana": "しゃしんのとおりにさらだをつくります。",
+    "vi": "Tôi làm salad theo bức ảnh.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Nのとおりに"
+    ],
+    "chunks": [
+      "写真のとおりにサラダを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-003",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "説明書のとおりにご飯を作ります。",
+    "kana": "せつめいしょのとおりにごはんをつくります。",
+    "vi": "Tôi làm cơm theo hướng dẫn.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Nのとおりに"
+    ],
+    "chunks": [
+      "説明書のとおりにご飯を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-004",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "献立表のとおりに卵焼きを作ります。",
+    "kana": "こんだてひょうのとおりにたまごやきをつくります。",
+    "vi": "Tôi làm trứng cuộn theo thực đơn.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Nのとおりに"
+    ],
+    "chunks": [
+      "献立表のとおりに卵焼きを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-005",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "母のメモのとおりにお茶を作ります。",
+    "kana": "ははのめものとおりにおちゃをつくります。",
+    "vi": "Tôi làm trà theo ghi chú của mẹ.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Nのとおりに"
+    ],
+    "chunks": [
+      "母のメモのとおりにお茶を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-006",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "野菜を切ったあとで、スープを作ります。",
+    "kana": "やさいをきったあとで、すーぷをつくります。",
+    "vi": "Sau khi thái rau, tôi làm súp.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Vたあとで"
+    ],
+    "chunks": [
+      "スープを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-007",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "野菜を洗ったあとで、サラダを作ります。",
+    "kana": "やさいをあらったあとで、さらだをつくります。",
+    "vi": "Sau khi rửa rau, tôi làm salad.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Vたあとで"
+    ],
+    "chunks": [
+      "サラダを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-008",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "米を洗ったあとで、ご飯を作ります。",
+    "kana": "こめをあらったあとで、ごはんをつくります。",
+    "vi": "Sau khi vo gạo, tôi làm cơm.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Vたあとで"
+    ],
+    "chunks": [
+      "ご飯を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-009",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "卵を割ったあとで、卵焼きを作ります。",
+    "kana": "たまごをわったあとで、たまごやきをつくります。",
+    "vi": "Sau khi đập trứng, tôi làm trứng cuộn.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Vたあとで"
+    ],
+    "chunks": [
+      "卵焼きを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-010",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "お湯を沸かしたあとで、お茶を作ります。",
+    "kana": "おゆをわかしたあとで、おちゃをつくります。",
+    "vi": "Sau khi đun nước, tôi làm trà.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "Vたあとで"
+    ],
+    "chunks": [
+      "お茶を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-011",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "塩を入れないでスープを作ります。",
+    "kana": "しおをいれないですーぷをつくります。",
+    "vi": "Tôi làm súp mà không cho muối.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "塩を入れないでスープを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-012",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "油を使わないでサラダを作ります。",
+    "kana": "あぶらをつかわないでさらだをつくります。",
+    "vi": "Tôi làm salad mà không dùng dầu.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "油を使わないでサラダを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-013",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "豆を入れないでご飯を作ります。",
+    "kana": "まめをいれないでごはんをつくります。",
+    "vi": "Tôi làm cơm mà không cho đậu.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "豆を入れないでご飯を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-014",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "砂糖を入れないで卵焼きを作ります。",
+    "kana": "さとうをいれないでたまごやきをつくります。",
+    "vi": "Tôi làm trứng cuộn mà không cho đường.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "砂糖を入れないで卵焼きを作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-015",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "牛乳を入れないでお茶を作ります。",
+    "kana": "ぎゅうにゅうをいれないでおちゃをつくります。",
+    "vi": "Tôi làm trà mà không cho sữa.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "牛乳を入れないでお茶を作ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-016",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "塩を入れないでスープを作ってください。",
+    "kana": "しおをいれないですーぷをつくってください。",
+    "vi": "Vui lòng làm súp mà không cho muối.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "塩を入れないでスープを作ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-017",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "油を使わないでサラダを作ってください。",
+    "kana": "あぶらをつかわないでさらだをつくってください。",
+    "vi": "Vui lòng làm salad mà không dùng dầu.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "油を使わないでサラダを作ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-018",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "豆を入れないでご飯を作ってください。",
+    "kana": "まめをいれないでごはんをつくってください。",
+    "vi": "Vui lòng làm cơm mà không cho đậu.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "豆を入れないでご飯を作ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-019",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "砂糖を入れないで卵焼きを作ってください。",
+    "kana": "さとうをいれないでたまごやきをつくってください。",
+    "vi": "Vui lòng làm trứng cuộn mà không cho đường.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "砂糖を入れないで卵焼きを作ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L34-020",
+    "lesson": 34,
+    "level": "N4",
+    "ja": "牛乳を入れないでお茶を作ってください。",
+    "kana": "ぎゅうにゅうをいれないでおちゃをつくってください。",
+    "vi": "Vui lòng làm trà mà không cho sữa.",
+    "situation_ja": "晩ごはんの準備",
+    "register": "polite",
+    "grammar": [
+      "VないでV"
+    ],
+    "chunks": [
+      "牛乳を入れないでお茶を作ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-001",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "地図を見れば、道が分かります。",
+    "kana": "ちずをみれば、みちがわかります。",
+    "vi": "Nếu xem bản đồ, bạn sẽ biết đường.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "道が分かります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-002",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "右へ行けば、入口が見えます。",
+    "kana": "みぎへいけば、いりぐちがみえます。",
+    "vi": "Nếu đi sang phải, bạn sẽ thấy lối vào.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "入口が見えます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-003",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "窓口で聞けば、時刻が分かります。",
+    "kana": "まどぐちできけば、じこくがわかります。",
+    "vi": "Nếu hỏi ở quầy, bạn sẽ biết giờ.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "時刻が分かります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-004",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "次の電車に乗れば、空港へ行けます。",
+    "kana": "つぎのでんしゃにのれば、くうこうへいけます。",
+    "vi": "Nếu lên chuyến tàu tiếp theo, bạn sẽ đến được sân bay.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "空港へ行けます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-005",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "この橋を渡れば、公園へ行けます。",
+    "kana": "このはしをわたれば、こうえんへいけます。",
+    "vi": "Nếu qua cây cầu này, bạn sẽ đến được công viên.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "公園へ行けます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-006",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "地図を見れば、道が分かりますか。",
+    "kana": "ちずをみれば、みちがわかりますか。",
+    "vi": "Nếu xem bản đồ, tôi có thể biết đường không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "道が分かりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-007",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "右へ行けば、入口が見えますか。",
+    "kana": "みぎへいけば、いりぐちがみえますか。",
+    "vi": "Nếu đi sang phải, tôi có thể thấy lối vào không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "入口が見えますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-008",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "窓口で聞けば、時刻が分かりますか。",
+    "kana": "まどぐちできけば、じこくがわかりますか。",
+    "vi": "Nếu hỏi ở quầy, tôi có thể biết giờ không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "時刻が分かりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-009",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "次の電車に乗れば、空港へ行けますか。",
+    "kana": "つぎのでんしゃにのれば、くうこうへいけますか。",
+    "vi": "Nếu lên chuyến tàu tiếp theo, tôi có thể đến được sân bay không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "空港へ行けますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-010",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "この橋を渡れば、公園へ行けますか。",
+    "kana": "このはしをわたれば、こうえんへいけますか。",
+    "vi": "Nếu qua cây cầu này, tôi có thể đến được công viên không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Vば",
+      "条件形＋可能表現"
+    ],
+    "chunks": [
+      "公園へ行けますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-011",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "駅なら、正面です。",
+    "kana": "えきなら、しょうめんです。",
+    "vi": "Nếu bạn tìm ga, thì ở ngay phía trước.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "正面です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-012",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "図書館なら、左です。",
+    "kana": "としょかんなら、ひだりです。",
+    "vi": "Nếu bạn tìm thư viện, thì ở bên trái.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "左です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-013",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "バス停なら、外です。",
+    "kana": "ばすていなら、そとです。",
+    "vi": "Nếu bạn tìm trạm xe buýt, thì ở bên ngoài.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "外です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-014",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "空港なら、次の駅です。",
+    "kana": "くうこうなら、つぎのえきです。",
+    "vi": "Nếu bạn tìm sân bay, thì ở ga tiếp theo.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "次の駅です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-015",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "公園なら、橋の向こうです。",
+    "kana": "こうえんなら、はしのむこうです。",
+    "vi": "Nếu bạn tìm công viên, thì ở bên kia cầu.",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "橋の向こうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-016",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "駅なら、正面ですか。",
+    "kana": "えきなら、しょうめんですか。",
+    "vi": "Nếu đang tìm ga, có phải ở ngay phía trước không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "正面ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-017",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "図書館なら、左ですか。",
+    "kana": "としょかんなら、ひだりですか。",
+    "vi": "Nếu đang tìm thư viện, có phải ở bên trái không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "左ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-018",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "バス停なら、外ですか。",
+    "kana": "ばすていなら、そとですか。",
+    "vi": "Nếu đang tìm trạm xe buýt, có phải ở bên ngoài không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "外ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-019",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "空港なら、次の駅ですか。",
+    "kana": "くうこうなら、つぎのえきですか。",
+    "vi": "Nếu đang tìm sân bay, có phải ở ga tiếp theo không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "次の駅ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L35-020",
+    "lesson": 35,
+    "level": "N4",
+    "ja": "公園なら、橋の向こうですか。",
+    "kana": "こうえんなら、はしのむこうですか。",
+    "vi": "Nếu đang tìm công viên, có phải ở bên kia cầu không?",
+    "situation_ja": "駅への行き方",
+    "register": "polite",
+    "grammar": [
+      "Nなら"
+    ],
+    "chunks": [
+      "橋の向こうですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

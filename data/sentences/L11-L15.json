@@ -1,0 +1,2112 @@
+[
+  {
+    "id": "L11-001",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "りんごを三つ買います。",
+    "kana": "りんごをみっつかいます。",
+    "vi": "Tôi mua ba táo.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "りんごを三つ買います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-002",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "切符を二枚買います。",
+    "kana": "きっぷをにまいかいます。",
+    "vi": "Tôi mua hai vé.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "切符を二枚買います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-003",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "ノートを五冊買います。",
+    "kana": "のーとをごさつかいます。",
+    "vi": "Tôi mua năm vở.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "ノートを五冊買います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-004",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "鉛筆を四本買います。",
+    "kana": "えんぴつをよんほんかいます。",
+    "vi": "Tôi mua bốn bút chì.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "鉛筆を四本買います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-005",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "椅子を六脚買います。",
+    "kana": "いすをろっきゃくかいます。",
+    "vi": "Tôi mua sáu ghế.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "椅子を六脚買います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-006",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "りんごを三つください。",
+    "kana": "りんごをみっつください。",
+    "vi": "Cho tôi ba táo.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "数量詞＋ください"
+    ],
+    "chunks": [
+      "りんごを三つください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-007",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "切符を二枚ください。",
+    "kana": "きっぷをにまいください。",
+    "vi": "Cho tôi hai vé.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "数量詞＋ください"
+    ],
+    "chunks": [
+      "切符を二枚ください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-008",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "ノートを五冊ください。",
+    "kana": "のーとをごさつください。",
+    "vi": "Cho tôi năm vở.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "数量詞＋ください"
+    ],
+    "chunks": [
+      "ノートを五冊ください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-009",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "鉛筆を四本ください。",
+    "kana": "えんぴつをよんほんください。",
+    "vi": "Cho tôi bốn bút chì.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "数量詞＋ください"
+    ],
+    "chunks": [
+      "鉛筆を四本ください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-010",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "椅子を六脚ください。",
+    "kana": "いすをろっきゃくください。",
+    "vi": "Cho tôi sáu ghế.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "数量詞＋ください"
+    ],
+    "chunks": [
+      "椅子を六脚ください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-011",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "週に二回、映画を見ます。",
+    "kana": "しゅうににかい、えいがをみます。",
+    "vi": "Tôi xem phim hai lần một tuần.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "期間に～回"
+    ],
+    "chunks": [
+      "映画を見ます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-012",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "週に二回、泳ぎます。",
+    "kana": "しゅうににかい、およぎます。",
+    "vi": "Tôi bơi hai lần một tuần.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "期間に～回"
+    ],
+    "chunks": [
+      "泳ぎます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-013",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "週に二回、散歩します。",
+    "kana": "しゅうににかい、さんぽします。",
+    "vi": "Tôi đi dạo hai lần một tuần.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "期間に～回"
+    ],
+    "chunks": [
+      "散歩します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-014",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "週に二回、料理します。",
+    "kana": "しゅうににかい、りょうりします。",
+    "vi": "Tôi nấu ăn hai lần một tuần.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "期間に～回"
+    ],
+    "chunks": [
+      "料理します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-015",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "週に二回、運動します。",
+    "kana": "しゅうににかい、うんどうします。",
+    "vi": "Tôi tập thể dục hai lần một tuần.",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "期間に～回"
+    ],
+    "chunks": [
+      "運動します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-016",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "りんごを三つ買いますか。",
+    "kana": "りんごをみっつかいますか。",
+    "vi": "Bạn mua ba táo phải không?",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "りんごを三つ買いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-017",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "切符を二枚買いますか。",
+    "kana": "きっぷをにまいかいますか。",
+    "vi": "Bạn mua hai vé phải không?",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "切符を二枚買いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-018",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "ノートを五冊買いますか。",
+    "kana": "のーとをごさつかいますか。",
+    "vi": "Bạn mua năm vở phải không?",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "ノートを五冊買いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-019",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "鉛筆を四本買いますか。",
+    "kana": "えんぴつをよんほんかいますか。",
+    "vi": "Bạn mua bốn bút chì phải không?",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "鉛筆を四本買いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L11-020",
+    "lesson": 11,
+    "level": "N5",
+    "ja": "椅子を六脚買いますか。",
+    "kana": "いすをろっきゃくかいますか。",
+    "vi": "Bạn mua sáu ghế phải không?",
+    "situation_ja": "買い物と勉強",
+    "register": "polite",
+    "grammar": [
+      "Nを数量詞V"
+    ],
+    "chunks": [
+      "椅子を六脚買いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-001",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "去年の春は暖かかったです。",
+    "kana": "きょねんのはるはあたたかかったです。",
+    "vi": "mùa xuân năm ngoái trời ấm.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "去年の春は暖かかったです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-002",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "去年の夏は暑かったです。",
+    "kana": "きょねんのなつはあつかったです。",
+    "vi": "mùa hè năm ngoái trời nóng.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "去年の夏は暑かったです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-003",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "去年の冬は寒かったです。",
+    "kana": "きょねんのふゆはさむかったです。",
+    "vi": "mùa đông năm ngoái trời lạnh.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "去年の冬は寒かったです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-004",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "去年の六月は蒸し暑かったです。",
+    "kana": "きょねんのろくがつはむしあつかったです。",
+    "vi": "tháng Sáu năm ngoái trời oi bức.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "去年の六月は蒸し暑かったです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-005",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "去年の十一月は涼しかったです。",
+    "kana": "きょねんのじゅういちがつはすずしかったです。",
+    "vi": "tháng Mười Một năm ngoái trời mát.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "去年の十一月は涼しかったです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-006",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "春は秋より暖かいです。",
+    "kana": "はるはあきよりあたたかいです。",
+    "vi": "mùa xuân ấm hơn mùa thu.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "AはBより～"
+    ],
+    "chunks": [
+      "春は秋より暖かいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-007",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "夏は春より暑いです。",
+    "kana": "なつははるよりあついです。",
+    "vi": "mùa hè nóng hơn mùa xuân.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "AはBより～"
+    ],
+    "chunks": [
+      "夏は春より暑いです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-008",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "冬は秋より寒いです。",
+    "kana": "ふゆはあきよりさむいです。",
+    "vi": "mùa đông lạnh hơn mùa thu.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "AはBより～"
+    ],
+    "chunks": [
+      "冬は秋より寒いです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-009",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "六月は五月より蒸し暑いです。",
+    "kana": "ろくがつはごがつよりむしあついです。",
+    "vi": "tháng Sáu oi bức hơn tháng Năm.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "AはBより～"
+    ],
+    "chunks": [
+      "六月は五月より蒸し暑いです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-010",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "十一月は十二月より涼しいです。",
+    "kana": "じゅういちがつはじゅうにがつよりすずしいです。",
+    "vi": "tháng Mười Một mát hơn tháng Mười Hai.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "AはBより～"
+    ],
+    "chunks": [
+      "十一月は十二月より涼しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-011",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "一年で春がいちばん好きです。",
+    "kana": "いちねんではるがいちばんすきです。",
+    "vi": "Trong năm, tôi thích mùa xuân nhất.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "範囲でNがいちばん～"
+    ],
+    "chunks": [
+      "一年で春がいちばん好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-012",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "一年で夏がいちばん好きです。",
+    "kana": "いちねんでなつがいちばんすきです。",
+    "vi": "Trong năm, tôi thích mùa hè nhất.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "範囲でNがいちばん～"
+    ],
+    "chunks": [
+      "一年で夏がいちばん好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-013",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "一年で冬がいちばん好きです。",
+    "kana": "いちねんでふゆがいちばんすきです。",
+    "vi": "Trong năm, tôi thích mùa đông nhất.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "範囲でNがいちばん～"
+    ],
+    "chunks": [
+      "一年で冬がいちばん好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-014",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "一年で六月がいちばん好きです。",
+    "kana": "いちねんでろくがつがいちばんすきです。",
+    "vi": "Trong năm, tôi thích tháng Sáu nhất.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "範囲でNがいちばん～"
+    ],
+    "chunks": [
+      "一年で六月がいちばん好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-015",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "一年で十一月がいちばん好きです。",
+    "kana": "いちねんでじゅういちがつがいちばんすきです。",
+    "vi": "Trong năm, tôi thích tháng Mười Một nhất.",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "範囲でNがいちばん～"
+    ],
+    "chunks": [
+      "一年で十一月がいちばん好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-016",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "今年の春は暖かかったですか。",
+    "kana": "ことしのはるはあたたかかったですか。",
+    "vi": "mùa xuân năm nay trời ấm không?",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "今年の春は暖かかったですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-017",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "今年の夏は暑かったですか。",
+    "kana": "ことしのなつはあつかったですか。",
+    "vi": "mùa hè năm nay trời nóng không?",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "今年の夏は暑かったですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-018",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "今年の冬は寒かったですか。",
+    "kana": "ことしのふゆはさむかったですか。",
+    "vi": "mùa đông năm nay trời lạnh không?",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "今年の冬は寒かったですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-019",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "今年の六月は蒸し暑かったですか。",
+    "kana": "ことしのろくがつはむしあつかったですか。",
+    "vi": "tháng Sáu năm nay trời oi bức không?",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "今年の六月は蒸し暑かったですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L12-020",
+    "lesson": 12,
+    "level": "N5",
+    "ja": "今年の十一月は涼しかったですか。",
+    "kana": "ことしのじゅういちがつはすずしかったですか。",
+    "vi": "tháng Mười Một năm nay trời mát không?",
+    "situation_ja": "天気と季節",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋かったです"
+    ],
+    "chunks": [
+      "今年の十一月は涼しかったですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-001",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "新しい靴が欲しいです。",
+    "kana": "あたらしいくつがほしいです。",
+    "vi": "Tôi muốn có giày mới.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Nが欲しいです"
+    ],
+    "chunks": [
+      "新しい靴が欲しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-002",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "新しい地図が欲しいです。",
+    "kana": "あたらしいちずがほしいです。",
+    "vi": "Tôi muốn có bản đồ mới.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Nが欲しいです"
+    ],
+    "chunks": [
+      "新しい地図が欲しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-003",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "新しい花が欲しいです。",
+    "kana": "あたらしいはながほしいです。",
+    "vi": "Tôi muốn có hoa mới.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Nが欲しいです"
+    ],
+    "chunks": [
+      "新しい花が欲しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-004",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "新しいお茶が欲しいです。",
+    "kana": "あたらしいおちゃがほしいです。",
+    "vi": "Tôi muốn có trà mới.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Nが欲しいです"
+    ],
+    "chunks": [
+      "新しいお茶が欲しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-005",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "新しい切符が欲しいです。",
+    "kana": "あたらしいきっぷがほしいです。",
+    "vi": "Tôi muốn có vé mới.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Nが欲しいです"
+    ],
+    "chunks": [
+      "新しい切符が欲しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-006",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "今日は靴を買いたいです。",
+    "kana": "きょうはくつをかいたいです。",
+    "vi": "Hôm nay tôi muốn mua giày.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "今日は靴を買いたいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-007",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "今日は地図を買いたいです。",
+    "kana": "きょうはちずをかいたいです。",
+    "vi": "Hôm nay tôi muốn mua bản đồ.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "今日は地図を買いたいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-008",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "今日は花を買いたいです。",
+    "kana": "きょうははなをかいたいです。",
+    "vi": "Hôm nay tôi muốn mua hoa.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "今日は花を買いたいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-009",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "今日はお茶を買いたいです。",
+    "kana": "きょうはおちゃをかいたいです。",
+    "vi": "Hôm nay tôi muốn mua trà.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "今日はお茶を買いたいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-010",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "今日は切符を買いたいです。",
+    "kana": "きょうはきっぷをかいたいです。",
+    "vi": "Hôm nay tôi muốn mua vé.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "今日は切符を買いたいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-011",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "店へ靴を買いに行きます。",
+    "kana": "みせへくつをかいにいきます。",
+    "vi": "Tôi đến cửa hàng để mua giày.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vます語幹＋に行きます"
+    ],
+    "chunks": [
+      "店へ靴を買いに行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-012",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "駅へ地図を買いに行きます。",
+    "kana": "えきへちずをかいにいきます。",
+    "vi": "Tôi đến ga để mua bản đồ.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vます語幹＋に行きます"
+    ],
+    "chunks": [
+      "駅へ地図を買いに行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-013",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "市場へ花を買いに行きます。",
+    "kana": "いちばへはなをかいにいきます。",
+    "vi": "Tôi đến chợ để mua hoa.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vます語幹＋に行きます"
+    ],
+    "chunks": [
+      "市場へ花を買いに行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-014",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "商店街へお茶を買いに行きます。",
+    "kana": "しょうてんがいへおちゃをかいにいきます。",
+    "vi": "Tôi đến phố mua sắm để mua trà.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vます語幹＋に行きます"
+    ],
+    "chunks": [
+      "商店街へお茶を買いに行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-015",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "窓口へ切符を買いに行きます。",
+    "kana": "まどぐちへきっぷをかいにいきます。",
+    "vi": "Tôi đến quầy vé để mua vé.",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vます語幹＋に行きます"
+    ],
+    "chunks": [
+      "窓口へ切符を買いに行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-016",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "どこで靴を買いたいですか。",
+    "kana": "どこでくつをかいたいですか。",
+    "vi": "Bạn muốn mua giày ở đâu?",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "どこで靴を買いたいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-017",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "どこで地図を買いたいですか。",
+    "kana": "どこでちずをかいたいですか。",
+    "vi": "Bạn muốn mua bản đồ ở đâu?",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "どこで地図を買いたいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-018",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "どこで花を買いたいですか。",
+    "kana": "どこではなをかいたいですか。",
+    "vi": "Bạn muốn mua hoa ở đâu?",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "どこで花を買いたいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-019",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "どこでお茶を買いたいですか。",
+    "kana": "どこでおちゃをかいたいですか。",
+    "vi": "Bạn muốn mua trà ở đâu?",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "どこでお茶を買いたいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L13-020",
+    "lesson": 13,
+    "level": "N5",
+    "ja": "どこで切符を買いたいですか。",
+    "kana": "どこできっぷをかいたいですか。",
+    "vi": "Bạn muốn mua vé ở đâu?",
+    "situation_ja": "買い物と週末",
+    "register": "polite",
+    "grammar": [
+      "Vたいです"
+    ],
+    "chunks": [
+      "どこで切符を買いたいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-001",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "荷物を持ってください。",
+    "kana": "にもつをもってください。",
+    "vi": "Vui lòng xách hành lý.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "荷物を持ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-002",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "ドアを開けてください。",
+    "kana": "どあをあけてください。",
+    "vi": "Vui lòng mở cửa.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "ドアを開けてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-003",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "電気をつけてください。",
+    "kana": "でんきをつけてください。",
+    "vi": "Vui lòng bật đèn.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "電気をつけてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-004",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "箱を運んでください。",
+    "kana": "はこをはこんでください。",
+    "vi": "Vui lòng chuyển hộp.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "箱を運んでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-005",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "電話をかけてください。",
+    "kana": "でんわをかけてください。",
+    "vi": "Vui lòng gọi cuộc điện thoại.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "電話をかけてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-006",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "私が荷物を持ちましょうか。",
+    "kana": "わたしがにもつをもちましょうか。",
+    "vi": "Tôi xách hành lý giúp nhé?",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vましょうか"
+    ],
+    "chunks": [
+      "私が荷物を持ちましょうか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-007",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "私がドアを開けましょうか。",
+    "kana": "わたしがどあをあけましょうか。",
+    "vi": "Tôi mở cửa giúp nhé?",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vましょうか"
+    ],
+    "chunks": [
+      "私がドアを開けましょうか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-008",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "私が電気をつけましょうか。",
+    "kana": "わたしがでんきをつけましょうか。",
+    "vi": "Tôi bật đèn giúp nhé?",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vましょうか"
+    ],
+    "chunks": [
+      "私が電気をつけましょうか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-009",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "私が箱を運びましょうか。",
+    "kana": "わたしがはこをはこびましょうか。",
+    "vi": "Tôi chuyển hộp giúp nhé?",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vましょうか"
+    ],
+    "chunks": [
+      "私が箱を運びましょうか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-010",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "私が電話をかけましょうか。",
+    "kana": "わたしがでんわをかけましょうか。",
+    "vi": "Tôi gọi cuộc điện thoại giúp nhé?",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vましょうか"
+    ],
+    "chunks": [
+      "私が電話をかけましょうか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-011",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "今、荷物を持っています。",
+    "kana": "いま、にもつをもっています。",
+    "vi": "Tôi đang xách hành lý.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vています"
+    ],
+    "chunks": [
+      "荷物を持っています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-012",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "今、ドアを開けています。",
+    "kana": "いま、どあをあけています。",
+    "vi": "Tôi đang mở cửa.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vています"
+    ],
+    "chunks": [
+      "ドアを開けています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-013",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "今、電気をつけています。",
+    "kana": "いま、でんきをつけています。",
+    "vi": "Tôi đang bật đèn.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vています"
+    ],
+    "chunks": [
+      "電気をつけています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-014",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "今、箱を運んでいます。",
+    "kana": "いま、はこをはこんでいます。",
+    "vi": "Tôi đang chuyển hộp.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vています"
+    ],
+    "chunks": [
+      "箱を運んでいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-015",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "今、電話をかけています。",
+    "kana": "いま、でんわをかけています。",
+    "vi": "Tôi đang gọi cuộc điện thoại.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vています"
+    ],
+    "chunks": [
+      "電話をかけています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-016",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "先に荷物を持ってください。",
+    "kana": "さきににもつをもってください。",
+    "vi": "Vui lòng xách hành lý trước.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "先に荷物を持ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-017",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "先にドアを開けてください。",
+    "kana": "さきにどあをあけてください。",
+    "vi": "Vui lòng mở cửa trước.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "先にドアを開けてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-018",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "先に電気をつけてください。",
+    "kana": "さきにでんきをつけてください。",
+    "vi": "Vui lòng bật đèn trước.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "先に電気をつけてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-019",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "先に箱を運んでください。",
+    "kana": "さきにはこをはこんでください。",
+    "vi": "Vui lòng chuyển hộp trước.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "先に箱を運んでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L14-020",
+    "lesson": 14,
+    "level": "N5",
+    "ja": "先に電話をかけてください。",
+    "kana": "さきにでんわをかけてください。",
+    "vi": "Vui lòng gọi cuộc điện thoại trước.",
+    "situation_ja": "荷物とタクシー",
+    "register": "polite",
+    "grammar": [
+      "Vてください"
+    ],
+    "chunks": [
+      "先に電話をかけてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-001",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "あそこで写真を撮ってもいいですか。",
+    "kana": "あそこでしゃしんをとってもいいですか。",
+    "vi": "Tôi có thể chụp ảnh ở đằng kia không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "あそこで写真を撮ってもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-002",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで水を飲んでもいいですか。",
+    "kana": "ここでみずをのんでもいいですか。",
+    "vi": "Tôi có thể uống nước ở đây không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "ここで水を飲んでもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-003",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで電話をかけてもいいですか。",
+    "kana": "ここででんわをかけてもいいですか。",
+    "vi": "Tôi có thể gọi điện ở đây không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "ここで電話をかけてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-004",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで弁当を食べてもいいですか。",
+    "kana": "ここでべんとうをたべてもいいですか。",
+    "vi": "Tôi có thể ăn cơm hộp ở đây không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "ここで弁当を食べてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-005",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで大きな声で話してもいいですか。",
+    "kana": "ここでおおきなこえではなしてもいいですか。",
+    "vi": "Tôi có thể nói to ở đây không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "ここで大きな声で話してもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-006",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "展示室では写真を撮ってはいけません。",
+    "kana": "てんじしつではしゃしんをとってはいけません。",
+    "vi": "Không được chụp ảnh ở phòng trưng bày.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません",
+      "場所では"
+    ],
+    "chunks": [
+      "展示室では写真を撮ってはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-007",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "閲覧室では水を飲んではいけません。",
+    "kana": "えつらんしつではみずをのんではいけません。",
+    "vi": "Không được uống nước ở phòng đọc.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません",
+      "場所では"
+    ],
+    "chunks": [
+      "閲覧室では水を飲んではいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-008",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "劇場では電話をかけてはいけません。",
+    "kana": "げきじょうではでんわをかけてはいけません。",
+    "vi": "Không được gọi điện ở nhà hát.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません",
+      "場所では"
+    ],
+    "chunks": [
+      "劇場では電話をかけてはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-009",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "電車の中では弁当を食べてはいけません。",
+    "kana": "でんしゃのなかではべんとうをたべてはいけません。",
+    "vi": "Không được ăn cơm hộp ở trong tàu điện.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません",
+      "場所では"
+    ],
+    "chunks": [
+      "電車の中では弁当を食べてはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-010",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "病室では大きな声で話してはいけません。",
+    "kana": "びょうしつではおおきなこえではなしてはいけません。",
+    "vi": "Không được nói to ở phòng bệnh.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません",
+      "場所では"
+    ],
+    "chunks": [
+      "病室では大きな声で話してはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-011",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "展示室では写真を撮ってもいいですか。",
+    "kana": "てんじしつではしゃしんをとってもいいですか。",
+    "vi": "Ở phòng trưng bày có được chụp ảnh không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "場所では",
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "展示室では写真を撮ってもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-012",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "閲覧室では水を飲んでもいいですか。",
+    "kana": "えつらんしつではみずをのんでもいいですか。",
+    "vi": "Ở phòng đọc có được uống nước không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "場所では",
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "閲覧室では水を飲んでもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-013",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "劇場では電話をかけてもいいですか。",
+    "kana": "げきじょうではでんわをかけてもいいですか。",
+    "vi": "Ở nhà hát có được gọi điện không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "場所では",
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "劇場では電話をかけてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-014",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "電車の中では弁当を食べてもいいですか。",
+    "kana": "でんしゃのなかではべんとうをたべてもいいですか。",
+    "vi": "Ở trong tàu điện có được ăn cơm hộp không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "場所では",
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "電車の中では弁当を食べてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-015",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "病室では大きな声で話してもいいですか。",
+    "kana": "びょうしつではおおきなこえではなしてもいいですか。",
+    "vi": "Ở phòng bệnh có được nói to không?",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "場所では",
+      "Vてもいいですか"
+    ],
+    "chunks": [
+      "病室では大きな声で話してもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-016",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで写真を撮ってはいけません。",
+    "kana": "ここでしゃしんをとってはいけません。",
+    "vi": "Không được chụp ảnh ở đây.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません"
+    ],
+    "chunks": [
+      "ここで写真を撮ってはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-017",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで水を飲んではいけません。",
+    "kana": "ここでみずをのんではいけません。",
+    "vi": "Không được uống nước ở đây.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません"
+    ],
+    "chunks": [
+      "ここで水を飲んではいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-018",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで電話をかけてはいけません。",
+    "kana": "ここででんわをかけてはいけません。",
+    "vi": "Không được gọi điện ở đây.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません"
+    ],
+    "chunks": [
+      "ここで電話をかけてはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-019",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで弁当を食べてはいけません。",
+    "kana": "ここでべんとうをたべてはいけません。",
+    "vi": "Không được ăn cơm hộp ở đây.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません"
+    ],
+    "chunks": [
+      "ここで弁当を食べてはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L15-020",
+    "lesson": 15,
+    "level": "N5",
+    "ja": "ここで大きな声で話してはいけません。",
+    "kana": "ここでおおきなこえではなしてはいけません。",
+    "vi": "Không được nói to ở đây.",
+    "situation_ja": "美術館で写真",
+    "register": "polite",
+    "grammar": [
+      "Vてはいけません"
+    ],
+    "chunks": [
+      "ここで大きな声で話してはいけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

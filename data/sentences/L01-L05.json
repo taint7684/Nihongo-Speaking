@@ -1,0 +1,2139 @@
+[
+  {
+    "id": "L01-001",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "森です。",
+    "kana": "もりです。",
+    "vi": "Tôi là Mori.",
+    "situation_ja": "自己紹介",
+    "register": "polite",
+    "grammar": [
+      "Nです"
+    ],
+    "chunks": [
+      "森です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-002",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "配達員です。",
+    "kana": "はいたついんです。",
+    "vi": "Tôi là nhân viên giao hàng.",
+    "situation_ja": "職業の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nです"
+    ],
+    "chunks": [
+      "配達員です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-003",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "フィリピン人です。",
+    "kana": "ふぃりぴんじんです。",
+    "vi": "Tôi là người Philippines.",
+    "situation_ja": "国籍の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nです"
+    ],
+    "chunks": [
+      "フィリピン人です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-004",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "私は予約の担当です。",
+    "kana": "わたしはよやくのたんとうです。",
+    "vi": "Tôi phụ trách đặt chỗ.",
+    "situation_ja": "仕事の挨拶",
+    "register": "polite",
+    "grammar": [
+      "Nです",
+      "NのN"
+    ],
+    "chunks": [
+      "予約の担当"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-005",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "私は看護師です。",
+    "kana": "わたしはかんごしです。",
+    "vi": "Tôi là điều dưỡng.",
+    "situation_ja": "職業の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nです"
+    ],
+    "chunks": [
+      "看護師です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-006",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "市役所の職員です。",
+    "kana": "しやくしょのしょくいんです。",
+    "vi": "Tôi là nhân viên tòa thị chính.",
+    "situation_ja": "職業の紹介",
+    "register": "polite",
+    "grammar": [
+      "NのN",
+      "Nです"
+    ],
+    "chunks": [
+      "市役所の職員"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-007",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "青空ホテルの従業員です。",
+    "kana": "あおぞらほてるのじゅうぎょういんです。",
+    "vi": "Tôi là nhân viên khách sạn Aozora.",
+    "situation_ja": "仕事の挨拶",
+    "register": "polite",
+    "grammar": [
+      "NのN",
+      "Nです"
+    ],
+    "chunks": [
+      "青空ホテルの従業員"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-008",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "午後の担当は森です。",
+    "kana": "ごごのたんとうはもりです。",
+    "vi": "Người phụ trách buổi chiều là Mori.",
+    "situation_ja": "担当の紹介",
+    "register": "polite",
+    "grammar": [
+      "NのN",
+      "Nです"
+    ],
+    "chunks": [
+      "午後の担当"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-009",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "木村さんは受付の担当です。",
+    "kana": "きむらさんはうけつけのたんとうです。",
+    "vi": "Anh/chị Kimura phụ trách lễ tân.",
+    "situation_ja": "担当の紹介",
+    "register": "polite",
+    "grammar": [
+      "NのN",
+      "Nです"
+    ],
+    "chunks": [
+      "受付の担当"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-010",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "私も新人です。",
+    "kana": "わたしもしんじんです。",
+    "vi": "Tôi cũng là người mới.",
+    "situation_ja": "職場の挨拶",
+    "register": "polite",
+    "grammar": [
+      "Nも",
+      "Nです"
+    ],
+    "chunks": [
+      "私も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-011",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "佐野さんも研修生です。",
+    "kana": "さのさんもけんしゅうせいです。",
+    "vi": "Anh/chị Sano cũng là thực tập sinh.",
+    "situation_ja": "同僚の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nも",
+      "Nです"
+    ],
+    "chunks": [
+      "佐野さんも"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-012",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "姉も美容師です。",
+    "kana": "あねもびようしです。",
+    "vi": "Chị tôi cũng là thợ làm tóc.",
+    "situation_ja": "家族の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nも",
+      "Nです"
+    ],
+    "chunks": [
+      "姉も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-013",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "高木さんも通訳ですか。",
+    "kana": "たかぎさんもつうやくですか。",
+    "vi": "Anh/chị Takagi cũng là phiên dịch viên phải không?",
+    "situation_ja": "職業の確認",
+    "register": "polite",
+    "grammar": [
+      "Nも",
+      "～ですか"
+    ],
+    "chunks": [
+      "高木さんも"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-014",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "小川さんですか。",
+    "kana": "おがわさんですか。",
+    "vi": "Bạn là anh/chị Ogawa phải không?",
+    "situation_ja": "待ち合わせ",
+    "register": "polite",
+    "grammar": [
+      "～ですか"
+    ],
+    "chunks": [
+      "小川さんですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-015",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "運転手ですか。",
+    "kana": "うんてんしゅですか。",
+    "vi": "Anh/chị là tài xế phải không?",
+    "situation_ja": "職業の確認",
+    "register": "polite",
+    "grammar": [
+      "～ですか"
+    ],
+    "chunks": [
+      "運転手ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-016",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "留学生ですか。",
+    "kana": "りゅうがくせいですか。",
+    "vi": "Bạn là du học sinh phải không?",
+    "situation_ja": "初対面",
+    "register": "polite",
+    "grammar": [
+      "～ですか"
+    ],
+    "chunks": [
+      "留学生ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-017",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "会場の係ですか。",
+    "kana": "かいじょうのかかりですか。",
+    "vi": "Anh/chị là nhân viên phụ trách địa điểm này phải không?",
+    "situation_ja": "会場の受付",
+    "register": "polite",
+    "grammar": [
+      "～ですか",
+      "NのN"
+    ],
+    "chunks": [
+      "会場の係"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-018",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "私は記者じゃありません。",
+    "kana": "わたしはきしゃじゃありません。",
+    "vi": "Tôi không phải là phóng viên.",
+    "situation_ja": "職業の確認",
+    "register": "polite",
+    "grammar": [
+      "Nじゃありません"
+    ],
+    "chunks": [
+      "記者じゃありません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-019",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "いいえ、研修生じゃありません。",
+    "kana": "いいえ、けんしゅうせいじゃありません。",
+    "vi": "Không, tôi không phải là thực tập sinh.",
+    "situation_ja": "職場の挨拶",
+    "register": "polite",
+    "grammar": [
+      "Nじゃありません"
+    ],
+    "chunks": [
+      "研修生じゃありません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L01-020",
+    "lesson": 1,
+    "level": "N5",
+    "ja": "兄は警察官じゃありません。",
+    "kana": "あにはけいさつかんじゃありません。",
+    "vi": "Anh tôi không phải là cảnh sát.",
+    "situation_ja": "家族の紹介",
+    "register": "polite",
+    "grammar": [
+      "Nじゃありません"
+    ],
+    "chunks": [
+      "警察官じゃありません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-001",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "これは鍵です。",
+    "kana": "これはかぎです。",
+    "vi": "Đây là chìa khóa.",
+    "situation_ja": "忘れ物の確認",
+    "register": "polite",
+    "grammar": [
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "これは鍵です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-002",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "それは消しゴムです。",
+    "kana": "それはけしごむです。",
+    "vi": "Đó là cục tẩy.",
+    "situation_ja": "文房具の確認",
+    "register": "polite",
+    "grammar": [
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "それは消しゴムです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-003",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "あれは掲示板です。",
+    "kana": "あれはけいじばんです。",
+    "vi": "Kia là bảng thông báo.",
+    "situation_ja": "校内案内",
+    "register": "polite",
+    "grammar": [
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "あれは掲示板です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-004",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "それは充電器ですか。",
+    "kana": "それはじゅうでんきですか。",
+    "vi": "Đó là bộ sạc phải không?",
+    "situation_ja": "持ち物の確認",
+    "register": "polite",
+    "grammar": [
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "充電器ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-005",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "あれは私の自転車です。",
+    "kana": "あれはわたしのじてんしゃです。",
+    "vi": "Kia là xe đạp của tôi.",
+    "situation_ja": "駐輪場",
+    "register": "polite",
+    "grammar": [
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "私の自転車"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-006",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この袋は私のです。",
+    "kana": "このふくろはわたしのです。",
+    "vi": "Túi này là của tôi.",
+    "situation_ja": "荷物の確認",
+    "register": "polite",
+    "grammar": [
+      "この＋N",
+      "Nのです"
+    ],
+    "chunks": [
+      "この袋"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-007",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この名札は森さんのですか。",
+    "kana": "このなふだはもりさんのですか。",
+    "vi": "Thẻ tên này là của anh/chị Mori phải không?",
+    "situation_ja": "職場の受付",
+    "register": "polite",
+    "grammar": [
+      "この＋N",
+      "Nのです"
+    ],
+    "chunks": [
+      "この名札"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-008",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この箱は工具箱です。",
+    "kana": "このはこはこうぐばこです。",
+    "vi": "Hộp này là hộp dụng cụ.",
+    "situation_ja": "作業場",
+    "register": "polite",
+    "grammar": [
+      "この＋N"
+    ],
+    "chunks": [
+      "この箱"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-009",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この紙は地図です。",
+    "kana": "このかみはちずです。",
+    "vi": "Tờ giấy này là bản đồ.",
+    "situation_ja": "集合場所",
+    "register": "polite",
+    "grammar": [
+      "この＋N"
+    ],
+    "chunks": [
+      "この紙"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-010",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "このカードは診察券ですか。",
+    "kana": "このかーどはしんさつけんですか。",
+    "vi": "Thẻ này là thẻ khám bệnh phải không?",
+    "situation_ja": "病院の受付",
+    "register": "polite",
+    "grammar": [
+      "この＋N"
+    ],
+    "chunks": [
+      "このカード"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-011",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "これは水筒ですか、花瓶ですか。",
+    "kana": "これはすいとうですか、かびんですか。",
+    "vi": "Đây là bình nước hay lọ hoa?",
+    "situation_ja": "売り場",
+    "register": "polite",
+    "grammar": [
+      "Aですか、Bですか",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "水筒ですか、花瓶ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-012",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "それは定期券ですか、切符ですか。",
+    "kana": "それはていきけんですか、きっぷですか。",
+    "vi": "Đó là vé tháng hay vé lượt?",
+    "situation_ja": "駅の改札",
+    "register": "polite",
+    "grammar": [
+      "Aですか、Bですか",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "定期券ですか、切符ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-013",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "あれは机ですか、棚ですか。",
+    "kana": "あれはつくえですか、たなですか。",
+    "vi": "Kia là cái bàn hay cái kệ?",
+    "situation_ja": "家具の売り場",
+    "register": "polite",
+    "grammar": [
+      "Aですか、Bですか",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "机ですか、棚ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-014",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "これは塩ですか、砂糖ですか。",
+    "kana": "これはしおですか、さとうですか。",
+    "vi": "Đây là muối hay đường?",
+    "situation_ja": "台所",
+    "register": "polite",
+    "grammar": [
+      "Aですか、Bですか",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "塩ですか、砂糖ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-015",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この封筒は私のですか、佐野さんのですか。",
+    "kana": "このふうとうはわたしのですか、さのさんのですか。",
+    "vi": "Phong bì này là của tôi hay của anh/chị Sano?",
+    "situation_ja": "郵便物の確認",
+    "register": "polite",
+    "grammar": [
+      "Aですか、Bですか",
+      "この＋N",
+      "Nのです"
+    ],
+    "chunks": [
+      "私のですか、佐野さんのですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-016",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "ペンは木村さんのです。",
+    "kana": "ぺんはきむらさんのです。",
+    "vi": "Chiếc bút là của anh/chị Kimura.",
+    "situation_ja": "持ち主の確認",
+    "register": "polite",
+    "grammar": [
+      "Nのです"
+    ],
+    "chunks": [
+      "木村さんのです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-017",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "鍵は受付のです。",
+    "kana": "かぎはうけつけのです。",
+    "vi": "Chìa khóa là của quầy lễ tân.",
+    "situation_ja": "鍵の確認",
+    "register": "polite",
+    "grammar": [
+      "Nのです"
+    ],
+    "chunks": [
+      "受付のです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-018",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "あれは店のです。",
+    "kana": "あれはみせのです。",
+    "vi": "Cái kia là của cửa hàng.",
+    "situation_ja": "備品の確認",
+    "register": "polite",
+    "grammar": [
+      "Nのです",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "店のです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-019",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "この制服は兄のです。",
+    "kana": "このせいふくはあにのです。",
+    "vi": "Bộ đồng phục này là của anh tôi.",
+    "situation_ja": "衣類の確認",
+    "register": "polite",
+    "grammar": [
+      "Nのです",
+      "この＋N"
+    ],
+    "chunks": [
+      "兄のです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L02-020",
+    "lesson": 2,
+    "level": "N5",
+    "ja": "それは私のじゃありません。",
+    "kana": "それはわたしのじゃありません。",
+    "vi": "Cái đó không phải của tôi.",
+    "situation_ja": "忘れ物の確認",
+    "register": "polite",
+    "grammar": [
+      "Nのじゃありません",
+      "これ／それ／あれ"
+    ],
+    "chunks": [
+      "私のじゃありません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-001",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "靴の売り場は何階ですか。",
+    "kana": "くつのうりばはなんがいですか。",
+    "vi": "Quầy giày ở tầng mấy ạ?",
+    "situation_ja": "百貨店の案内",
+    "register": "polite",
+    "grammar": [
+      "Nは何階ですか"
+    ],
+    "chunks": [
+      "何階ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-002",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "文具の売り場は何階ですか。",
+    "kana": "ぶんぐのうりばはなんがいですか。",
+    "vi": "Quầy văn phòng phẩm ở tầng mấy ạ?",
+    "situation_ja": "百貨店の案内",
+    "register": "polite",
+    "grammar": [
+      "Nは何階ですか"
+    ],
+    "chunks": [
+      "何階ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-003",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "食堂は何階ですか。",
+    "kana": "しょくどうはなんがいですか。",
+    "vi": "Nhà ăn ở tầng mấy ạ?",
+    "situation_ja": "施設の案内",
+    "register": "polite",
+    "grammar": [
+      "Nは何階ですか"
+    ],
+    "chunks": [
+      "何階ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-004",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "修理の窓口は何階ですか。",
+    "kana": "しゅうりのまどぐちはなんがいですか。",
+    "vi": "Quầy tiếp nhận sửa chữa ở tầng mấy ạ?",
+    "situation_ja": "修理の受付",
+    "register": "polite",
+    "grammar": [
+      "Nは何階ですか"
+    ],
+    "chunks": [
+      "何階ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-005",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "売り場は地下二階です。",
+    "kana": "うりばはちかにかいです。",
+    "vi": "Quầy hàng ở tầng hầm hai ạ.",
+    "situation_ja": "店内案内",
+    "register": "polite",
+    "grammar": [
+      "Nは～階です"
+    ],
+    "chunks": [
+      "地下二階です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-006",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "案内所は一階です。",
+    "kana": "あんないじょはいっかいです。",
+    "vi": "Quầy thông tin ở tầng một ạ.",
+    "situation_ja": "施設の案内",
+    "register": "polite",
+    "grammar": [
+      "Nは～階です"
+    ],
+    "chunks": [
+      "一階です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-007",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "写真の展示は六階です。",
+    "kana": "しゃしんのてんじはろっかいです。",
+    "vi": "Khu trưng bày ảnh ở tầng sáu ạ.",
+    "situation_ja": "展示会の案内",
+    "register": "polite",
+    "grammar": [
+      "Nは～階です"
+    ],
+    "chunks": [
+      "六階です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-008",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "試着室はあちらです。",
+    "kana": "しちゃくしつはあちらです。",
+    "vi": "Phòng thử đồ ở phía kia ạ.",
+    "situation_ja": "衣料品店",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-009",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "出口はあちらです。",
+    "kana": "でぐちはあちらです。",
+    "vi": "Lối ra ở phía kia ạ.",
+    "situation_ja": "施設の案内",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-010",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "お会計はあちらです。",
+    "kana": "おかいけいはあちらです。",
+    "vi": "Quầy thanh toán ở phía kia ạ.",
+    "situation_ja": "会計の案内",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-011",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "化粧品の売り場はあちらです。",
+    "kana": "けしょうひんのうりばはあちらです。",
+    "vi": "Quầy mỹ phẩm ở phía kia ạ.",
+    "situation_ja": "百貨店の案内",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-012",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "階段はあちらですか。",
+    "kana": "かいだんはあちらですか。",
+    "vi": "Cầu thang ở phía kia phải không ạ?",
+    "situation_ja": "施設の案内",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-013",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "荷物の受付はあちらです。",
+    "kana": "にもつのうけつけはあちらです。",
+    "vi": "Quầy nhận hành lý ở phía kia ạ.",
+    "situation_ja": "荷物の受付",
+    "register": "polite",
+    "grammar": [
+      "Nはあちらです"
+    ],
+    "chunks": [
+      "あちらです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-014",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "この帽子はいくらですか。",
+    "kana": "このぼうしはいくらですか。",
+    "vi": "Chiếc mũ này bao nhiêu tiền ạ?",
+    "situation_ja": "衣料品店",
+    "register": "polite",
+    "grammar": [
+      "Nはいくらですか"
+    ],
+    "chunks": [
+      "いくらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-015",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "これはいくらですか。",
+    "kana": "これはいくらですか。",
+    "vi": "Cái này bao nhiêu tiền ạ?",
+    "situation_ja": "会計の確認",
+    "register": "polite",
+    "grammar": [
+      "Nはいくらですか"
+    ],
+    "chunks": [
+      "いくらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-016",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "入場券はいくらですか。",
+    "kana": "にゅうじょうけんはいくらですか。",
+    "vi": "Vé vào cửa giá bao nhiêu ạ?",
+    "situation_ja": "会場の受付",
+    "register": "polite",
+    "grammar": [
+      "Nはいくらですか"
+    ],
+    "chunks": [
+      "いくらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-017",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "この手袋はいくらですか。",
+    "kana": "このてぶくろはいくらですか。",
+    "vi": "Đôi găng tay này giá bao nhiêu ạ?",
+    "situation_ja": "衣料品店",
+    "register": "polite",
+    "grammar": [
+      "Nはいくらですか"
+    ],
+    "chunks": [
+      "いくらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-018",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "子どもの切符はいくらですか。",
+    "kana": "こどものきっぷはいくらですか。",
+    "vi": "Vé trẻ em giá bao nhiêu ạ?",
+    "situation_ja": "駅の窓口",
+    "register": "polite",
+    "grammar": [
+      "Nはいくらですか"
+    ],
+    "chunks": [
+      "いくらですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-019",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "この袋は五十円です。",
+    "kana": "このふくろはごじゅうえんです。",
+    "vi": "Túi này giá 50 yên ạ.",
+    "situation_ja": "会計の確認",
+    "register": "polite",
+    "grammar": [
+      "Nは～円です"
+    ],
+    "chunks": [
+      "五十円です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L03-020",
+    "lesson": 3,
+    "level": "N5",
+    "ja": "昼の入場券は八百円です。",
+    "kana": "ひるのにゅうじょうけんははっぴゃくえんです。",
+    "vi": "Vé vào cửa ban ngày giá 800 yên ạ.",
+    "situation_ja": "会場の受付",
+    "register": "polite",
+    "grammar": [
+      "Nは～円です"
+    ],
+    "chunks": [
+      "八百円です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-001",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "市民プールは何時からですか。",
+    "kana": "しみんぷーるはなんじからですか。",
+    "vi": "Hồ bơi công cộng mở cửa từ mấy giờ ạ?",
+    "situation_ja": "施設の営業時間",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "何時からですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-002",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "診察は午前八時半からです。",
+    "kana": "しんさつはごぜんはちじはんからです。",
+    "vi": "Giờ khám bắt đầu từ 8 giờ rưỡi sáng ạ.",
+    "situation_ja": "病院の受付",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "午前八時半から"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-003",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "午後の受付は一時からです。",
+    "kana": "ごごのうけつけはいちじからです。",
+    "vi": "Buổi chiều tiếp nhận từ 1 giờ ạ.",
+    "situation_ja": "窓口の案内",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "一時から"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-004",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "朝の市場は七時からです。",
+    "kana": "あさのいちばはしちじからです。",
+    "vi": "Chợ sáng mở từ 7 giờ ạ.",
+    "situation_ja": "市場の営業時間",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "七時から"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-005",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "説明会は午後三時からですか。",
+    "kana": "せつめいかいはごごさんじからですか。",
+    "vi": "Buổi giới thiệu bắt đầu từ 3 giờ chiều phải không ạ?",
+    "situation_ja": "説明会の案内",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "午後三時から"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-006",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "入館は午前十時半からです。",
+    "kana": "にゅうかんはごぜんじゅうじはんからです。",
+    "vi": "Khách được vào từ 10 giờ rưỡi sáng ạ.",
+    "situation_ja": "施設の受付",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から"
+    ],
+    "chunks": [
+      "午前十時半から"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-007",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "受付は九時から十一時半までです。",
+    "kana": "うけつけはくじからじゅういちじはんまでです。",
+    "vi": "Quầy tiếp nhận làm việc từ 9 giờ đến 11 giờ rưỡi ạ.",
+    "situation_ja": "窓口の案内",
+    "register": "polite",
+    "grammar": [
+      "時刻＋から",
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "九時から十一時半まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-008",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "郵便局は午後五時までです。",
+    "kana": "ゆうびんきょくはごごごじまでです。",
+    "vi": "Bưu điện mở cửa đến 5 giờ chiều ạ.",
+    "situation_ja": "郵便局の営業時間",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "午後五時まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-009",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "切符の販売は何時までですか。",
+    "kana": "きっぷのはんばいはなんじまでですか。",
+    "vi": "Bán vé đến mấy giờ ạ?",
+    "situation_ja": "切符の窓口",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "何時までですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-010",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "ランチは午後二時までです。",
+    "kana": "らんちはごごにじまでです。",
+    "vi": "Quán phục vụ bữa trưa đến 2 giờ chiều ạ.",
+    "situation_ja": "食堂の営業時間",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "午後二時まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-011",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "駐車場は午後九時までですか。",
+    "kana": "ちゅうしゃじょうはごごくじまでですか。",
+    "vi": "Bãi đỗ xe mở đến 9 giờ tối phải không ạ?",
+    "situation_ja": "駐車場の案内",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "午後九時まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-012",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "会議は四時半までです。",
+    "kana": "かいぎはよじはんまでです。",
+    "vi": "Cuộc họp kéo dài đến 4 giờ rưỡi.",
+    "situation_ja": "会議の予定",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "四時半まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-013",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "夜の受付は八時までです。",
+    "kana": "よるのうけつけははちじまでです。",
+    "vi": "Buổi tối tiếp nhận đến 8 giờ ạ.",
+    "situation_ja": "窓口の案内",
+    "register": "polite",
+    "grammar": [
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "八時まで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-014",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "日曜日も朝八時からですか。",
+    "kana": "にちようびもあさはちじからですか。",
+    "vi": "Chủ nhật cũng mở từ 8 giờ sáng phải không ạ?",
+    "situation_ja": "店の営業時間",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋から"
+    ],
+    "chunks": [
+      "日曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-015",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "水曜日も午後六時までです。",
+    "kana": "すいようびもごごろくじまでです。",
+    "vi": "Thứ Tư cũng mở đến 6 giờ chiều ạ.",
+    "situation_ja": "店の営業時間",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "水曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-016",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "歯医者は金曜日も午前十時からです。",
+    "kana": "はいしゃはきんようびもごぜんじゅうじからです。",
+    "vi": "Phòng nha thứ Sáu cũng mở từ 10 giờ sáng ạ.",
+    "situation_ja": "歯科の受付",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋から"
+    ],
+    "chunks": [
+      "金曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-017",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "木曜日も休みですか。",
+    "kana": "もくようびもやすみですか。",
+    "vi": "Thứ Năm cũng nghỉ phải không ạ?",
+    "situation_ja": "休業日の確認",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も"
+    ],
+    "chunks": [
+      "木曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-018",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "火曜日も夜七時までですか。",
+    "kana": "かようびもよるしちじまでですか。",
+    "vi": "Thứ Ba cũng mở đến 7 giờ tối phải không ạ?",
+    "situation_ja": "窓口の案内",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "火曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-019",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "映画は月曜日も午後二時からです。",
+    "kana": "えいがはげつようびもごごにじからです。",
+    "vi": "Phim thứ Hai cũng chiếu từ 2 giờ chiều ạ.",
+    "situation_ja": "上映時間の確認",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋から"
+    ],
+    "chunks": [
+      "月曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L04-020",
+    "lesson": 4,
+    "level": "N5",
+    "ja": "土曜日も午後三時半までです。",
+    "kana": "どようびもごごさんじはんまでです。",
+    "vi": "Thứ Bảy cũng mở đến 3 giờ rưỡi chiều ạ.",
+    "situation_ja": "市場の営業時間",
+    "register": "polite",
+    "grammar": [
+      "曜日＋も",
+      "時刻＋まで"
+    ],
+    "chunks": [
+      "土曜日も"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-001",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "港へ行きます。",
+    "kana": "みなとへいきます。",
+    "vi": "Tôi đi đến cảng.",
+    "situation_ja": "行き先の確認",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "港へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-002",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "次はどこへ行きますか。",
+    "kana": "つぎはどこへいきますか。",
+    "vi": "Tiếp theo bạn đi đâu?",
+    "situation_ja": "外出の予定",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "どこへ行きますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-003",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "明日は美術館へ行きます。",
+    "kana": "あしたはびじゅつかんへいきます。",
+    "vi": "Ngày mai tôi đi bảo tàng mỹ thuật.",
+    "situation_ja": "外出の予定",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "美術館へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-004",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "次は市場へ行きますか。",
+    "kana": "つぎはいちばへいきますか。",
+    "vi": "Tiếp theo mình đi chợ phải không?",
+    "situation_ja": "旅行の相談",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "市場へ行きますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-005",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "市民ホールへ行きます。",
+    "kana": "しみんほーるへいきます。",
+    "vi": "Tôi đi đến hội trường thành phố.",
+    "situation_ja": "行き先の確認",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "市民ホールへ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-006",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "地下鉄で行きます。",
+    "kana": "ちかてつでいきます。",
+    "vi": "Tôi đi bằng tàu điện ngầm.",
+    "situation_ja": "交通手段の確認",
+    "register": "polite",
+    "grammar": [
+      "乗り物＋で"
+    ],
+    "chunks": [
+      "地下鉄で行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-007",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "何で帰りますか。",
+    "kana": "なんでかえりますか。",
+    "vi": "Bạn về bằng phương tiện gì?",
+    "situation_ja": "帰りの相談",
+    "register": "polite",
+    "grammar": [
+      "乗り物＋で"
+    ],
+    "chunks": [
+      "何で帰りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-008",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "船で島へ行きます。",
+    "kana": "ふねでしまへいきます。",
+    "vi": "Tôi đi tàu ra đảo.",
+    "situation_ja": "旅行の予定",
+    "register": "polite",
+    "grammar": [
+      "乗り物＋で",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "船で"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-009",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "空港へタクシーで行きますか。",
+    "kana": "くうこうへたくしーでいきますか。",
+    "vi": "Bạn đi taxi ra sân bay phải không?",
+    "situation_ja": "空港への移動",
+    "register": "polite",
+    "grammar": [
+      "乗り物＋で",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "タクシーで"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-010",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "私は自転車で帰ります。",
+    "kana": "わたしはじてんしゃでかえります。",
+    "vi": "Tôi về bằng xe đạp.",
+    "situation_ja": "帰りの相談",
+    "register": "polite",
+    "grammar": [
+      "乗り物＋で"
+    ],
+    "chunks": [
+      "自転車で帰ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-011",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "妹と水族館へ行きます。",
+    "kana": "いもうととすいぞくかんへいきます。",
+    "vi": "Tôi đi thủy cung với em gái.",
+    "situation_ja": "外出の予定",
+    "register": "polite",
+    "grammar": [
+      "人＋と",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "妹と"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-012",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "だれと行きますか。",
+    "kana": "だれといきますか。",
+    "vi": "Bạn đi cùng ai?",
+    "situation_ja": "同行者の確認",
+    "register": "polite",
+    "grammar": [
+      "人＋と"
+    ],
+    "chunks": [
+      "だれと行きますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-013",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "同僚と駅へ行きます。",
+    "kana": "どうりょうとえきへいきます。",
+    "vi": "Tôi đi đến nhà ga cùng đồng nghiệp.",
+    "situation_ja": "同行者の確認",
+    "register": "polite",
+    "grammar": [
+      "人＋と",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "同僚と"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-014",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "父と車で帰ります。",
+    "kana": "ちちとくるまでかえります。",
+    "vi": "Tôi về bằng ô tô cùng bố.",
+    "situation_ja": "帰りの相談",
+    "register": "polite",
+    "grammar": [
+      "人＋と",
+      "乗り物＋で"
+    ],
+    "chunks": [
+      "父と"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-015",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "森さんと会場へ行きますか。",
+    "kana": "もりさんとかいじょうへいきますか。",
+    "vi": "Bạn đi đến địa điểm tổ chức cùng anh/chị Mori phải không?",
+    "situation_ja": "同行者の確認",
+    "register": "polite",
+    "grammar": [
+      "人＋と",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "森さんと"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-016",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "月曜日に寮へ帰ります。",
+    "kana": "げつようびにりょうへかえります。",
+    "vi": "Thứ Hai tôi về ký túc xá.",
+    "situation_ja": "帰る日の確認",
+    "register": "polite",
+    "grammar": [
+      "場所＋へ帰ります"
+    ],
+    "chunks": [
+      "月曜日に"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-017",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "金曜日に仙台へ行きます。",
+    "kana": "きんようびにせんだいへいきます。",
+    "vi": "Thứ Sáu tôi đi Sendai.",
+    "situation_ja": "旅行の予定",
+    "register": "polite",
+    "grammar": [
+      "曜日＋に",
+      "場所＋へ行きます"
+    ],
+    "chunks": [
+      "金曜日に"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-018",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "何曜日に帰りますか。",
+    "kana": "なんようびにかえりますか。",
+    "vi": "Bạn về vào thứ mấy?",
+    "situation_ja": "帰る日の確認",
+    "register": "polite",
+    "grammar": [
+      "曜日＋に"
+    ],
+    "chunks": [
+      "何曜日に帰りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-019",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "水曜日に電車で帰ります。",
+    "kana": "すいようびにでんしゃでかえります。",
+    "vi": "Thứ Tư tôi về bằng tàu điện.",
+    "situation_ja": "帰る日の確認",
+    "register": "polite",
+    "grammar": [
+      "曜日＋に",
+      "乗り物＋で"
+    ],
+    "chunks": [
+      "水曜日に"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L05-020",
+    "lesson": 5,
+    "level": "N5",
+    "ja": "木曜日にお母さんと行きますか。",
+    "kana": "もくようびにおかあさんといきますか。",
+    "vi": "Thứ Năm bạn đi cùng mẹ phải không?",
+    "situation_ja": "外出の予定",
+    "register": "polite",
+    "grammar": [
+      "曜日＋に",
+      "人＋と"
+    ],
+    "chunks": [
+      "木曜日に"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

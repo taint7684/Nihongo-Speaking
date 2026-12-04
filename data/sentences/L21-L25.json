@@ -1,0 +1,2133 @@
+[
+  {
+    "id": "L21-001",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "明日は雨が降ると思います。",
+    "kana": "あしたはあめがふるとおもいます。",
+    "vi": "Tôi nghĩ ngày mai trời mưa.",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "明日は雨が降ると思います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-002",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "電車が遅れると思います。",
+    "kana": "でんしゃがおくれるとおもいます。",
+    "vi": "Tôi nghĩ tàu đến muộn.",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "電車が遅れると思います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-003",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "試合は午後に始まると思います。",
+    "kana": "しあいはごごにはじまるとおもいます。",
+    "vi": "Tôi nghĩ trận đấu bắt đầu buổi chiều.",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "試合は午後に始まると思います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-004",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "店は九時に開くと思います。",
+    "kana": "みせはくじにあくとおもいます。",
+    "vi": "Tôi nghĩ cửa hàng mở lúc chín giờ.",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "店は九時に開くと思います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-005",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "受付に人がいると思います。",
+    "kana": "うけつけにひとがいるとおもいます。",
+    "vi": "Tôi nghĩ có người ở quầy lễ tân.",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "受付に人がいると思います"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-006",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "明日は雨が降ると思いますか。",
+    "kana": "あしたはあめがふるとおもいますか。",
+    "vi": "Bạn có nghĩ ngày mai trời mưa không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "明日は雨が降ると思いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-007",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "電車が遅れると思いますか。",
+    "kana": "でんしゃがおくれるとおもいますか。",
+    "vi": "Bạn có nghĩ tàu đến muộn không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "電車が遅れると思いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-008",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "試合は午後に始まると思いますか。",
+    "kana": "しあいはごごにはじまるとおもいますか。",
+    "vi": "Bạn có nghĩ trận đấu bắt đầu buổi chiều không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "試合は午後に始まると思いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-009",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "店は九時に開くと思いますか。",
+    "kana": "みせはくじにあくとおもいますか。",
+    "vi": "Bạn có nghĩ cửa hàng mở lúc chín giờ không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "店は九時に開くと思いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-010",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "受付に人がいると思いますか。",
+    "kana": "うけつけにひとがいるとおもいますか。",
+    "vi": "Bạn có nghĩ có người ở quầy lễ tân không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "普通形＋と思います"
+    ],
+    "chunks": [
+      "受付に人がいると思いますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-011",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "係の人は「傘を見てください」と言いました。",
+    "kana": "かかりのひとは「かさをみてください」といいました。",
+    "vi": "Nhân viên bảo: «Hãy xem ô».",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "直接引用＋と言いました"
+    ],
+    "chunks": [
+      "係の人は「傘を見てください」と言いました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-012",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "係の人は「時刻表を見てください」と言いました。",
+    "kana": "かかりのひとは「じこくひょうをみてください」といいました。",
+    "vi": "Nhân viên bảo: «Hãy xem bảng giờ tàu».",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "直接引用＋と言いました"
+    ],
+    "chunks": [
+      "係の人は「時刻表を見てください」と言いました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-013",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "係の人は「切符を見てください」と言いました。",
+    "kana": "かかりのひとは「きっぷをみてください」といいました。",
+    "vi": "Nhân viên bảo: «Hãy xem vé».",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "直接引用＋と言いました"
+    ],
+    "chunks": [
+      "係の人は「切符を見てください」と言いました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-014",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "係の人は「地図を見てください」と言いました。",
+    "kana": "かかりのひとは「ちずをみてください」といいました。",
+    "vi": "Nhân viên bảo: «Hãy xem bản đồ».",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "直接引用＋と言いました"
+    ],
+    "chunks": [
+      "係の人は「地図を見てください」と言いました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-015",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "係の人は「案内図を見てください」と言いました。",
+    "kana": "かかりのひとは「あんないずをみてください」といいました。",
+    "vi": "Nhân viên bảo: «Hãy xem sơ đồ».",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "直接引用＋と言いました"
+    ],
+    "chunks": [
+      "係の人は「案内図を見てください」と言いました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-016",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "明日は雨が降るでしょう？",
+    "kana": "あしたはあめがふるでしょう？",
+    "vi": "ngày mai trời mưa phải không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "～でしょう？"
+    ],
+    "chunks": [
+      "明日は雨が降るでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-017",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "電車が遅れるでしょう？",
+    "kana": "でんしゃがおくれるでしょう？",
+    "vi": "tàu đến muộn phải không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "～でしょう？"
+    ],
+    "chunks": [
+      "電車が遅れるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-018",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "試合は午後に始まるでしょう？",
+    "kana": "しあいはごごにはじまるでしょう？",
+    "vi": "trận đấu bắt đầu buổi chiều phải không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "～でしょう？"
+    ],
+    "chunks": [
+      "試合は午後に始まるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-019",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "店は九時に開くでしょう？",
+    "kana": "みせはくじにあくでしょう？",
+    "vi": "cửa hàng mở lúc chín giờ phải không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "～でしょう？"
+    ],
+    "chunks": [
+      "店は九時に開くでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L21-020",
+    "lesson": 21,
+    "level": "N5",
+    "ja": "受付に人がいるでしょう？",
+    "kana": "うけつけにひとがいるでしょう？",
+    "vi": "có người ở quầy lễ tân phải không?",
+    "situation_ja": "試合の話",
+    "register": "polite",
+    "grammar": [
+      "～でしょう？"
+    ],
+    "chunks": [
+      "受付に人がいるでしょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-001",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "駅に近い部屋です。",
+    "kana": "えきにちかいへやです。",
+    "vi": "Đây là căn phòng gần nhà ga.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾"
+    ],
+    "chunks": [
+      "駅に近い部屋です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-002",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "窓が大きい家です。",
+    "kana": "まどがおおきいいえです。",
+    "vi": "Đây là ngôi nhà có cửa sổ lớn.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "窓が大きい家です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-003",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "台所が広いアパートです。",
+    "kana": "だいどころがひろいあぱーとです。",
+    "vi": "Đây là căn hộ có bếp rộng.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "台所が広いアパートです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-004",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "庭が広い建物です。",
+    "kana": "にわがひろいたてものです。",
+    "vi": "Đây là tòa nhà có sân rộng.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "庭が広い建物です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-005",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "学校に近い寮です。",
+    "kana": "がっこうにちかいりょうです。",
+    "vi": "Đây là ký túc xá gần trường học.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾"
+    ],
+    "chunks": [
+      "学校に近い寮です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-006",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "これは姉が借りた部屋です。",
+    "kana": "これはあねがかりたへやです。",
+    "vi": "Đây là căn phòng mà chị gái đã thuê.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "これは姉が借りた部屋です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-007",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "これは兄が見た家です。",
+    "kana": "これはあにがみたいえです。",
+    "vi": "Đây là ngôi nhà mà anh trai đã xem.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "これは兄が見た家です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-008",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "これは私が借りたアパートです。",
+    "kana": "これはわたしがかりたあぱーとです。",
+    "vi": "Đây là căn hộ mà tôi đã thuê.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "これは私が借りたアパートです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-009",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "これは同僚が見た建物です。",
+    "kana": "これはどうりょうがみたたてものです。",
+    "vi": "Đây là tòa nhà mà đồng nghiệp đã xem.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "これは同僚が見た建物です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-010",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "これは弟が選んだ寮です。",
+    "kana": "これはおとうとがえらんだりょうです。",
+    "vi": "Đây là ký túc xá mà em trai đã chọn.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "これは弟が選んだ寮です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-011",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "姉が借りた部屋はどこですか。",
+    "kana": "あねがかりたへやはどこですか。",
+    "vi": "căn phòng mà chị gái đã thuê ở đâu?",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "姉が借りた部屋はどこですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-012",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "兄が見た家はどこですか。",
+    "kana": "あにがみたいえはどこですか。",
+    "vi": "ngôi nhà mà anh trai đã xem ở đâu?",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "兄が見た家はどこですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-013",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "私が借りたアパートはどこですか。",
+    "kana": "わたしがかりたあぱーとはどこですか。",
+    "vi": "căn hộ mà tôi đã thuê ở đâu?",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "私が借りたアパートはどこですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-014",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "同僚が見た建物はどこですか。",
+    "kana": "どうりょうがみたたてものはどこですか。",
+    "vi": "tòa nhà mà đồng nghiệp đã xem ở đâu?",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "同僚が見た建物はどこですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-015",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "弟が選んだ寮はどこですか。",
+    "kana": "おとうとがえらんだりょうはどこですか。",
+    "vi": "ký túc xá mà em trai đã chọn ở đâu?",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "弟が選んだ寮はどこですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-016",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "駅に近い部屋を探します。",
+    "kana": "えきにちかいへやをさがします。",
+    "vi": "Tôi tìm căn phòng gần nhà ga.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾"
+    ],
+    "chunks": [
+      "駅に近い部屋を探します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-017",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "窓が大きい家を探します。",
+    "kana": "まどがおおきいいえをさがします。",
+    "vi": "Tôi tìm ngôi nhà có cửa sổ lớn.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "窓が大きい家を探します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-018",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "台所が広いアパートを探します。",
+    "kana": "だいどころがひろいあぱーとをさがします。",
+    "vi": "Tôi tìm căn hộ có bếp rộng.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "台所が広いアパートを探します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-019",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "庭が広い建物を探します。",
+    "kana": "にわがひろいたてものをさがします。",
+    "vi": "Tôi tìm tòa nhà có sân rộng.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾",
+      "修飾節内のが"
+    ],
+    "chunks": [
+      "庭が広い建物を探します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L22-020",
+    "lesson": 22,
+    "level": "N5",
+    "ja": "学校に近い寮を探します。",
+    "kana": "がっこうにちかいりょうをさがします。",
+    "vi": "Tôi tìm ký túc xá gần trường học.",
+    "situation_ja": "部屋を探します",
+    "register": "polite",
+    "grammar": [
+      "連体修飾"
+    ],
+    "chunks": [
+      "学校に近い寮を探します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-001",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "公園へ行くとき、橋を通ります。",
+    "kana": "こうえんへいくとき、はしをとおります。",
+    "vi": "Khi đi tới công viên, tôi đi qua cây cầu.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "橋を通ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-002",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "図書館へ行くとき、大通りを通ります。",
+    "kana": "としょかんへいくとき、おおどおりをとおります。",
+    "vi": "Khi đi tới thư viện, tôi đi qua đường lớn.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "大通りを通ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-003",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "銀行へ行くとき、商店街を通ります。",
+    "kana": "ぎんこうへいくとき、しょうてんがいをとおります。",
+    "vi": "Khi đi tới ngân hàng, tôi đi qua phố mua sắm.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "商店街を通ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-004",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "学校へ行くとき、横断歩道を通ります。",
+    "kana": "がっこうへいくとき、おうだんほどうをとおります。",
+    "vi": "Khi đi tới trường học, tôi đi qua vạch qua đường.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "横断歩道を通ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-005",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "病院へ行くとき、坂道を通ります。",
+    "kana": "びょういんへいくとき、さかみちをとおります。",
+    "vi": "Khi đi tới bệnh viện, tôi đi qua đường dốc.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "坂道を通ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-006",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "橋を通ると、公園があります。",
+    "kana": "はしをとおると、こうえんがあります。",
+    "vi": "Đi qua cây cầu thì thấy công viên.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "chunks": [
+      "公園があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-007",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "大通りを通ると、図書館があります。",
+    "kana": "おおどおりをとおると、としょかんがあります。",
+    "vi": "Đi qua đường lớn thì thấy thư viện.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "chunks": [
+      "図書館があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-008",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "商店街を通ると、銀行があります。",
+    "kana": "しょうてんがいをとおると、ぎんこうがあります。",
+    "vi": "Đi qua phố mua sắm thì thấy ngân hàng.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "chunks": [
+      "銀行があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-009",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "横断歩道を通ると、学校があります。",
+    "kana": "おうだんほどうをとおると、がっこうがあります。",
+    "vi": "Đi qua vạch qua đường thì thấy trường học.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "chunks": [
+      "学校があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-010",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "坂道を通ると、病院があります。",
+    "kana": "さかみちをとおると、びょういんがあります。",
+    "vi": "Đi qua đường dốc thì thấy bệnh viện.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "chunks": [
+      "病院があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-011",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "この橋を通ってください。",
+    "kana": "このはしをとおってください。",
+    "vi": "Hãy đi qua cây cầu này.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "経路＋を"
+    ],
+    "chunks": [
+      "この橋を通ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-012",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "この大通りを通ってください。",
+    "kana": "このおおどおりをとおってください。",
+    "vi": "Hãy đi qua đường lớn này.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "経路＋を"
+    ],
+    "chunks": [
+      "この大通りを通ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-013",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "この商店街を通ってください。",
+    "kana": "このしょうてんがいをとおってください。",
+    "vi": "Hãy đi qua phố mua sắm này.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "経路＋を"
+    ],
+    "chunks": [
+      "この商店街を通ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-014",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "この横断歩道を通ってください。",
+    "kana": "このおうだんほどうをとおってください。",
+    "vi": "Hãy đi qua vạch qua đường này.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "経路＋を"
+    ],
+    "chunks": [
+      "この横断歩道を通ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-015",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "この坂道を通ってください。",
+    "kana": "このさかみちをとおってください。",
+    "vi": "Hãy đi qua đường dốc này.",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "経路＋を"
+    ],
+    "chunks": [
+      "この坂道を通ってください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-016",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "公園から帰るときも、橋を通りますか。",
+    "kana": "こうえんからかえるときも、はしをとおりますか。",
+    "vi": "Khi về từ công viên, bạn cũng đi qua cây cầu à?",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "橋を通りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-017",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "図書館から帰るときも、大通りを通りますか。",
+    "kana": "としょかんからかえるときも、おおどおりをとおりますか。",
+    "vi": "Khi về từ thư viện, bạn cũng đi qua đường lớn à?",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "大通りを通りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-018",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "銀行から帰るときも、商店街を通りますか。",
+    "kana": "ぎんこうからかえるときも、しょうてんがいをとおりますか。",
+    "vi": "Khi về từ ngân hàng, bạn cũng đi qua phố mua sắm à?",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "商店街を通りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-019",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "学校から帰るときも、横断歩道を通りますか。",
+    "kana": "がっこうからかえるときも、おうだんほどうをとおりますか。",
+    "vi": "Khi về từ trường học, bạn cũng đi qua vạch qua đường à?",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "横断歩道を通りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L23-020",
+    "lesson": 23,
+    "level": "N5",
+    "ja": "病院から帰るときも、坂道を通りますか。",
+    "kana": "びょういんからかえるときも、さかみちをとおりますか。",
+    "vi": "Khi về từ bệnh viện, bạn cũng đi qua đường dốc à?",
+    "situation_ja": "駅から銀行へ",
+    "register": "polite",
+    "grammar": [
+      "普通形＋とき",
+      "経路＋を"
+    ],
+    "chunks": [
+      "坂道を通りますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-001",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "兄が本を箱に入れてくれました。",
+    "kana": "あにがほんをはこにいれてくれました。",
+    "vi": "anh trai đã xếp sách vào hộp giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "兄が本を箱に入れてくれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-002",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "姉が机を運んでくれました。",
+    "kana": "あねがつくえをはこんでくれました。",
+    "vi": "chị gái đã chuyển bàn giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "姉が机を運んでくれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-003",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "父が窓を拭いてくれました。",
+    "kana": "ちちがまどをふいてくれました。",
+    "vi": "bố đã lau cửa sổ giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "父が窓を拭いてくれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-004",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "母が部屋を掃除してくれました。",
+    "kana": "ははがへやをそうじしてくれました。",
+    "vi": "mẹ đã dọn phòng giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "母が部屋を掃除してくれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-005",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "友達が段ボールを用意してくれました。",
+    "kana": "ともだちがだんぼーるをよういしてくれました。",
+    "vi": "Bạn tôi đã chuẩn bị thùng giấy giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "友達が段ボールを用意してくれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-006",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "兄に本を箱に入れてもらいます。",
+    "kana": "あににほんをはこにいれてもらいます。",
+    "vi": "Tôi nhờ anh trai xếp sách vào hộp.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてもらいます"
+    ],
+    "chunks": [
+      "兄に本を箱に入れてもらいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-007",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "姉に机を運んでもらいます。",
+    "kana": "あねにつくえをはこんでもらいます。",
+    "vi": "Tôi nhờ chị gái chuyển bàn.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてもらいます"
+    ],
+    "chunks": [
+      "姉に机を運んでもらいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-008",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "父に窓を拭いてもらいます。",
+    "kana": "ちちにまどをふいてもらいます。",
+    "vi": "Tôi nhờ bố lau cửa sổ.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてもらいます"
+    ],
+    "chunks": [
+      "父に窓を拭いてもらいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-009",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "母に部屋を掃除してもらいます。",
+    "kana": "ははにへやをそうじしてもらいます。",
+    "vi": "Tôi nhờ mẹ dọn phòng.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてもらいます"
+    ],
+    "chunks": [
+      "母に部屋を掃除してもらいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-010",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "友達に段ボールを用意してもらいます。",
+    "kana": "ともだちにだんぼーるをよういしてもらいます。",
+    "vi": "Tôi nhờ bạn chuẩn bị thùng giấy.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてもらいます"
+    ],
+    "chunks": [
+      "友達に段ボールを用意してもらいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-011",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "兄に本を箱に入れてあげました。",
+    "kana": "あににほんをはこにいれてあげました。",
+    "vi": "Tôi đã xếp sách vào hộp giúp anh trai.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてあげます"
+    ],
+    "chunks": [
+      "兄に本を箱に入れてあげました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-012",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "姉に机を運んであげました。",
+    "kana": "あねにつくえをはこんであげました。",
+    "vi": "Tôi đã chuyển bàn giúp chị gái.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてあげます"
+    ],
+    "chunks": [
+      "姉に机を運んであげました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-013",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "父に窓を拭いてあげました。",
+    "kana": "ちちにまどをふいてあげました。",
+    "vi": "Tôi đã lau cửa sổ giúp bố.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてあげます"
+    ],
+    "chunks": [
+      "父に窓を拭いてあげました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-014",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "母に部屋を掃除してあげました。",
+    "kana": "ははにへやをそうじしてあげました。",
+    "vi": "Tôi đã dọn phòng giúp mẹ.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてあげます"
+    ],
+    "chunks": [
+      "母に部屋を掃除してあげました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-015",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "友達に段ボールを用意してあげました。",
+    "kana": "ともだちにだんぼーるをよういしてあげました。",
+    "vi": "Tôi đã chuẩn bị thùng giấy giúp bạn.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてあげます"
+    ],
+    "chunks": [
+      "友達に段ボールを用意してあげました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-016",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "明日、兄が本を箱に入れてくれます。",
+    "kana": "あした、あにがほんをはこにいれてくれます。",
+    "vi": "Ngày mai anh trai sẽ xếp sách vào hộp giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "兄が本を箱に入れてくれます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-017",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "明日、姉が机を運んでくれます。",
+    "kana": "あした、あねがつくえをはこんでくれます。",
+    "vi": "Ngày mai chị gái sẽ chuyển bàn giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "姉が机を運んでくれます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-018",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "明日、父が窓を拭いてくれます。",
+    "kana": "あした、ちちがまどをふいてくれます。",
+    "vi": "Ngày mai bố sẽ lau cửa sổ giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "父が窓を拭いてくれます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-019",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "明日、母が部屋を掃除してくれます。",
+    "kana": "あした、ははがへやをそうじしてくれます。",
+    "vi": "Ngày mai mẹ sẽ dọn phòng giúp tôi.",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "母が部屋を掃除してくれます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L24-020",
+    "lesson": 24,
+    "level": "N5",
+    "ja": "友達が段ボールを用意してくれましたか。",
+    "kana": "ともだちがだんぼーるをよういしてくれましたか。",
+    "vi": "Bạn của bạn đã chuẩn bị thùng giấy giúp bạn chưa?",
+    "situation_ja": "引っ越しの手伝い",
+    "register": "polite",
+    "grammar": [
+      "Vてくれます"
+    ],
+    "chunks": [
+      "友達が段ボールを用意してくれましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-001",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雨が降ったら、家で休みます。",
+    "kana": "あめがふったら、いえでやすみます。",
+    "vi": "Nếu trời mưa, tôi sẽ nghỉ ở nhà.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "家で休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-002",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雪が降ったら、窓を閉めます。",
+    "kana": "ゆきがふったら、まどをしめます。",
+    "vi": "Nếu trời tuyết, tôi sẽ đóng cửa sổ.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "窓を閉めます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-003",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "風が強くなったら、家へ帰ります。",
+    "kana": "かぜがつよくなったら、いえへかえります。",
+    "vi": "Nếu gió mạnh lên, tôi sẽ về nhà.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "家へ帰ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-004",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "電車が止まったら、駅に電話します。",
+    "kana": "でんしゃがとまったら、えきにでんわします。",
+    "vi": "Nếu tàu ngừng chạy, tôi sẽ gọi điện cho nhà ga.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "駅に電話します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-005",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "店が閉まったら、駅前へ行きます。",
+    "kana": "みせがしまったら、えきまえへいきます。",
+    "vi": "Nếu cửa hàng đóng cửa, tôi sẽ đến khu trước ga.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "駅前へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-006",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "温かいお茶があったら、教えてください。",
+    "kana": "あたたかいおちゃがあったら、おしえてください。",
+    "vi": "Nếu có trà nóng, hãy cho tôi biết.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Nがあったら"
+    ],
+    "chunks": [
+      "教えてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-007",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "毛布があったら、教えてください。",
+    "kana": "もうふがあったら、おしえてください。",
+    "vi": "Nếu có chăn, hãy cho tôi biết.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Nがあったら"
+    ],
+    "chunks": [
+      "教えてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-008",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "時間があったら、教えてください。",
+    "kana": "じかんがあったら、おしえてください。",
+    "vi": "Nếu có thời gian, hãy cho tôi biết.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Nがあったら"
+    ],
+    "chunks": [
+      "教えてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-009",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "バスがあったら、教えてください。",
+    "kana": "ばすがあったら、おしえてください。",
+    "vi": "Nếu có xe buýt, hãy cho tôi biết.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Nがあったら"
+    ],
+    "chunks": [
+      "教えてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-010",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "近くの店があったら、教えてください。",
+    "kana": "ちかくのみせがあったら、おしえてください。",
+    "vi": "Nếu có cửa hàng gần đây, hãy cho tôi biết.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Nがあったら"
+    ],
+    "chunks": [
+      "教えてください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-011",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雨が降っても、予定は同じです。",
+    "kana": "あめがふっても、よていはおなじです。",
+    "vi": "Dù trời mưa, lịch vẫn giữ nguyên.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vても"
+    ],
+    "chunks": [
+      "予定は同じです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-012",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雪が降っても、予定は同じです。",
+    "kana": "ゆきがふっても、よていはおなじです。",
+    "vi": "Dù trời tuyết, lịch vẫn giữ nguyên.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vても"
+    ],
+    "chunks": [
+      "予定は同じです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-013",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "風が強くなっても、予定は同じです。",
+    "kana": "かぜがつよくなっても、よていはおなじです。",
+    "vi": "Dù gió mạnh lên, lịch vẫn giữ nguyên.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vても"
+    ],
+    "chunks": [
+      "予定は同じです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-014",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "電車が止まっても、予定は同じです。",
+    "kana": "でんしゃがとまっても、よていはおなじです。",
+    "vi": "Dù tàu ngừng chạy, lịch vẫn giữ nguyên.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vても"
+    ],
+    "chunks": [
+      "予定は同じです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-015",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "店が閉まっても、予定は同じです。",
+    "kana": "みせがしまっても、よていはおなじです。",
+    "vi": "Dù cửa hàng đóng cửa, lịch vẫn giữ nguyên.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vても"
+    ],
+    "chunks": [
+      "予定は同じです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-016",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雨が降ったら、連絡してください。",
+    "kana": "あめがふったら、れんらくしてください。",
+    "vi": "Nếu trời mưa, hãy liên lạc nhé.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "連絡してください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-017",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "雪が降ったら、連絡してください。",
+    "kana": "ゆきがふったら、れんらくしてください。",
+    "vi": "Nếu trời tuyết, hãy liên lạc nhé.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "連絡してください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-018",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "風が強くなったら、連絡してください。",
+    "kana": "かぜがつよくなったら、れんらくしてください。",
+    "vi": "Nếu gió mạnh lên, hãy liên lạc nhé.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "連絡してください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-019",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "電車が止まったら、連絡してください。",
+    "kana": "でんしゃがとまったら、れんらくしてください。",
+    "vi": "Nếu tàu ngừng chạy, hãy liên lạc nhé.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "連絡してください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L25-020",
+    "lesson": 25,
+    "level": "N5",
+    "ja": "店が閉まったら、連絡してください。",
+    "kana": "みせがしまったら、れんらくしてください。",
+    "vi": "Nếu cửa hàng đóng cửa, hãy liên lạc nhé.",
+    "situation_ja": "週末の予定と雨",
+    "register": "polite",
+    "grammar": [
+      "Vたら"
+    ],
+    "chunks": [
+      "連絡してください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

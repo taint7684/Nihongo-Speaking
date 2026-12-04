@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import AiPractice from "../p6/AiPractice.jsx";
 import { getP5Reference, p5References } from "./referenceSource.js";
 import {
   getAllLessonWorkflows,
@@ -53,29 +54,25 @@ function FuriganaToggle({ showFurigana, onChange }) {
   );
 }
 
-function WorkflowSteps({ lesson, roleplayComplete, completedLevels, onNavigate }) {
-  const p3ContentAvailable = lesson <= 5;
+function WorkflowSteps({ roleplayComplete, completedLevels, onNavigate }) {
   const steps = [
     {
       number: 1,
       title: "Shadowing 3 nấc",
       screen: "lesson",
-      status: p3ContentAvailable ? "Mở Bài học" : "Chưa có câu",
-      disabled: !p3ContentAvailable,
+      status: "Mở Bài học",
     },
     {
       number: 2,
       title: "Thay thế mẫu",
       screen: "lesson",
-      status: p3ContentAvailable ? "Mở Bài học" : "Chưa có câu",
-      disabled: !p3ContentAvailable,
+      status: "Mở Bài học",
     },
     {
       number: 3,
       title: "Phản xạ",
       screen: "reflex",
-      status: p3ContentAvailable ? "Mở luyện tập" : "Chưa có câu",
-      disabled: !p3ContentAvailable,
+      status: "Mở luyện tập",
     },
     {
       number: 4,
@@ -95,7 +92,7 @@ function WorkflowSteps({ lesson, roleplayComplete, completedLevels, onNavigate }
     <ol className="p5-workflow-steps" aria-label="Quy trình luyện nói 5 bước">
       {steps.map((step) => (
         <li className={step.number >= 4 ? "tracked" : ""} key={step.number}>
-          <button disabled={step.disabled} onClick={() => onNavigate(step.screen)} type="button">
+          <button onClick={() => onNavigate(step.screen)} type="button">
             <span className="p5-step-number">{String(step.number).padStart(2, "0")}</span>
             <span className="p5-step-copy">
               <b>{step.title}</b><small>{step.status}</small>
@@ -107,7 +104,7 @@ function WorkflowSteps({ lesson, roleplayComplete, completedLevels, onNavigate }
   );
 }
 
-export function SelfTalkScreen({ lesson, onLessonChange, onNavigate }) {
+export function SelfTalkScreen({ lesson, onLessonChange, onNavigate, consent, onConsent }) {
   const [level, setLevel] = useState(1);
   const [workflow, setWorkflow] = useState(() => blankWorkflow(lesson));
   const [loading, setLoading] = useState(true);
@@ -187,11 +184,11 @@ export function SelfTalkScreen({ lesson, onLessonChange, onNavigate }) {
 
       <WorkflowSteps
         completedLevels={completedLevels}
-        lesson={lesson}
         onNavigate={onNavigate}
         roleplayComplete={isStepFourComplete(workflow)}
       />
 
+      <AiPractice key={`${lesson}-${level}`} {...{ reference, level, consent, onConsent }} />
       <div className="content-grid speaking-grid p5-speaking-grid">
         <section
           aria-label={`Minh họa tạm [MOCK]. Tình huống Reference: ${reference.freeTalk.sceneDescription}`}
@@ -283,7 +280,7 @@ export function SelfTalkScreen({ lesson, onLessonChange, onNavigate }) {
   );
 }
 
-export function RoleplayScreen({ lesson, onLessonChange, onNavigate }) {
+export function RoleplayScreen({ lesson, onLessonChange, onNavigate, consent, onConsent }) {
   const [workflow, setWorkflow] = useState(() => blankWorkflow(lesson));
   const [loading, setLoading] = useState(true);
   const [started, setStarted] = useState(false);
@@ -397,11 +394,11 @@ export function RoleplayScreen({ lesson, onLessonChange, onNavigate }) {
 
       <WorkflowSteps
         completedLevels={workflow.completedSpeakingLevels}
-        lesson={lesson}
         onNavigate={onNavigate}
         roleplayComplete={isStepFourComplete(workflow)}
       />
 
+      <AiPractice key={lesson} mission {...{ reference, consent, onConsent }} />
       <div className="content-grid conversation-grid p5-conversation-grid">
         <section className="surface-card roleplay-card p5-roleplay-card">
           <div className="p3-card-heading">
@@ -569,7 +566,7 @@ export function P5ProgressPanel() {
           <p className="p3-kicker">F9 · QUY TRÌNH NÓI · 50 REFERENCE</p>
           <h2>Bước 4–5 theo từng bài</h2>
         </div>
-        <span className="sync-local-pill">{completeLessons}/5 bài hoàn tất</span>
+        <span className="sync-local-pill">{completeLessons}/{workflows.length} bài hoàn tất</span>
       </div>
       <div className="p5-progress-list">
         {workflows.map((workflow) => {
@@ -600,7 +597,8 @@ export function P5ProgressPanel() {
 }
 
 export default function P5Screens({ screen, lesson, onLessonChange, onNavigate }) {
-  const props = { lesson, onLessonChange, onNavigate };
+  const [consent, setConsent] = useState(false);
+  const props = { lesson, onLessonChange, onNavigate, consent, onConsent: setConsent };
   return screen === "speaking"
     ? <SelfTalkScreen {...props} />
     : <RoleplayScreen {...props} />;

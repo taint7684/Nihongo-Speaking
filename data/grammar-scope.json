@@ -1,0 +1,522 @@
+{
+  "source": "content/references/all-50-references.json",
+  "sentence_policy": "Mỗi câu luyện mẫu đích hoặc biến thể giao tiếp của chính bài. Chỉ dùng cấu trúc nền đã học khi cần để đặt mẫu đích vào tình huống. Không dùng mẫu đích của bài sau.",
+  "lessons": [
+    {
+      "lesson": 1,
+      "reference_id": "REF-L01",
+      "situation_ja": "初めまして",
+      "target_grammar": [
+        "Nです",
+        "NのN",
+        "Nも",
+        "～ですか",
+        "Nじゃありません"
+      ]
+    },
+    {
+      "lesson": 2,
+      "reference_id": "REF-L02",
+      "situation_ja": "手帳とボールペン",
+      "target_grammar": [
+        "これ／それ／あれ",
+        "この＋N",
+        "Aですか、Bですか",
+        "Nのです"
+      ],
+      "practice_variants": ["Nのじゃありません"]
+    },
+    {
+      "lesson": 3,
+      "reference_id": "REF-L03",
+      "situation_ja": "デパート",
+      "target_grammar": [
+        "Nは何階ですか",
+        "Nはあちらです",
+        "Nはいくらですか"
+      ],
+      "practice_variants": ["Nは～階です", "Nは～円です"]
+    },
+    {
+      "lesson": 4,
+      "reference_id": "REF-L04",
+      "situation_ja": "図書館の時間",
+      "target_grammar": [
+        "時刻＋から",
+        "時刻＋まで",
+        "曜日＋も"
+      ]
+    },
+    {
+      "lesson": 5,
+      "reference_id": "REF-L05",
+      "situation_ja": "土曜日、京都へ",
+      "target_grammar": [
+        "場所＋へ行きます",
+        "乗り物＋で",
+        "人＋と",
+        "曜日＋に"
+      ],
+      "practice_variants": ["場所＋へ帰ります"]
+    },
+    {
+      "lesson": 6,
+      "reference_id": "REF-L06",
+      "situation_ja": "明日の昼ごはん",
+      "target_grammar": [
+        "NをVます",
+        "場所＋でVます",
+        "Vませんか",
+        "Vましょう"
+      ]
+    },
+    {
+      "lesson": 7,
+      "reference_id": "REF-L07",
+      "situation_ja": "誕生日のプレゼント",
+      "target_grammar": [
+        "人にNをあげます",
+        "人にNをもらいます",
+        "もうVましたか"
+      ]
+    },
+    {
+      "lesson": 8,
+      "reference_id": "REF-L08",
+      "situation_ja": "町と食べ物",
+      "target_grammar": [
+        "どんなN",
+        "ナ形容詞＋な＋N",
+        "イ形容詞＋くないです",
+        "とても＋形容詞"
+      ]
+    },
+    {
+      "lesson": 9,
+      "reference_id": "REF-L09",
+      "situation_ja": "日曜日のコンサート",
+      "target_grammar": [
+        "Nが好きです",
+        "Nがあります",
+        "理由＋から"
+      ]
+    },
+    {
+      "lesson": 10,
+      "reference_id": "REF-L10",
+      "situation_ja": "事務所の人と物",
+      "target_grammar": [
+        "物は場所にあります",
+        "場所に人がいます",
+        "場所に物があります",
+        "NやN"
+      ]
+    },
+    {
+      "lesson": 11,
+      "reference_id": "REF-L11",
+      "situation_ja": "買い物と勉強",
+      "target_grammar": [
+        "Nを数量詞V",
+        "数量詞＋ください",
+        "期間に～回"
+      ]
+    },
+    {
+      "lesson": 12,
+      "reference_id": "REF-L12",
+      "situation_ja": "天気と季節",
+      "target_grammar": [
+        "イ形容詞＋かったです",
+        "AはBより～",
+        "範囲でNがいちばん～"
+      ]
+    },
+    {
+      "lesson": 13,
+      "reference_id": "REF-L13",
+      "situation_ja": "買い物と週末",
+      "target_grammar": [
+        "Nが欲しいです",
+        "Vたいです",
+        "Vます語幹＋に行きます"
+      ]
+    },
+    {
+      "lesson": 14,
+      "reference_id": "REF-L14",
+      "situation_ja": "荷物とタクシー",
+      "target_grammar": [
+        "Vてください",
+        "Vましょうか",
+        "Vています"
+      ]
+    },
+    {
+      "lesson": 15,
+      "reference_id": "REF-L15",
+      "situation_ja": "美術館で写真",
+      "target_grammar": [
+        "Vてもいいですか",
+        "Vてはいけません",
+        "場所では"
+      ]
+    },
+    {
+      "lesson": 16,
+      "reference_id": "REF-L16",
+      "situation_ja": "朝から大学へ",
+      "target_grammar": [
+        "Vて、Vて、Vます",
+        "Vてから",
+        "ナ形容詞＋で"
+      ]
+    },
+    {
+      "lesson": 17,
+      "reference_id": "REF-L17",
+      "situation_ja": "風邪と薬",
+      "target_grammar": [
+        "Vないでください",
+        "Vなければなりません",
+        "Vなくてもいいです"
+      ]
+    },
+    {
+      "lesson": 18,
+      "reference_id": "REF-L18",
+      "situation_ja": "趣味と夜の時間",
+      "target_grammar": [
+        "趣味はV辞書形＋ことです",
+        "V辞書形＋ことができます",
+        "V辞書形＋前に"
+      ]
+    },
+    {
+      "lesson": 19,
+      "reference_id": "REF-L19",
+      "situation_ja": "北海道と休みの日",
+      "target_grammar": [
+        "Vたことがあります",
+        "Vたり、Vたりします",
+        "ナ形容詞＋になります"
+      ]
+    },
+    {
+      "lesson": 20,
+      "reference_id": "REF-L20",
+      "situation_ja": "友達と日曜日の話",
+      "target_grammar": [
+        "普通体の会話",
+        "Vない？",
+        "疑問詞＋普通形"
+      ]
+    },
+    {
+      "lesson": 21,
+      "reference_id": "REF-L21",
+      "situation_ja": "試合の話",
+      "target_grammar": [
+        "普通形＋と思います",
+        "直接引用＋と言いました",
+        "～でしょう？"
+      ]
+    },
+    {
+      "lesson": 22,
+      "reference_id": "REF-L22",
+      "situation_ja": "部屋を探します",
+      "target_grammar": [
+        "連体修飾",
+        "動詞普通形＋名詞",
+        "修飾節内のが"
+      ]
+    },
+    {
+      "lesson": 23,
+      "reference_id": "REF-L23",
+      "situation_ja": "駅から銀行へ",
+      "target_grammar": [
+        "普通形＋とき",
+        "V辞書形＋と",
+        "経路＋を"
+      ]
+    },
+    {
+      "lesson": 24,
+      "reference_id": "REF-L24",
+      "situation_ja": "引っ越しの手伝い",
+      "target_grammar": [
+        "Vてくれます",
+        "Vてもらいます",
+        "Vてあげます"
+      ]
+    },
+    {
+      "lesson": 25,
+      "reference_id": "REF-L25",
+      "situation_ja": "週末の予定と雨",
+      "target_grammar": [
+        "Vたら",
+        "Nがあったら",
+        "Vても"
+      ]
+    },
+    {
+      "lesson": 26,
+      "reference_id": "REF-L26",
+      "situation_ja": "銀行で口座",
+      "target_grammar": [
+        "～んです",
+        "～んですが",
+        "疑問詞＋Vたらいいですか",
+        "Vていただけませんか"
+      ]
+    },
+    {
+      "lesson": 27,
+      "reference_id": "REF-L27",
+      "situation_ja": "海の近くのホテル",
+      "target_grammar": [
+        "可能動詞",
+        "見えます",
+        "聞こえます",
+        "Nだけ"
+      ]
+    },
+    {
+      "lesson": 28,
+      "reference_id": "REF-L28",
+      "situation_ja": "毎日の勉強",
+      "target_grammar": [
+        "Vます語幹＋ながら",
+        "習慣のVています",
+        "普通形＋し"
+      ]
+    },
+    {
+      "lesson": 29,
+      "reference_id": "REF-L29",
+      "situation_ja": "事務所の窓と鍵",
+      "target_grammar": [
+        "自動詞＋ています",
+        "Vてしまいました"
+      ]
+    },
+    {
+      "lesson": 30,
+      "reference_id": "REF-L30",
+      "situation_ja": "会議の準備",
+      "target_grammar": [
+        "他動詞＋てあります",
+        "Vておきます",
+        "そのままにしておきます"
+      ]
+    },
+    {
+      "lesson": 31,
+      "reference_id": "REF-L31",
+      "situation_ja": "夏休みの計画",
+      "target_grammar": [
+        "意向形＋と思っています",
+        "V辞書形＋つもりです",
+        "V辞書形＋予定です"
+      ]
+    },
+    {
+      "lesson": 32,
+      "reference_id": "REF-L32",
+      "situation_ja": "風邪と明日の天気",
+      "target_grammar": [
+        "Vたほうがいいです",
+        "普通形＋でしょう",
+        "普通形＋かもしれません"
+      ]
+    },
+    {
+      "lesson": 33,
+      "reference_id": "REF-L33",
+      "situation_ja": "駐車場と伝言",
+      "target_grammar": [
+        "命令形",
+        "禁止形",
+        "～と書いてあります",
+        "～という意味です",
+        "～と伝えていただけませんか"
+      ]
+    },
+    {
+      "lesson": 34,
+      "reference_id": "REF-L34",
+      "situation_ja": "晩ごはんの準備",
+      "target_grammar": [
+        "Nのとおりに",
+        "Vたあとで",
+        "VないでV"
+      ]
+    },
+    {
+      "lesson": 35,
+      "reference_id": "REF-L35",
+      "situation_ja": "駅への行き方",
+      "target_grammar": [
+        "Vば",
+        "Nなら",
+        "条件形＋可能表現"
+      ]
+    },
+    {
+      "lesson": 36,
+      "reference_id": "REF-L36",
+      "situation_ja": "電話と日本語",
+      "target_grammar": [
+        "可能形＋ように",
+        "Vようになります",
+        "Vないようにしています"
+      ]
+    },
+    {
+      "lesson": 37,
+      "reference_id": "REF-L37",
+      "situation_ja": "会社の書類と会議",
+      "target_grammar": [
+        "直接受身",
+        "持ち主の受身",
+        "物を主語にする受身"
+      ]
+    },
+    {
+      "lesson": 38,
+      "reference_id": "REF-L38",
+      "situation_ja": "料理と買い物",
+      "target_grammar": [
+        "V普通形＋のが好きです",
+        "V辞書形＋のを忘れます",
+        "V普通形＋のはNです"
+      ]
+    },
+    {
+      "lesson": 39,
+      "reference_id": "REF-L39",
+      "situation_ja": "台風の日の連絡",
+      "target_grammar": [
+        "原因のNで",
+        "Vなくて",
+        "普通形＋ので"
+      ]
+    },
+    {
+      "lesson": 40,
+      "reference_id": "REF-L40",
+      "situation_ja": "旅行の前の確認",
+      "target_grammar": [
+        "疑問詞＋普通形＋か",
+        "普通形＋かどうか",
+        "Vてみます"
+      ]
+    },
+    {
+      "lesson": 41,
+      "reference_id": "REF-L41",
+      "situation_ja": "先生とお祝い",
+      "target_grammar": [
+        "Nをいただきます",
+        "Vてくださいます",
+        "NにNをやります"
+      ]
+    },
+    {
+      "lesson": 42,
+      "reference_id": "REF-L42",
+      "situation_ja": "留学の準備",
+      "target_grammar": [
+        "V辞書形＋ために",
+        "V辞書形＋のに便利です",
+        "V辞書形＋のに使います"
+      ]
+    },
+    {
+      "lesson": 43,
+      "reference_id": "REF-L43",
+      "situation_ja": "昼ごはんと空の様子",
+      "target_grammar": [
+        "イ形容詞語幹＋そうです",
+        "Vます語幹＋そうです",
+        "Vて来ます"
+      ]
+    },
+    {
+      "lesson": 44,
+      "reference_id": "REF-L44",
+      "situation_ja": "買い物と部屋の準備",
+      "target_grammar": [
+        "～すぎます",
+        "Vます語幹＋やすいです",
+        "イ形容詞＋くします"
+      ]
+    },
+    {
+      "lesson": 45,
+      "reference_id": "REF-L45",
+      "situation_ja": "会議の連絡",
+      "target_grammar": [
+        "V普通形＋場合は",
+        "普通形＋のに"
+      ]
+    },
+    {
+      "lesson": 46,
+      "reference_id": "REF-L46",
+      "situation_ja": "会議の進み方",
+      "target_grammar": [
+        "V辞書形＋ところです",
+        "Vている＋ところです",
+        "Vたばかりです",
+        "普通形＋はずです"
+      ]
+    },
+    {
+      "lesson": 47,
+      "reference_id": "REF-L47",
+      "situation_ja": "天気と駅の様子",
+      "target_grammar": [
+        "伝聞の普通形＋そうです",
+        "～によると",
+        "推量の～ようです"
+      ]
+    },
+    {
+      "lesson": 48,
+      "reference_id": "REF-L48",
+      "situation_ja": "新入社員の研修",
+      "target_grammar": [
+        "使役形",
+        "人を＋自動詞の使役",
+        "人に＋他動詞の使役",
+        "Vさせていただけませんか"
+      ]
+    },
+    {
+      "lesson": 49,
+      "reference_id": "REF-L49",
+      "situation_ja": "会社でお客様を迎えます",
+      "target_grammar": [
+        "尊敬語",
+        "いらっしゃいます",
+        "おVます語幹＋です",
+        "ご覧になります"
+      ]
+    },
+    {
+      "lesson": 50,
+      "reference_id": "REF-L50",
+      "situation_ja": "会社の受付でお客様を案内します",
+      "target_grammar": [
+        "謙譲語",
+        "～と申します",
+        "ご＋漢語サ変語幹＋します",
+        "お＋Vます語幹＋します"
+      ]
+    }
+  ]
+}

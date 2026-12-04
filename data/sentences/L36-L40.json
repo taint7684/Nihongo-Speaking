@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "L36-001",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "日本語で電話できるように、毎日練習します。",
+    "kana": "にほんごででんわできるように、まいにちれんしゅうします。",
+    "vi": "Để có thể gọi điện bằng tiếng Nhật, tôi tập mỗi ngày.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "可能形＋ように"
+    ],
+    "chunks": [
+      "毎日練習します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-002",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "朝起きられるように、夜は早く寝ます。",
+    "kana": "あさおきられるように、よるははやくねます。",
+    "vi": "Để có thể dậy vào buổi sáng, tôi đi ngủ sớm vào buổi tối.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "可能形＋ように"
+    ],
+    "chunks": [
+      "夜は早く寝ます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-003",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "漢字が読めるように、新しい字を覚えます。",
+    "kana": "かんじがよめるように、あたらしいじをおぼえます。",
+    "vi": "Để có thể đọc chữ Hán, tôi học chữ mới.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "可能形＋ように"
+    ],
+    "chunks": [
+      "新しい字を覚えます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-004",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "長く泳げるように、週末に泳ぎます。",
+    "kana": "ながくおよげるように、しゅうまつにおよぎます。",
+    "vi": "Để có thể bơi lâu, tôi bơi vào cuối tuần.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "可能形＋ように"
+    ],
+    "chunks": [
+      "週末に泳ぎます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-005",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "一人で料理できるように、母と練習します。",
+    "kana": "ひとりでりょうりできるように、ははとれんしゅうします。",
+    "vi": "Để có thể tự nấu ăn, tôi tập cùng mẹ.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "可能形＋ように"
+    ],
+    "chunks": [
+      "母と練習します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-006",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "最近、日本語で電話できるようになりました。",
+    "kana": "さいきん、にほんごででんわできるようになりました。",
+    "vi": "Gần đây tôi đã có thể gọi điện bằng tiếng Nhật.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "日本語で電話できるようになりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-007",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "最近、朝起きられるようになりました。",
+    "kana": "さいきん、あさおきられるようになりました。",
+    "vi": "Gần đây tôi đã có thể dậy vào buổi sáng.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "朝起きられるようになりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-008",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "最近、漢字が読めるようになりました。",
+    "kana": "さいきん、かんじがよめるようになりました。",
+    "vi": "Gần đây tôi đã có thể đọc chữ Hán.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "漢字が読めるようになりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-009",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "最近、長く泳げるようになりました。",
+    "kana": "さいきん、ながくおよげるようになりました。",
+    "vi": "Gần đây tôi đã có thể bơi lâu.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "長く泳げるようになりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-010",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "最近、一人で料理できるようになりました。",
+    "kana": "さいきん、ひとりでりょうりできるようになりました。",
+    "vi": "Gần đây tôi đã có thể tự nấu ăn.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "一人で料理できるようになりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-011",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "もう日本語で電話できるようになりましたか。",
+    "kana": "もうにほんごででんわできるようになりましたか。",
+    "vi": "Bạn đã có thể gọi điện bằng tiếng Nhật chưa?",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "もう日本語で電話できるようになりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-012",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "もう朝起きられるようになりましたか。",
+    "kana": "もうあさおきられるようになりましたか。",
+    "vi": "Bạn đã có thể dậy vào buổi sáng chưa?",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "もう朝起きられるようになりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-013",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "もう漢字が読めるようになりましたか。",
+    "kana": "もうかんじがよめるようになりましたか。",
+    "vi": "Bạn đã có thể đọc chữ Hán chưa?",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "もう漢字が読めるようになりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-014",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "もう長く泳げるようになりましたか。",
+    "kana": "もうながくおよげるようになりましたか。",
+    "vi": "Bạn đã có thể bơi lâu chưa?",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "もう長く泳げるようになりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-015",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "もう一人で料理できるようになりましたか。",
+    "kana": "もうひとりでりょうりできるようになりましたか。",
+    "vi": "Bạn đã có thể tự nấu ăn chưa?",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vようになります"
+    ],
+    "chunks": [
+      "もう一人で料理できるようになりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-016",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "約束を忘れないようにしています。",
+    "kana": "やくそくをわすれないようにしています。",
+    "vi": "Tôi cố gắng không quên cuộc hẹn.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vないようにしています"
+    ],
+    "chunks": [
+      "約束を忘れないようにしています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-017",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "遅く寝ないようにしています。",
+    "kana": "おそくねないようにしています。",
+    "vi": "Tôi cố gắng không đi ngủ muộn.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vないようにしています"
+    ],
+    "chunks": [
+      "遅く寝ないようにしています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-018",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "練習を休まないようにしています。",
+    "kana": "れんしゅうをやすまないようにしています。",
+    "vi": "Tôi cố gắng không bỏ buổi tập.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vないようにしています"
+    ],
+    "chunks": [
+      "練習を休まないようにしています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-019",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "電話で早く話さないようにしています。",
+    "kana": "でんわではやくはなさないようにしています。",
+    "vi": "Tôi cố gắng không nói nhanh khi gọi điện.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vないようにしています"
+    ],
+    "chunks": [
+      "電話で早く話さないようにしています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L36-020",
+    "lesson": 36,
+    "level": "N4",
+    "ja": "夜はコーヒーを飲まないようにしています。",
+    "kana": "よるはこーひーをのまないようにしています。",
+    "vi": "Tôi cố gắng không uống cà phê buổi tối.",
+    "situation_ja": "電話と日本語",
+    "register": "polite",
+    "grammar": [
+      "Vないようにしています"
+    ],
+    "chunks": [
+      "夜はコーヒーを飲まないようにしています"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-001",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "私は母に起こされました。",
+    "kana": "わたしはははにおこされました。",
+    "vi": "Tôi được mẹ gọi dậy.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "私は母に起こされました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-002",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "私は先生に褒められました。",
+    "kana": "わたしはせんせいにほめられました。",
+    "vi": "Tôi được giáo viên khen.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "私は先生に褒められました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-003",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "私は店員に呼ばれました。",
+    "kana": "わたしはてんいんによばれました。",
+    "vi": "Tôi được nhân viên cửa hàng gọi.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "私は店員に呼ばれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-004",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "私は友達に招待されました。",
+    "kana": "わたしはともだちにしょうたいされました。",
+    "vi": "Tôi được bạn mời.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "私は友達に招待されました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-005",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "私は係の人に止められました。",
+    "kana": "わたしはかかりのひとにとめられました。",
+    "vi": "Tôi bị người phụ trách chặn lại.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "私は係の人に止められました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-006",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "この橋は去年造られました。",
+    "kana": "このはしはきょねんつくられました。",
+    "vi": "Cây cầu này được xây năm ngoái.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "物を主語にする受身"
+    ],
+    "chunks": [
+      "この橋は去年造られました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-007",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "きのう先生に褒められましたか。",
+    "kana": "きのうせんせいにほめられましたか。",
+    "vi": "Hôm qua bạn có được giáo viên khen không?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "きのう先生に褒められましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-008",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "きのう店員に呼ばれましたか。",
+    "kana": "きのうてんいんによばれましたか。",
+    "vi": "Hôm qua bạn có được nhân viên cửa hàng gọi không?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "きのう店員に呼ばれましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-009",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "きのう友達に招待されましたか。",
+    "kana": "きのうともだちにしょうたいされましたか。",
+    "vi": "Hôm qua bạn có được bạn mời không?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "きのう友達に招待されましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-010",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "きのう係の人に止められましたか。",
+    "kana": "きのうかかりのひとにとめられましたか。",
+    "vi": "Hôm qua bạn có bị người phụ trách chặn lại không?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "直接受身"
+    ],
+    "chunks": [
+      "きのう係の人に止められましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-011",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "同僚にかばんを使われました。",
+    "kana": "どうりょうにかばんをつかわれました。",
+    "vi": "Tôi bị đồng nghiệp dùng túi.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "同僚にかばんを使われました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-012",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "弟にお菓子を食べられました。",
+    "kana": "おとうとにおかしをたべられました。",
+    "vi": "Tôi bị em trai ăn mất bánh kẹo.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "弟にお菓子を食べられました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-013",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "友達に傘を持って行かれました。",
+    "kana": "ともだちにかさをもっていかれました。",
+    "vi": "Tôi bị bạn mang đi ô.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "友達に傘を持って行かれました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-014",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "子どもにノートを破られました。",
+    "kana": "こどもにのーとをやぶられました。",
+    "vi": "Tôi bị trẻ nhỏ xé vở.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "子どもにノートを破られました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-015",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "妹にコップを割られました。",
+    "kana": "いもうとにこっぷをわられました。",
+    "vi": "Tôi bị em gái làm vỡ cốc.",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "妹にコップを割られました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-016",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "また同僚にかばんを使われましたか。",
+    "kana": "またどうりょうにかばんをつかわれましたか。",
+    "vi": "Bạn lại bị đồng nghiệp dùng túi à?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "また同僚にかばんを使われましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-017",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "また弟にお菓子を食べられましたか。",
+    "kana": "またおとうとにおかしをたべられましたか。",
+    "vi": "Bạn lại bị em trai ăn mất bánh kẹo à?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "また弟にお菓子を食べられましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-018",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "また友達に傘を持って行かれましたか。",
+    "kana": "またともだちにかさをもっていかれましたか。",
+    "vi": "Bạn lại bị bạn mang đi ô à?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "また友達に傘を持って行かれましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-019",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "また子どもにノートを破られましたか。",
+    "kana": "またこどもにのーとをやぶられましたか。",
+    "vi": "Bạn lại bị trẻ nhỏ xé vở à?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "また子どもにノートを破られましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L37-020",
+    "lesson": 37,
+    "level": "N4",
+    "ja": "また妹にコップを割られましたか。",
+    "kana": "またいもうとにこっぷをわられましたか。",
+    "vi": "Bạn lại bị em gái làm vỡ cốc à?",
+    "situation_ja": "会社の書類と会議",
+    "register": "polite",
+    "grammar": [
+      "持ち主の受身"
+    ],
+    "chunks": [
+      "また妹にコップを割られましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-001",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "家で料理するのが好きです。",
+    "kana": "いえでりょうりするのがすきです。",
+    "vi": "Tôi thích nấu ăn ở nhà.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のが好きです"
+    ],
+    "chunks": [
+      "家で料理するのが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-002",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "市場で買い物をするのが好きです。",
+    "kana": "いちばでかいものをするのがすきです。",
+    "vi": "Tôi thích mua sắm ở chợ.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のが好きです"
+    ],
+    "chunks": [
+      "市場で買い物をするのが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-003",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "魚を焼くのが好きです。",
+    "kana": "さかなをやくのがすきです。",
+    "vi": "Tôi thích nướng cá.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のが好きです"
+    ],
+    "chunks": [
+      "魚を焼くのが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-004",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "新しい店へ行くのが好きです。",
+    "kana": "あたらしいみせへいくのがすきです。",
+    "vi": "Tôi thích đến cửa hàng mới.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のが好きです"
+    ],
+    "chunks": [
+      "新しい店へ行くのが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-005",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "友達と食べるのが好きです。",
+    "kana": "ともだちとたべるのがすきです。",
+    "vi": "Tôi thích ăn cùng bạn.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のが好きです"
+    ],
+    "chunks": [
+      "友達と食べるのが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-006",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "卵を買うのを忘れました。",
+    "kana": "たまごをかうのをわすれました。",
+    "vi": "Tôi quên mua trứng.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋のを忘れます"
+    ],
+    "chunks": [
+      "卵を買うのを忘れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-007",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "火を消すのを忘れました。",
+    "kana": "ひをけすのをわすれました。",
+    "vi": "Tôi quên tắt bếp.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋のを忘れます"
+    ],
+    "chunks": [
+      "火を消すのを忘れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-008",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "水を入れるのを忘れました。",
+    "kana": "みずをいれるのをわすれました。",
+    "vi": "Tôi quên thêm nước.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋のを忘れます"
+    ],
+    "chunks": [
+      "水を入れるのを忘れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-009",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "味を見るのを忘れました。",
+    "kana": "あじをみるのをわすれました。",
+    "vi": "Tôi quên nếm thử.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋のを忘れます"
+    ],
+    "chunks": [
+      "味を見るのを忘れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-010",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "鍋を洗うのを忘れました。",
+    "kana": "なべをあらうのをわすれました。",
+    "vi": "Tôi quên rửa nồi.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋のを忘れます"
+    ],
+    "chunks": [
+      "鍋を洗うのを忘れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-011",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "買い物に行くのは土曜日です。",
+    "kana": "かいものにいくのはどようびです。",
+    "vi": "Thứ Bảy là ngày tôi đi mua đồ.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "買い物に行くのは土曜日です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-012",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "夕飯を作るのは私です。",
+    "kana": "ゆうはんをつくるのはわたしです。",
+    "vi": "Tôi là người nấu bữa tối.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "夕飯を作るのは私です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-013",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "パンを買うのは駅前の店です。",
+    "kana": "ぱんをかうのはえきまえのみせです。",
+    "vi": "Tôi mua bánh mì ở cửa hàng trước ga.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "パンを買うのは駅前の店です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-014",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "お茶を飲むのは午後三時です。",
+    "kana": "おちゃをのむのはごごさんじです。",
+    "vi": "Tôi uống trà lúc ba giờ chiều.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "お茶を飲むのは午後三時です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-015",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "ご飯を食べるのは台所です。",
+    "kana": "ごはんをたべるのはだいどころです。",
+    "vi": "Tôi ăn cơm ở nhà bếp.",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "ご飯を食べるのは台所です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-016",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "買い物に行くのは日曜日ですか。",
+    "kana": "かいものにいくのはにちようびですか。",
+    "vi": "Bạn đi mua đồ vào Chủ nhật phải không?",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "買い物に行くのは日曜日ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-017",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "夕飯を作るのはお兄さんですか。",
+    "kana": "ゆうはんをつくるのはおにいさんですか。",
+    "vi": "Anh trai bạn là người nấu bữa tối phải không?",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "夕飯を作るのはお兄さんですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-018",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "パンを買うのはこの店ですか。",
+    "kana": "ぱんをかうのはこのみせですか。",
+    "vi": "Bạn mua bánh mì ở cửa hàng này phải không?",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "パンを買うのはこの店ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-019",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "お茶を飲むのは午後四時ですか。",
+    "kana": "おちゃをのむのはごごよじですか。",
+    "vi": "Bạn uống trà lúc bốn giờ chiều phải không?",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "お茶を飲むのは午後四時ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L38-020",
+    "lesson": 38,
+    "level": "N4",
+    "ja": "昼ごはんを食べるのは食堂ですか。",
+    "kana": "ひるごはんをたべるのはしょくどうですか。",
+    "vi": "Bạn ăn trưa ở nhà ăn phải không?",
+    "situation_ja": "料理と買い物",
+    "register": "polite",
+    "grammar": [
+      "V普通形＋のはNです"
+    ],
+    "chunks": [
+      "昼ごはんを食べるのは食堂ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-001",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "電車に乗れなくて、困りました。",
+    "kana": "でんしゃにのれなくて、こまりました。",
+    "vi": "Tôi bối rối vì không lên được tàu.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "Vなくて"
+    ],
+    "chunks": [
+      "困りました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-002",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "連絡がなくて、心配でした。",
+    "kana": "れんらくがなくて、しんぱいでした。",
+    "vi": "Tôi lo vì không có tin.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "Vなくて"
+    ],
+    "chunks": [
+      "心配でした"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-003",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "鍵が見つからなくて、困りました。",
+    "kana": "かぎがみつからなくて、こまりました。",
+    "vi": "Tôi gặp rắc rối vì không tìm được chìa khóa.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "Vなくて"
+    ],
+    "chunks": [
+      "困りました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-004",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "雨がやまなくて、心配でした。",
+    "kana": "あめがやまなくて、しんぱいでした。",
+    "vi": "Tôi lo vì mưa không ngớt.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "Vなくて"
+    ],
+    "chunks": [
+      "心配でした"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-005",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "連絡が来なくて、困りました。",
+    "kana": "れんらくがこなくて、こまりました。",
+    "vi": "Tôi gặp rắc rối vì không nhận được tin.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "Vなくて"
+    ],
+    "chunks": [
+      "困りました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-006",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "雪が降ったので、早く帰りました。",
+    "kana": "ゆきがふったので、はやくかえりました。",
+    "vi": "Vì tuyết rơi nên tôi về sớm.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "普通形＋ので"
+    ],
+    "chunks": [
+      "早く帰りました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-007",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "電車が止まったので、遅れました。",
+    "kana": "でんしゃがとまったので、おくれました。",
+    "vi": "Vì tàu ngừng chạy nên tôi đến muộn.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "普通形＋ので"
+    ],
+    "chunks": [
+      "遅れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-008",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "雨が強いので、今日は出かけません。",
+    "kana": "あめがつよいので、きょうはでかけません。",
+    "vi": "Vì mưa lớn nên hôm nay tôi không ra ngoài.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "普通形＋ので"
+    ],
+    "chunks": [
+      "今日は出かけません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-009",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "道が混んでいるので、歩きます。",
+    "kana": "みちがこんでいるので、あるきます。",
+    "vi": "Vì đường đông nên tôi đi bộ.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "普通形＋ので"
+    ],
+    "chunks": [
+      "歩きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-010",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "時間がないので、後で電話します。",
+    "kana": "じかんがないので、あとででんわします。",
+    "vi": "Vì tôi không có thời gian nên tôi sẽ gọi lại sau.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "普通形＋ので"
+    ],
+    "chunks": [
+      "後で電話します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-011",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "雪でバスが遅れました。",
+    "kana": "ゆきでばすがおくれました。",
+    "vi": "Vì tuyết, xe buýt đến muộn.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "雪でバスが遅れました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-012",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "事故で道が混みました。",
+    "kana": "じこでみちがこみました。",
+    "vi": "Vì tai nạn, đường ùn tắc.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "事故で道が混みました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-013",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "大雨で試合が中止になりました。",
+    "kana": "おおあめでしあいがちゅうしになりました。",
+    "vi": "Vì mưa lớn, trận đấu bị hủy.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "大雨で試合が中止になりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-014",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "風邪で学校を休みました。",
+    "kana": "かぜでがっこうをやすみました。",
+    "vi": "Vì cảm lạnh, nghỉ học.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "風邪で学校を休みました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-015",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "工事で入口が閉まりました。",
+    "kana": "こうじでいりぐちがしまりました。",
+    "vi": "Vì công trình, lối vào đóng cửa.",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "工事で入口が閉まりました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-016",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "雪でバスが遅れましたか。",
+    "kana": "ゆきでばすがおくれましたか。",
+    "vi": "Có phải vì tuyết mà xe buýt đến muộn không?",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "雪でバスが遅れましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-017",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "事故で道が混みましたか。",
+    "kana": "じこでみちがこみましたか。",
+    "vi": "Có phải vì tai nạn mà đường ùn tắc không?",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "事故で道が混みましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-018",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "大雨で試合が中止になりましたか。",
+    "kana": "おおあめでしあいがちゅうしになりましたか。",
+    "vi": "Có phải vì mưa lớn mà trận đấu bị hủy không?",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "大雨で試合が中止になりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-019",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "風邪で学校を休みましたか。",
+    "kana": "かぜでがっこうをやすみましたか。",
+    "vi": "Có phải vì cảm lạnh mà nghỉ học không?",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "風邪で学校を休みましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L39-020",
+    "lesson": 39,
+    "level": "N4",
+    "ja": "工事で入口が閉まりましたか。",
+    "kana": "こうじでいりぐちがしまりましたか。",
+    "vi": "Có phải vì công trình mà lối vào đóng cửa không?",
+    "situation_ja": "台風の日の連絡",
+    "register": "polite",
+    "grammar": [
+      "原因のNで"
+    ],
+    "chunks": [
+      "工事で入口が閉まりましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-001",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "電車が何時に着くか、教えていただけませんか。",
+    "kana": "でんしゃがなんじにつくか、おしえていただけませんか。",
+    "vi": "Anh/chị chỉ giúp tôi tàu đến lúc mấy giờ được không ạ?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "疑問詞＋普通形＋か"
+    ],
+    "chunks": [
+      "教えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-002",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "誰が案内するか、教えていただけませんか。",
+    "kana": "だれがあんないするか、おしえていただけませんか。",
+    "vi": "Anh/chị chỉ giúp tôi ai sẽ hướng dẫn được không ạ?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "疑問詞＋普通形＋か"
+    ],
+    "chunks": [
+      "教えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-003",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "会場がどこにあるか、教えていただけませんか。",
+    "kana": "かいじょうがどこにあるか、おしえていただけませんか。",
+    "vi": "Anh/chị chỉ giúp tôi hội trường nằm ở đâu được không ạ?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "疑問詞＋普通形＋か"
+    ],
+    "chunks": [
+      "教えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-004",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "切符がいくらするか、教えていただけませんか。",
+    "kana": "きっぷがいくらするか、おしえていただけませんか。",
+    "vi": "Anh/chị chỉ giúp tôi vé giá bao nhiêu được không ạ?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "疑問詞＋普通形＋か"
+    ],
+    "chunks": [
+      "教えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-005",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "どの道が近いか、教えていただけませんか。",
+    "kana": "どのみちがちかいか、おしえていただけませんか。",
+    "vi": "Anh/chị chỉ giúp tôi đường nào gần được không ạ?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "疑問詞＋普通形＋か"
+    ],
+    "chunks": [
+      "教えていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-006",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "席が空いているかどうか、調べます。",
+    "kana": "せきがあいているかどうか、しらべます。",
+    "vi": "Tôi kiểm tra xem còn chỗ trống hay không.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かどうか"
+    ],
+    "chunks": [
+      "調べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-007",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "案内があるかどうか、調べます。",
+    "kana": "あんないがあるかどうか、しらべます。",
+    "vi": "Tôi kiểm tra xem có hướng dẫn hay không.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かどうか"
+    ],
+    "chunks": [
+      "調べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-008",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "会場が開いているかどうか、調べます。",
+    "kana": "かいじょうがあいているかどうか、しらべます。",
+    "vi": "Tôi kiểm tra xem hội trường đang mở hay không.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かどうか"
+    ],
+    "chunks": [
+      "調べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-009",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "切符が買えるかどうか、調べます。",
+    "kana": "きっぷがかえるかどうか、しらべます。",
+    "vi": "Tôi kiểm tra xem có thể mua vé hay không.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かどうか"
+    ],
+    "chunks": [
+      "調べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-010",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "道が混んでいるかどうか、調べます。",
+    "kana": "みちがこんでいるかどうか、しらべます。",
+    "vi": "Tôi kiểm tra xem đường đang tắc hay không.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "普通形＋かどうか"
+    ],
+    "chunks": [
+      "調べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-011",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "では、窓口で聞いてみます。",
+    "kana": "では、まどぐちできいてみます。",
+    "vi": "Vậy tôi sẽ thử hỏi ở quầy.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "窓口で聞いてみます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-012",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "では、案内図を見てみます。",
+    "kana": "では、あんないずをみてみます。",
+    "vi": "Vậy tôi sẽ thử xem sơ đồ.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "案内図を見てみます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-013",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "では、入口まで行ってみます。",
+    "kana": "では、いりぐちまでいってみます。",
+    "vi": "Vậy tôi sẽ thử đến lối vào.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "入口まで行ってみます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-014",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "では、機械を使ってみます。",
+    "kana": "では、きかいをつかってみます。",
+    "vi": "Vậy tôi sẽ thử dùng máy.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "機械を使ってみます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-015",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "では、別の道を通ってみます。",
+    "kana": "では、べつのみちをとおってみます。",
+    "vi": "Vậy tôi sẽ thử đi đường khác.",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "別の道を通ってみます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-016",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "一緒に窓口で聞いてみませんか。",
+    "kana": "いっしょにまどぐちできいてみませんか。",
+    "vi": "Bạn có muốn cùng thử hỏi ở quầy không?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "一緒に窓口で聞いてみませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-017",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "一緒に案内図を見てみませんか。",
+    "kana": "いっしょにあんないずをみてみませんか。",
+    "vi": "Bạn có muốn cùng thử xem sơ đồ không?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "一緒に案内図を見てみませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-018",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "一緒に入口まで行ってみませんか。",
+    "kana": "いっしょにいりぐちまでいってみませんか。",
+    "vi": "Bạn có muốn cùng thử đến lối vào không?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "一緒に入口まで行ってみませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-019",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "一緒に機械を使ってみませんか。",
+    "kana": "いっしょにきかいをつかってみませんか。",
+    "vi": "Bạn có muốn cùng thử dùng máy không?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "一緒に機械を使ってみませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L40-020",
+    "lesson": 40,
+    "level": "N4",
+    "ja": "一緒に別の道を通ってみませんか。",
+    "kana": "いっしょにべつのみちをとおってみませんか。",
+    "vi": "Bạn có muốn cùng thử đi đường khác không?",
+    "situation_ja": "旅行の前の確認",
+    "register": "polite",
+    "grammar": [
+      "Vてみます"
+    ],
+    "chunks": [
+      "一緒に別の道を通ってみませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

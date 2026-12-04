@@ -1,5 +1,5 @@
 import { createEmptyCard, fsrs, Rating } from "ts-fsrs";
-import { sentences } from "./courseContent.js";
+import { sentenceByStudyId } from "./curriculum.js";
 import { studyDb } from "./studyStore.js";
 
 const scheduler = fsrs({ enable_fuzz: false });
@@ -197,8 +197,8 @@ async function rebuildCardsFromSessions() {
   const cardsById = new Map(cards.map((card) => [card.sentenceId, card]));
   const updates = [];
   for (const [sentenceId, events] of eventsBySentence) {
-    const existing = cardsById.get(sentenceId);
-    if (!existing || !sentences.some((sentence) => sentence.id === sentenceId)) {
+    const sentence = sentenceByStudyId.get(sentenceId);
+    if (!sentence) {
       throw new Error(`Cannot restore synced study card: ${sentenceId}`);
     }
 
@@ -211,7 +211,9 @@ async function rebuildCardsFromSessions() {
       fsrsCard = scheduler.next(fsrsCard, event.answeredAt, event.rating).card;
     }
     updates.push({
-      ...existing,
+      ...cardsById.get(sentenceId),
+      sentenceId,
+      lesson: sentence.lesson,
       fsrs: fsrsCard,
       due: fsrsCard.due,
       lastReviewedAt: events[events.length - 1].answeredAt,

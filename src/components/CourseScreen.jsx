@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import { lessonCatalog, references, sentences } from "../data/courseContent.js";
+import { lessonCatalog, references, sentences } from "../data/curriculum.js";
 import LessonZero from "./LessonZero.jsx";
 import VoiceComparison from "./VoiceComparison.jsx";
 
@@ -21,7 +21,8 @@ const shadowingStages = [
   },
 ];
 
-function JapaneseRuby({ ja, kana }) {
+function JapaneseRuby({ ja, kana, showFurigana = true }) {
+  if (!showFurigana) return <span lang="ja">{ja}</span>;
   return (
     <ruby lang="ja">
       {ja}<rp>(</rp><rt>{kana}</rt><rp>)</rp>
@@ -31,24 +32,23 @@ function JapaneseRuby({ ja, kana }) {
 
 function LessonPicker({ selectedLesson, onSelect }) {
   return (
-    <nav className="p2-lesson-picker" aria-label="Chọn bài học">
+    <label className="p3-lesson-select">
+      <span>Chọn bài học</span>
+      <select value={selectedLesson} onChange={(event) => onSelect(Number(event.target.value))}>
       {lessonCatalog.map((lesson) => (
-        <button
-          aria-current={selectedLesson === lesson.lesson ? "page" : undefined}
-          className={selectedLesson === lesson.lesson ? "p2-lesson-choice selected" : "p2-lesson-choice"}
-          key={lesson.lesson}
-          onClick={() => onSelect(lesson.lesson)}
-          type="button"
-        >
-          <span>{lesson.lesson === 0 ? "B0" : `B${String(lesson.lesson).padStart(2, "0")}`}</span>
-          <b>{lesson.title}</b>
-        </button>
+        <option key={lesson.lesson} value={lesson.lesson}>Bài {lesson.lesson} · {lesson.title}</option>
       ))}
-    </nav>
+      </select>
+    </label>
   );
 }
 
-function SentenceCard({ sentence }) {
+function Translation({ lesson, children }) {
+  if (lesson <= 10) return <p className="p2-vietnamese">{children}</p>;
+  return <details className="p2-vietnamese"><summary>Gợi ý tiếng Việt</summary>{children}</details>;
+}
+
+function SentenceCard({ sentence, showFurigana }) {
   return (
     <article className="p2-sentence-card">
       <div className="p2-sentence-meta">
@@ -56,9 +56,9 @@ function SentenceCard({ sentence }) {
         <span>{sentence.situation_ja}</span>
       </div>
       <p className="p2-japanese-sentence">
-        <JapaneseRuby ja={sentence.ja} kana={sentence.kana} />
+        <JapaneseRuby ja={sentence.ja} kana={sentence.kana} showFurigana={showFurigana} />
       </p>
-      <p className="p2-vietnamese">{sentence.vi}</p>
+      <Translation lesson={sentence.lesson}>{sentence.vi}</Translation>
       <div className="p2-sentence-footer">
         <div className="p2-tags">
           {sentence.grammar.map((item) => <span key={item}>{item}</span>)}
@@ -71,7 +71,7 @@ function SentenceCard({ sentence }) {
   );
 }
 
-function SentencesPanel({ lessonSentences }) {
+function SentencesPanel({ lessonSentences, showFurigana }) {
   const [query, setQuery] = useState("");
   const filteredSentences = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
@@ -86,7 +86,7 @@ function SentencesPanel({ lessonSentences }) {
     <section className="p2-sentences-panel" aria-label="Câu giao tiếp">
       <div className="p2-list-heading">
         <div>
-          <span className="p2-kicker">CÂU GIAO TIẾP · N5</span>
+          <span className="p2-kicker">CÂU GIAO TIẾP · {lessonSentences[0]?.level}</span>
           <h3>{lessonSentences.length} câu trong bài</h3>
         </div>
         <label className="p2-search">
@@ -101,7 +101,7 @@ function SentencesPanel({ lessonSentences }) {
       </div>
       <div className="p2-sentence-list">
         {filteredSentences.map((sentence) => (
-          <SentenceCard key={sentence.id} sentence={sentence} />
+          <SentenceCard key={sentence.id} sentence={sentence} showFurigana={showFurigana} />
         ))}
         {filteredSentences.length === 0 && (
           <p className="p2-empty-state">Không tìm thấy câu phù hợp trong bài này.</p>
@@ -111,7 +111,7 @@ function SentencesPanel({ lessonSentences }) {
   );
 }
 
-function ReferencePanel({ reference }) {
+function ReferencePanel({ reference, showFurigana }) {
   return (
     <div className="p2-reference-layout">
       <section className="surface-card p2-reference-card">
@@ -120,7 +120,7 @@ function ReferencePanel({ reference }) {
             <span className="p2-kicker">REFERENCE · {reference.id} · DRAFT</span>
             <h3>{reference.situation_ja}</h3>
           </div>
-          <span className="p2-content-type">Đối thoại gốc</span>
+          <span className="p2-content-type">{{ dialogue: "Hội thoại", model_phrase: "Câu mẫu", short_speech: "Bài nói ngắn" }[reference.ref_type]}</span>
         </div>
         <div className="p2-script">
           {reference.script.map((turn, index) => (
@@ -129,8 +129,8 @@ function ReferencePanel({ reference }) {
                 {turn.speaker}
               </span>
               <div>
-                <p className="p2-japanese-sentence"><JapaneseRuby ja={turn.ja} kana={turn.kana} /></p>
-                <span className="p2-vietnamese">{turn.vi}</span>
+                <p className="p2-japanese-sentence"><JapaneseRuby ja={turn.ja} kana={turn.kana} showFurigana={showFurigana} /></p>
+                <Translation lesson={reference.lesson}>{turn.vi}</Translation>
               </div>
             </article>
           ))}
@@ -154,7 +154,7 @@ function ReferencePanel({ reference }) {
   );
 }
 
-function ShadowingPanel({ reference, lessonSentences }) {
+function ShadowingPanel({ reference, lessonSentences, showFurigana }) {
   const [stage, setStage] = useState(1);
   const currentStage = shadowingStages.find((item) => item.id === stage);
   const practiceText = reference.script[0];
@@ -188,7 +188,7 @@ function ShadowingPanel({ reference, lessonSentences }) {
           <p>{currentStage.instruction}</p>
           <div className="p2-model-line">
             <span className="p2-kicker">CÂU MẪU · DRAFT</span>
-            <p className="p2-japanese-sentence"><JapaneseRuby ja={practiceText.ja} kana={practiceText.kana} /></p>
+            <p className="p2-japanese-sentence"><JapaneseRuby ja={practiceText.ja} kana={practiceText.kana} showFurigana={showFurigana} /></p>
             <span>{supportingSentence.situation_ja}</span>
           </div>
         </div>
@@ -217,6 +217,8 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
   const [localSelectedLesson, setLocalSelectedLesson] = useState(1);
   const selectedLesson = lessonNumber ?? localSelectedLesson;
   const [activeTab, setActiveTab] = useState("sentences");
+  const [furigana, setFurigana] = useState(null);
+  const showFurigana = furigana?.lesson === selectedLesson ? furigana.show : selectedLesson <= 25;
   const lesson = lessonCatalog.find((item) => item.lesson === selectedLesson) ?? lessonCatalog[0];
   const lessonSentences = sentences.filter((sentence) => sentence.lesson === selectedLesson);
   const reference = references.find((item) => item.lesson === selectedLesson);
@@ -231,9 +233,9 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
     <div className="p2-course">
       <section className="p2-course-banner">
         <div>
-          <span className="p2-kicker">P2 · LÔ NỘI DUNG 01–05</span>
+          <span className="p2-kicker">BÀI 0–50</span>
           <h2>Học bằng cách nói thành lời.</h2>
-          <p>100 câu giao tiếp gốc, Bài 0 về âm và năm Reference kèm hướng dẫn.</p>
+          <p>1.000 câu giao tiếp, Bài 0 về âm và 50 Reference kèm hướng dẫn.</p>
         </div>
         <span className="p2-draft-badge">NỘI DUNG DRAFT</span>
       </section>
@@ -242,7 +244,7 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
 
       <section className="p2-current-lesson">
         <div>
-          <span className="p2-kicker">{selectedLesson === 0 ? "BÀI NỀN TẢNG" : `BÀI ${String(selectedLesson).padStart(2, "0")} · N5`}</span>
+          <span className="p2-kicker">{selectedLesson === 0 ? "BÀI NỀN TẢNG" : `BÀI ${String(selectedLesson).padStart(2, "0")} · ${lessonSentences[0]?.level}`}</span>
           <h2>{lesson.title}</h2>
           <p>{lesson.subtitle}</p>
         </div>
@@ -255,6 +257,10 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
         <LessonZero />
       ) : (
         <>
+          <button type="button" className="p5-furigana-toggle" aria-pressed={showFurigana}
+            onClick={() => setFurigana({ lesson: selectedLesson, show: !showFurigana })}>
+            Furigana {showFurigana ? "bật" : "tắt"}
+          </button>
           <div className="p2-audio-notice" role="status">
             <strong>Thiếu audio VOICEVOX trong dự án.</strong>
             <span>
@@ -267,10 +273,10 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
             <button aria-selected={activeTab === "reference"} className={activeTab === "reference" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("reference")} role="tab" type="button">Reference & Guide</button>
             <button aria-selected={activeTab === "shadowing"} className={activeTab === "shadowing" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("shadowing")} role="tab" type="button">Shadowing 3 nấc</button>
           </div>
-          {activeTab === "sentences" && <SentencesPanel lessonSentences={lessonSentences} />}
-          {activeTab === "reference" && <ReferencePanel reference={reference} />}
+          {activeTab === "sentences" && <SentencesPanel lessonSentences={lessonSentences} showFurigana={showFurigana} />}
+          {activeTab === "reference" && <ReferencePanel reference={reference} showFurigana={showFurigana} />}
           {activeTab === "shadowing" && (
-            <ShadowingPanel key={selectedLesson} lessonSentences={lessonSentences} reference={reference} />
+            <ShadowingPanel key={selectedLesson} lessonSentences={lessonSentences} reference={reference} showFurigana={showFurigana} />
           )}
         </>
       )}

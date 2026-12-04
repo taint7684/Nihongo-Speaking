@@ -1,0 +1,2122 @@
+[
+  {
+    "id": "L06-001",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "昼はおにぎりを食べます。",
+    "kana": "ひるはおにぎりをたべます。",
+    "vi": "Buổi trưa tôi ăn cơm nắm.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "NをVます"
+    ],
+    "chunks": [
+      "昼はおにぎりを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-002",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "昼は弁当を食べます。",
+    "kana": "ひるはべんとうをたべます。",
+    "vi": "Buổi trưa tôi ăn cơm hộp.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "NをVます"
+    ],
+    "chunks": [
+      "昼は弁当を食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-003",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "昼はうどんを食べます。",
+    "kana": "ひるはうどんをたべます。",
+    "vi": "Buổi trưa tôi ăn mì udon.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "NをVます"
+    ],
+    "chunks": [
+      "昼はうどんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-004",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "昼はサンドイッチを食べます。",
+    "kana": "ひるはさんどいっちをたべます。",
+    "vi": "Buổi trưa tôi ăn bánh mì kẹp.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "NをVます"
+    ],
+    "chunks": [
+      "昼はサンドイッチを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-005",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "昼はカレーを食べます。",
+    "kana": "ひるはかれーをたべます。",
+    "vi": "Buổi trưa tôi ăn cà ri.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "NをVます"
+    ],
+    "chunks": [
+      "昼はカレーを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-006",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "公園で昼ごはんを食べます。",
+    "kana": "こうえんでひるごはんをたべます。",
+    "vi": "Tôi ăn trưa ở công viên.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "場所＋でVます"
+    ],
+    "chunks": [
+      "公園で昼ごはんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-007",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "食堂で昼ごはんを食べます。",
+    "kana": "しょくどうでひるごはんをたべます。",
+    "vi": "Tôi ăn trưa ở nhà ăn.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "場所＋でVます"
+    ],
+    "chunks": [
+      "食堂で昼ごはんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-008",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "駅前で昼ごはんを食べます。",
+    "kana": "えきまえでひるごはんをたべます。",
+    "vi": "Tôi ăn trưa ở khu trước ga.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "場所＋でVます"
+    ],
+    "chunks": [
+      "駅前で昼ごはんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-009",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "広場で昼ごはんを食べます。",
+    "kana": "ひろばでひるごはんをたべます。",
+    "vi": "Tôi ăn trưa ở quảng trường.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "場所＋でVます"
+    ],
+    "chunks": [
+      "広場で昼ごはんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-010",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "喫茶店で昼ごはんを食べます。",
+    "kana": "きっさてんでひるごはんをたべます。",
+    "vi": "Tôi ăn trưa ở quán cà phê.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "場所＋でVます"
+    ],
+    "chunks": [
+      "喫茶店で昼ごはんを食べます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-011",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "おにぎりを食べませんか。",
+    "kana": "おにぎりをたべませんか。",
+    "vi": "Bạn có muốn ăn cơm nắm cùng mình không?",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vませんか"
+    ],
+    "chunks": [
+      "おにぎりを食べませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-012",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "弁当を食べませんか。",
+    "kana": "べんとうをたべませんか。",
+    "vi": "Bạn có muốn ăn cơm hộp cùng mình không?",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vませんか"
+    ],
+    "chunks": [
+      "弁当を食べませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-013",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "うどんを食べませんか。",
+    "kana": "うどんをたべませんか。",
+    "vi": "Bạn có muốn ăn mì udon cùng mình không?",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vませんか"
+    ],
+    "chunks": [
+      "うどんを食べませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-014",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "サンドイッチを食べませんか。",
+    "kana": "さんどいっちをたべませんか。",
+    "vi": "Bạn có muốn ăn bánh mì kẹp cùng mình không?",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vませんか"
+    ],
+    "chunks": [
+      "サンドイッチを食べませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-015",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "カレーを食べませんか。",
+    "kana": "かれーをたべませんか。",
+    "vi": "Bạn có muốn ăn cà ri cùng mình không?",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vませんか"
+    ],
+    "chunks": [
+      "カレーを食べませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-016",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "公園で昼ごはんを食べましょう。",
+    "kana": "こうえんでひるごはんをたべましょう。",
+    "vi": "Mình ăn trưa ở công viên nhé.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vましょう"
+    ],
+    "chunks": [
+      "公園で昼ごはんを食べましょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-017",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "食堂で昼ごはんを食べましょう。",
+    "kana": "しょくどうでひるごはんをたべましょう。",
+    "vi": "Mình ăn trưa ở nhà ăn nhé.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vましょう"
+    ],
+    "chunks": [
+      "食堂で昼ごはんを食べましょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-018",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "駅前で昼ごはんを食べましょう。",
+    "kana": "えきまえでひるごはんをたべましょう。",
+    "vi": "Mình ăn trưa ở khu trước ga nhé.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vましょう"
+    ],
+    "chunks": [
+      "駅前で昼ごはんを食べましょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-019",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "広場で昼ごはんを食べましょう。",
+    "kana": "ひろばでひるごはんをたべましょう。",
+    "vi": "Mình ăn trưa ở quảng trường nhé.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vましょう"
+    ],
+    "chunks": [
+      "広場で昼ごはんを食べましょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L06-020",
+    "lesson": 6,
+    "level": "N5",
+    "ja": "喫茶店で昼ごはんを食べましょう。",
+    "kana": "きっさてんでひるごはんをたべましょう。",
+    "vi": "Mình ăn trưa ở quán cà phê nhé.",
+    "situation_ja": "明日の昼ごはん",
+    "register": "polite",
+    "grammar": [
+      "Vましょう"
+    ],
+    "chunks": [
+      "喫茶店で昼ごはんを食べましょう"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-001",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "妹にマフラーをあげます。",
+    "kana": "いもうとにまふらーをあげます。",
+    "vi": "Tôi tặng khăn quàng cho em gái.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "妹にマフラーをあげます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-002",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "弟に辞書をあげます。",
+    "kana": "おとうとにじしょをあげます。",
+    "vi": "Tôi tặng từ điển cho em trai.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "弟に辞書をあげます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-003",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "母に花をあげます。",
+    "kana": "ははにはなをあげます。",
+    "vi": "Tôi tặng hoa cho mẹ.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "母に花をあげます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-004",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "兄に手袋をあげます。",
+    "kana": "あににてぶくろをあげます。",
+    "vi": "Tôi tặng găng tay cho anh trai.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "兄に手袋をあげます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-005",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "姉に腕時計をあげます。",
+    "kana": "あねにうでどけいをあげます。",
+    "vi": "Tôi tặng đồng hồ đeo tay cho chị gái.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "姉に腕時計をあげます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-006",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "妹にマフラーをもらいました。",
+    "kana": "いもうとにまふらーをもらいました。",
+    "vi": "Tôi đã nhận khăn quàng từ em gái.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをもらいます"
+    ],
+    "chunks": [
+      "妹にマフラーをもらいました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-007",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "弟に辞書をもらいました。",
+    "kana": "おとうとにじしょをもらいました。",
+    "vi": "Tôi đã nhận từ điển từ em trai.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをもらいます"
+    ],
+    "chunks": [
+      "弟に辞書をもらいました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-008",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "母に花をもらいました。",
+    "kana": "ははにはなをもらいました。",
+    "vi": "Tôi đã nhận hoa từ mẹ.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをもらいます"
+    ],
+    "chunks": [
+      "母に花をもらいました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-009",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "兄に手袋をもらいました。",
+    "kana": "あににてぶくろをもらいました。",
+    "vi": "Tôi đã nhận găng tay từ anh trai.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをもらいます"
+    ],
+    "chunks": [
+      "兄に手袋をもらいました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-010",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "姉に腕時計をもらいました。",
+    "kana": "あねにうでどけいをもらいました。",
+    "vi": "Tôi đã nhận đồng hồ đeo tay từ chị gái.",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "人にNをもらいます"
+    ],
+    "chunks": [
+      "姉に腕時計をもらいました"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-011",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もうマフラーを買いましたか。",
+    "kana": "もうまふらーをかいましたか。",
+    "vi": "Bạn đã mua khăn quàng chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか"
+    ],
+    "chunks": [
+      "もうマフラーを買いましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-012",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう辞書を買いましたか。",
+    "kana": "もうじしょをかいましたか。",
+    "vi": "Bạn đã mua từ điển chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか"
+    ],
+    "chunks": [
+      "もう辞書を買いましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-013",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう花を買いましたか。",
+    "kana": "もうはなをかいましたか。",
+    "vi": "Bạn đã mua hoa chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか"
+    ],
+    "chunks": [
+      "もう花を買いましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-014",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう手袋を買いましたか。",
+    "kana": "もうてぶくろをかいましたか。",
+    "vi": "Bạn đã mua găng tay chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか"
+    ],
+    "chunks": [
+      "もう手袋を買いましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-015",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう腕時計を買いましたか。",
+    "kana": "もううでどけいをかいましたか。",
+    "vi": "Bạn đã mua đồng hồ đeo tay chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか"
+    ],
+    "chunks": [
+      "もう腕時計を買いましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-016",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう妹にマフラーをあげましたか。",
+    "kana": "もういもうとにまふらーをあげましたか。",
+    "vi": "Bạn đã tặng khăn quàng cho em gái chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか",
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "もう妹にマフラーをあげましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-017",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう弟に辞書をあげましたか。",
+    "kana": "もうおとうとにじしょをあげましたか。",
+    "vi": "Bạn đã tặng từ điển cho em trai chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか",
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "もう弟に辞書をあげましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-018",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう母に花をあげましたか。",
+    "kana": "もうははにはなをあげましたか。",
+    "vi": "Bạn đã tặng hoa cho mẹ chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか",
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "もう母に花をあげましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-019",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう兄に手袋をあげましたか。",
+    "kana": "もうあににてぶくろをあげましたか。",
+    "vi": "Bạn đã tặng găng tay cho anh trai chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか",
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "もう兄に手袋をあげましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L07-020",
+    "lesson": 7,
+    "level": "N5",
+    "ja": "もう姉に腕時計をあげましたか。",
+    "kana": "もうあねにうでどけいをあげましたか。",
+    "vi": "Bạn đã tặng đồng hồ đeo tay cho chị gái chưa?",
+    "situation_ja": "誕生日のプレゼント",
+    "register": "polite",
+    "grammar": [
+      "もうVましたか",
+      "人にNをあげます"
+    ],
+    "chunks": [
+      "もう姉に腕時計をあげましたか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-001",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "どんな店ですか。",
+    "kana": "どんなみせですか。",
+    "vi": "Đó là cửa hàng như thế nào ạ?",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "どんなN"
+    ],
+    "chunks": [
+      "どんな店ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-002",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "どんな町ですか。",
+    "kana": "どんなまちですか。",
+    "vi": "Đó là thị trấn như thế nào ạ?",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "どんなN"
+    ],
+    "chunks": [
+      "どんな町ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-003",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "どんな通りですか。",
+    "kana": "どんなとおりですか。",
+    "vi": "Đó là con phố như thế nào ạ?",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "どんなN"
+    ],
+    "chunks": [
+      "どんな通りですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-004",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "どんな公園ですか。",
+    "kana": "どんなこうえんですか。",
+    "vi": "Đó là công viên như thế nào ạ?",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "どんなN"
+    ],
+    "chunks": [
+      "どんな公園ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-005",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "どんな市場ですか。",
+    "kana": "どんないちばですか。",
+    "vi": "Đó là chợ như thế nào ạ?",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "どんなN"
+    ],
+    "chunks": [
+      "どんな市場ですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-006",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "静かな店です。",
+    "kana": "しずかなみせです。",
+    "vi": "Đó là một cửa hàng yên tĩnh.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋な＋N"
+    ],
+    "chunks": [
+      "静かな店です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-007",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "にぎやかな町です。",
+    "kana": "にぎやかなまちです。",
+    "vi": "Đó là một thị trấn nhộn nhịp.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋な＋N"
+    ],
+    "chunks": [
+      "にぎやかな町です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-008",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "有名な通りです。",
+    "kana": "ゆうめいなとおりです。",
+    "vi": "Đó là một con phố nổi tiếng.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋な＋N"
+    ],
+    "chunks": [
+      "有名な通りです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-009",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "きれいな公園です。",
+    "kana": "きれいなこうえんです。",
+    "vi": "Đó là một công viên đẹp.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋な＋N"
+    ],
+    "chunks": [
+      "きれいな公園です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-010",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "便利な市場です。",
+    "kana": "べんりないちばです。",
+    "vi": "Đó là một chợ tiện lợi.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋な＋N"
+    ],
+    "chunks": [
+      "便利な市場です"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-011",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "その店は高くないです。",
+    "kana": "そのみせはたかくないです。",
+    "vi": "cửa hàng đó không đắt.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋くないです"
+    ],
+    "chunks": [
+      "その店は高くないです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-012",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "その町は大きくないです。",
+    "kana": "そのまちはおおきくないです。",
+    "vi": "thị trấn đó không lớn.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋くないです"
+    ],
+    "chunks": [
+      "その町は大きくないです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-013",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "その通りは長くないです。",
+    "kana": "そのとおりはながくないです。",
+    "vi": "con phố đó không dài.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋くないです"
+    ],
+    "chunks": [
+      "その通りは長くないです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-014",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "その公園は遠くないです。",
+    "kana": "そのこうえんはとおくないです。",
+    "vi": "công viên đó không xa.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋くないです"
+    ],
+    "chunks": [
+      "その公園は遠くないです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-015",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "その市場は古くないです。",
+    "kana": "そのいちばはふるくないです。",
+    "vi": "chợ đó không cũ.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "イ形容詞＋くないです"
+    ],
+    "chunks": [
+      "その市場は古くないです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-016",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "この店はとても広いです。",
+    "kana": "このみせはとてもひろいです。",
+    "vi": "cửa hàng này rất rộng.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "とても＋形容詞"
+    ],
+    "chunks": [
+      "この店はとても広いです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-017",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "この町はとても明るいです。",
+    "kana": "このまちはとてもあかるいです。",
+    "vi": "thị trấn này rất sáng.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "とても＋形容詞"
+    ],
+    "chunks": [
+      "この町はとても明るいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-018",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "この通りはとてもきれいです。",
+    "kana": "このとおりはとてもきれいです。",
+    "vi": "con phố này rất đẹp.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "とても＋形容詞"
+    ],
+    "chunks": [
+      "この通りはとてもきれいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-019",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "この公園はとても静かです。",
+    "kana": "このこうえんはとてもしずかです。",
+    "vi": "công viên này rất yên tĩnh.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "とても＋形容詞"
+    ],
+    "chunks": [
+      "この公園はとても静かです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L08-020",
+    "lesson": 8,
+    "level": "N5",
+    "ja": "この市場はとてもにぎやかです。",
+    "kana": "このいちばはとてもにぎやかです。",
+    "vi": "chợ này rất nhộn nhịp.",
+    "situation_ja": "町と食べ物",
+    "register": "polite",
+    "grammar": [
+      "とても＋形容詞"
+    ],
+    "chunks": [
+      "この市場はとてもにぎやかです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-001",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "私はジャズが好きです。",
+    "kana": "わたしはじゃずがすきです。",
+    "vi": "Tôi thích nhạc jazz.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nが好きです"
+    ],
+    "chunks": [
+      "私はジャズが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-002",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "私は映画が好きです。",
+    "kana": "わたしはえいががすきです。",
+    "vi": "Tôi thích phim.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nが好きです"
+    ],
+    "chunks": [
+      "私は映画が好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-003",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "私はスポーツが好きです。",
+    "kana": "わたしはすぽーつがすきです。",
+    "vi": "Tôi thích thể thao.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nが好きです"
+    ],
+    "chunks": [
+      "私はスポーツが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-004",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "私は写真が好きです。",
+    "kana": "わたしはしゃしんがすきです。",
+    "vi": "Tôi thích nhiếp ảnh.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nが好きです"
+    ],
+    "chunks": [
+      "私は写真が好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-005",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "私はダンスが好きです。",
+    "kana": "わたしはだんすがすきです。",
+    "vi": "Tôi thích khiêu vũ.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nが好きです"
+    ],
+    "chunks": [
+      "私はダンスが好きです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-006",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "日曜日に演奏会があります。",
+    "kana": "にちようびにえんそうかいがあります。",
+    "vi": "Chủ nhật có buổi biểu diễn.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nがあります"
+    ],
+    "chunks": [
+      "日曜日に演奏会があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-007",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "日曜日に上映会があります。",
+    "kana": "にちようびにじょうえいかいがあります。",
+    "vi": "Chủ nhật có buổi chiếu phim.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nがあります"
+    ],
+    "chunks": [
+      "日曜日に上映会があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-008",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "日曜日に試合があります。",
+    "kana": "にちようびにしあいがあります。",
+    "vi": "Chủ nhật có trận đấu.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nがあります"
+    ],
+    "chunks": [
+      "日曜日に試合があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-009",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "日曜日に写真展があります。",
+    "kana": "にちようびにしゃしんてんがあります。",
+    "vi": "Chủ nhật có triển lãm ảnh.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nがあります"
+    ],
+    "chunks": [
+      "日曜日に写真展があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-010",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "日曜日に発表会があります。",
+    "kana": "にちようびにはっぴょうかいがあります。",
+    "vi": "Chủ nhật có buổi trình diễn.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "Nがあります"
+    ],
+    "chunks": [
+      "日曜日に発表会があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-011",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "ジャズが好きですから、行きます。",
+    "kana": "じゃずがすきですから、いきます。",
+    "vi": "Tôi đi vì thích nhạc jazz.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nが好きです"
+    ],
+    "chunks": [
+      "行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-012",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "映画が好きですから、行きます。",
+    "kana": "えいががすきですから、いきます。",
+    "vi": "Tôi đi vì thích phim.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nが好きです"
+    ],
+    "chunks": [
+      "行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-013",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "スポーツが好きですから、行きます。",
+    "kana": "すぽーつがすきですから、いきます。",
+    "vi": "Tôi đi vì thích thể thao.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nが好きです"
+    ],
+    "chunks": [
+      "行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-014",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "写真が好きですから、行きます。",
+    "kana": "しゃしんがすきですから、いきます。",
+    "vi": "Tôi đi vì thích nhiếp ảnh.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nが好きです"
+    ],
+    "chunks": [
+      "行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-015",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "ダンスが好きですから、行きます。",
+    "kana": "だんすがすきですから、いきます。",
+    "vi": "Tôi đi vì thích khiêu vũ.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nが好きです"
+    ],
+    "chunks": [
+      "行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-016",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "演奏会がありますから、会場へ行きます。",
+    "kana": "えんそうかいがありますから、かいじょうへいきます。",
+    "vi": "Tôi đến hội trường vì có buổi biểu diễn.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nがあります"
+    ],
+    "chunks": [
+      "会場へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-017",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "上映会がありますから、会場へ行きます。",
+    "kana": "じょうえいかいがありますから、かいじょうへいきます。",
+    "vi": "Tôi đến hội trường vì có buổi chiếu phim.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nがあります"
+    ],
+    "chunks": [
+      "会場へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-018",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "試合がありますから、会場へ行きます。",
+    "kana": "しあいがありますから、かいじょうへいきます。",
+    "vi": "Tôi đến hội trường vì có trận đấu.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nがあります"
+    ],
+    "chunks": [
+      "会場へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-019",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "写真展がありますから、会場へ行きます。",
+    "kana": "しゃしんてんがありますから、かいじょうへいきます。",
+    "vi": "Tôi đến hội trường vì có triển lãm ảnh.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nがあります"
+    ],
+    "chunks": [
+      "会場へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L09-020",
+    "lesson": 9,
+    "level": "N5",
+    "ja": "発表会がありますから、会場へ行きます。",
+    "kana": "はっぴょうかいがありますから、かいじょうへいきます。",
+    "vi": "Tôi đến hội trường vì có buổi trình diễn.",
+    "situation_ja": "日曜日のコンサート",
+    "register": "polite",
+    "grammar": [
+      "理由＋から",
+      "Nがあります"
+    ],
+    "chunks": [
+      "会場へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-001",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "書類は受付にあります。",
+    "kana": "しょるいはうけつけにあります。",
+    "vi": "hồ sơ ở quầy lễ tân.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "物は場所にあります"
+    ],
+    "chunks": [
+      "書類は受付にあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-002",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "鍵は事務室にあります。",
+    "kana": "かぎはじむしつにあります。",
+    "vi": "chìa khóa ở văn phòng.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "物は場所にあります"
+    ],
+    "chunks": [
+      "鍵は事務室にあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-003",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "印鑑は会議室にあります。",
+    "kana": "いんかんはかいぎしつにあります。",
+    "vi": "con dấu ở phòng họp.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "物は場所にあります"
+    ],
+    "chunks": [
+      "印鑑は会議室にあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-004",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "予定表は休憩室にあります。",
+    "kana": "よていひょうはきゅうけいしつにあります。",
+    "vi": "bảng lịch ở phòng nghỉ.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "物は場所にあります"
+    ],
+    "chunks": [
+      "予定表は休憩室にあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-005",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "案内図は入口にあります。",
+    "kana": "あんないずはいりぐちにあります。",
+    "vi": "sơ đồ ở lối vào.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "物は場所にあります"
+    ],
+    "chunks": [
+      "案内図は入口にあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-006",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "受付に係の人がいます。",
+    "kana": "うけつけにかかりのひとがいます。",
+    "vi": "Có nhân viên phụ trách ở quầy lễ tân.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に人がいます"
+    ],
+    "chunks": [
+      "受付に係の人がいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-007",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "事務室に部長がいます。",
+    "kana": "じむしつにぶちょうがいます。",
+    "vi": "Có trưởng phòng ở văn phòng.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に人がいます"
+    ],
+    "chunks": [
+      "事務室に部長がいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-008",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "会議室にお客さんがいます。",
+    "kana": "かいぎしつにおきゃくさんがいます。",
+    "vi": "Có khách ở phòng họp.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に人がいます"
+    ],
+    "chunks": [
+      "会議室にお客さんがいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-009",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "休憩室に同僚がいます。",
+    "kana": "きゅうけいしつにどうりょうがいます。",
+    "vi": "Có đồng nghiệp ở phòng nghỉ.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に人がいます"
+    ],
+    "chunks": [
+      "休憩室に同僚がいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-010",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "入口に警備員がいます。",
+    "kana": "いりぐちにけいびいんがいます。",
+    "vi": "Có nhân viên bảo vệ ở lối vào.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に人がいます"
+    ],
+    "chunks": [
+      "入口に警備員がいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-011",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "受付に封筒があります。",
+    "kana": "うけつけにふうとうがあります。",
+    "vi": "Có phong bì ở quầy lễ tân.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に物があります"
+    ],
+    "chunks": [
+      "受付に封筒があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-012",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "事務室に名札があります。",
+    "kana": "じむしつになふだがあります。",
+    "vi": "Có thẻ tên ở văn phòng.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に物があります"
+    ],
+    "chunks": [
+      "事務室に名札があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-013",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "会議室にペンがあります。",
+    "kana": "かいぎしつにぺんがあります。",
+    "vi": "Có bút ở phòng họp.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に物があります"
+    ],
+    "chunks": [
+      "会議室にペンがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-014",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "休憩室に時計があります。",
+    "kana": "きゅうけいしつにとけいがあります。",
+    "vi": "Có đồng hồ ở phòng nghỉ.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に物があります"
+    ],
+    "chunks": [
+      "休憩室に時計があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-015",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "入口に掲示板があります。",
+    "kana": "いりぐちにけいじばんがあります。",
+    "vi": "Có bảng thông báo ở lối vào.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "場所に物があります"
+    ],
+    "chunks": [
+      "入口に掲示板があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-016",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "受付に書類や封筒があります。",
+    "kana": "うけつけにしょるいやふうとうがあります。",
+    "vi": "Ở quầy lễ tân có hồ sơ, phong bì và một số thứ khác.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "NやN",
+      "場所に物があります"
+    ],
+    "chunks": [
+      "受付に書類や封筒があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-017",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "事務室に鍵や名札があります。",
+    "kana": "じむしつにかぎやなふだがあります。",
+    "vi": "Ở văn phòng có chìa khóa, thẻ tên và một số thứ khác.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "NやN",
+      "場所に物があります"
+    ],
+    "chunks": [
+      "事務室に鍵や名札があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-018",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "会議室に印鑑やペンがあります。",
+    "kana": "かいぎしつにいんかんやぺんがあります。",
+    "vi": "Ở phòng họp có con dấu, bút và một số thứ khác.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "NやN",
+      "場所に物があります"
+    ],
+    "chunks": [
+      "会議室に印鑑やペンがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-019",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "休憩室に予定表や時計があります。",
+    "kana": "きゅうけいしつによていひょうやとけいがあります。",
+    "vi": "Ở phòng nghỉ có bảng lịch, đồng hồ và một số thứ khác.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "NやN",
+      "場所に物があります"
+    ],
+    "chunks": [
+      "休憩室に予定表や時計があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L10-020",
+    "lesson": 10,
+    "level": "N5",
+    "ja": "入口に案内図や掲示板があります。",
+    "kana": "いりぐちにあんないずやけいじばんがあります。",
+    "vi": "Ở lối vào có sơ đồ, bảng thông báo và một số thứ khác.",
+    "situation_ja": "事務所の人と物",
+    "register": "polite",
+    "grammar": [
+      "NやN",
+      "場所に物があります"
+    ],
+    "chunks": [
+      "入口に案内図や掲示板があります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

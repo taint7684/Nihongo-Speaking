@@ -1,0 +1,2127 @@
+[
+  {
+    "id": "L46-001",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "ちょうど説明会を始めるところです。",
+    "kana": "ちょうどせつめいかいをはじめるところです。",
+    "vi": "Chúng tôi sắp bắt đầu buổi giới thiệu.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ところです"
+    ],
+    "chunks": [
+      "ちょうど説明会を始めるところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-002",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今から昼ごはんを食べるところです。",
+    "kana": "いまからひるごはんをたべるところです。",
+    "vi": "Sắp ăn trưa.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ところです"
+    ],
+    "chunks": [
+      "今から昼ごはんを食べるところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-003",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今から家を出るところです。",
+    "kana": "いまからいえをでるところです。",
+    "vi": "Sắp ra khỏi nhà.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ところです"
+    ],
+    "chunks": [
+      "今から家を出るところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-004",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今から資料を送るところです。",
+    "kana": "いまからしりょうをおくるところです。",
+    "vi": "Sắp gửi tài liệu.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ところです"
+    ],
+    "chunks": [
+      "今から資料を送るところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-005",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今から電話するところです。",
+    "kana": "いまからでんわするところです。",
+    "vi": "Sắp gọi điện.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ところです"
+    ],
+    "chunks": [
+      "今から電話するところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-006",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今、会議をしているところです。",
+    "kana": "いま、かいぎをしているところです。",
+    "vi": "Hiện đang họp.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vている＋ところです"
+    ],
+    "chunks": [
+      "会議をしているところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-007",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今、昼ごはんを食べているところです。",
+    "kana": "いま、ひるごはんをたべているところです。",
+    "vi": "Hiện đang ăn trưa.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vている＋ところです"
+    ],
+    "chunks": [
+      "昼ごはんを食べているところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-008",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今、靴を履いているところです。",
+    "kana": "いま、くつをはいているところです。",
+    "vi": "Hiện đang mang giày.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vている＋ところです"
+    ],
+    "chunks": [
+      "靴を履いているところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-009",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今、資料を送っているところです。",
+    "kana": "いま、しりょうをおくっているところです。",
+    "vi": "Hiện đang gửi tài liệu.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vている＋ところです"
+    ],
+    "chunks": [
+      "資料を送っているところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-010",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "今、電話しているところです。",
+    "kana": "いま、でんわしているところです。",
+    "vi": "Hiện đang gọi điện.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vている＋ところです"
+    ],
+    "chunks": [
+      "電話しているところです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-011",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "会議が終わったばかりです。",
+    "kana": "かいぎがおわったばかりです。",
+    "vi": "Vừa mới cuộc họp kết thúc.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vたばかりです"
+    ],
+    "chunks": [
+      "会議が終わったばかりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-012",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "昼ごはんを食べたばかりです。",
+    "kana": "ひるごはんをたべたばかりです。",
+    "vi": "Vừa mới ăn trưa.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vたばかりです"
+    ],
+    "chunks": [
+      "昼ごはんを食べたばかりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-013",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "家を出たばかりです。",
+    "kana": "いえをでたばかりです。",
+    "vi": "Vừa mới ra khỏi nhà.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vたばかりです"
+    ],
+    "chunks": [
+      "家を出たばかりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-014",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "資料を送ったばかりです。",
+    "kana": "しりょうをおくったばかりです。",
+    "vi": "Vừa mới gửi tài liệu.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vたばかりです"
+    ],
+    "chunks": [
+      "資料を送ったばかりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-015",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "電話が終わったばかりです。",
+    "kana": "でんわがおわったばかりです。",
+    "vi": "Vừa mới cuộc gọi kết thúc.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "Vたばかりです"
+    ],
+    "chunks": [
+      "電話が終わったばかりです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-016",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "資料がそろっているはずです。",
+    "kana": "しりょうがそろっているはずです。",
+    "vi": "Theo dự kiến thì tài liệu đã đủ.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "普通形＋はずです"
+    ],
+    "chunks": [
+      "資料がそろっているはずです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-017",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "食堂は開いているはずです。",
+    "kana": "しょくどうはあいているはずです。",
+    "vi": "Theo dự kiến thì nhà ăn đang mở.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "普通形＋はずです"
+    ],
+    "chunks": [
+      "食堂は開いているはずです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-018",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "鍵はかばんに入っているはずです。",
+    "kana": "かぎはかばんにはいっているはずです。",
+    "vi": "Theo dự kiến thì chìa khóa nằm trong túi.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "普通形＋はずです"
+    ],
+    "chunks": [
+      "鍵はかばんに入っているはずです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-019",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "もう資料が届いているはずです。",
+    "kana": "もうしりょうがとどいているはずです。",
+    "vi": "Theo dự kiến thì tài liệu đã đến.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "普通形＋はずです"
+    ],
+    "chunks": [
+      "もう資料が届いているはずです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L46-020",
+    "lesson": 46,
+    "level": "N4",
+    "ja": "担当の人は事務所にいるはずです。",
+    "kana": "たんとうのひとはじむしょにいるはずです。",
+    "vi": "Theo dự kiến thì người phụ trách ở văn phòng.",
+    "situation_ja": "会議の進み方",
+    "register": "polite",
+    "grammar": [
+      "普通形＋はずです"
+    ],
+    "chunks": [
+      "担当の人は事務所にいるはずです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-001",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "今夜は雨が降るそうです。",
+    "kana": "こんやはあめがふるそうです。",
+    "vi": "Tôi nghe nói tối nay có mưa.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "今夜は雨が降るそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-002",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "次の電車が遅れるそうです。",
+    "kana": "つぎのでんしゃがおくれるそうです。",
+    "vi": "Tôi nghe nói chuyến tàu tiếp theo đến muộn.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "次の電車が遅れるそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-003",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "来月、新しい店が開くそうです。",
+    "kana": "らいげつ、あたらしいみせがひらくそうです。",
+    "vi": "Tôi nghe nói tháng tới có cửa hàng mới mở.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "新しい店が開くそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-004",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "展示会は明日までだそうです。",
+    "kana": "てんじかいはあしたまでだそうです。",
+    "vi": "Tôi nghe nói triển lãm kéo dài đến ngày mai.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "展示会は明日までだそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-005",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "受付は八時からだそうです。",
+    "kana": "うけつけははちじからだそうです。",
+    "vi": "Tôi nghe nói quầy tiếp nhận mở từ tám giờ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "受付は八時からだそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-006",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "天気予報によると、今夜は雨が降るそうです。",
+    "kana": "てんきよほうによると、こんやはあめがふるそうです。",
+    "vi": "Theo dự báo thời tiết, tối nay có mưa.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "～によると",
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "今夜は雨が降るそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-007",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "駅の放送によると、次の電車が遅れるそうです。",
+    "kana": "えきのほうそうによると、つぎのでんしゃがおくれるそうです。",
+    "vi": "Theo loa thông báo ở ga, chuyến tàu tiếp theo đến muộn.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "～によると",
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "次の電車が遅れるそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-008",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "新聞によると、来月、新しい店が開くそうです。",
+    "kana": "しんぶんによると、らいげつ、あたらしいみせがひらくそうです。",
+    "vi": "Theo báo, tháng tới có cửa hàng mới mở.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "～によると",
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "新しい店が開くそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-009",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "係の人の話によると、展示会は明日までだそうです。",
+    "kana": "かかりのひとのはなしによると、てんじかいはあしたまでだそうです。",
+    "vi": "Theo lời người phụ trách, triển lãm kéo dài đến ngày mai.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "～によると",
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "展示会は明日までだそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-010",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "案内メールによると、受付は八時からだそうです。",
+    "kana": "あんないめーるによると、うけつけははちじからだそうです。",
+    "vi": "Theo email hướng dẫn, quầy tiếp nhận mở từ tám giờ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "～によると",
+      "伝聞の普通形＋そうです"
+    ],
+    "chunks": [
+      "受付は八時からだそうです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-011",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "どうも風が強くなったようです。",
+    "kana": "どうもかぜがつよくなったようです。",
+    "vi": "Có vẻ gió đã mạnh lên.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "どうも風が強くなったようです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-012",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "どうも電車が止まったようです。",
+    "kana": "どうもでんしゃがとまったようです。",
+    "vi": "Có vẻ tàu đã dừng.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "どうも電車が止まったようです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-013",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "どうも店はもう閉まったようです。",
+    "kana": "どうもみせはもうしまったようです。",
+    "vi": "Có vẻ cửa hàng đã đóng cửa.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "どうも店はもう閉まったようです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-014",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "どうも会場は混んでいるようです。",
+    "kana": "どうもかいじょうはこんでいるようです。",
+    "vi": "Có vẻ hội trường đang đông.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "どうも会場は混んでいるようです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-015",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "どうも受付が始まったようです。",
+    "kana": "どうもうけつけがはじまったようです。",
+    "vi": "Có vẻ quầy đã bắt đầu tiếp nhận.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "どうも受付が始まったようです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-016",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "風が強くなったようですね。",
+    "kana": "かぜがつよくなったようですね。",
+    "vi": "Có vẻ gió đã mạnh lên nhỉ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "風が強くなったようですね"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-017",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "電車が止まったようですね。",
+    "kana": "でんしゃがとまったようですね。",
+    "vi": "Có vẻ tàu đã dừng nhỉ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "電車が止まったようですね"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-018",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "店はもう閉まったようですね。",
+    "kana": "みせはもうしまったようですね。",
+    "vi": "Có vẻ cửa hàng đã đóng cửa nhỉ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "店はもう閉まったようですね"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-019",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "会場は混んでいるようですね。",
+    "kana": "かいじょうはこんでいるようですね。",
+    "vi": "Có vẻ hội trường đang đông nhỉ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "会場は混んでいるようですね"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L47-020",
+    "lesson": 47,
+    "level": "N4",
+    "ja": "受付が始まったようですね。",
+    "kana": "うけつけがはじまったようですね。",
+    "vi": "Có vẻ quầy đã bắt đầu tiếp nhận nhỉ.",
+    "situation_ja": "天気と駅の様子",
+    "register": "polite",
+    "grammar": [
+      "推量の～ようです"
+    ],
+    "chunks": [
+      "受付が始まったようですね"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-001",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "研修生を休ませます。",
+    "kana": "けんしゅうせいをやすませます。",
+    "vi": "Tôi cho thực tập sinh nghỉ.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "研修生を休ませます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-002",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "新人を先に帰らせます。",
+    "kana": "しんじんをさきにかえらせます。",
+    "vi": "Tôi cho nhân viên mới về trước.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "新人を先に帰らせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-003",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "学生を座らせます。",
+    "kana": "がくせいをすわらせます。",
+    "vi": "Tôi cho sinh viên ngồi.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "学生を座らせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-004",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "子どもを外で遊ばせます。",
+    "kana": "こどもをそとであそばせます。",
+    "vi": "Tôi cho trẻ nhỏ chơi ngoài trời.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "子どもを外で遊ばせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-005",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "選手を少し走らせます。",
+    "kana": "せんしゅをすこしはしらせます。",
+    "vi": "Tôi cho vận động viên chạy một chút.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "選手を少し走らせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-006",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "研修生に説明を聞かせます。",
+    "kana": "けんしゅうせいにせつめいをきかせます。",
+    "vi": "Tôi yêu cầu thực tập sinh nghe phần giải thích.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人に＋他動詞の使役"
+    ],
+    "chunks": [
+      "研修生に説明を聞かせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-007",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "新人に資料を書かせます。",
+    "kana": "しんじんにしりょうをかかせます。",
+    "vi": "Tôi yêu cầu nhân viên mới soạn tài liệu.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人に＋他動詞の使役"
+    ],
+    "chunks": [
+      "新人に資料を書かせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-008",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "学生に名前を書かせます。",
+    "kana": "がくせいになまえをかかせます。",
+    "vi": "Tôi yêu cầu sinh viên ghi tên.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人に＋他動詞の使役"
+    ],
+    "chunks": [
+      "学生に名前を書かせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-009",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "子どもに水を飲ませます。",
+    "kana": "こどもにみずをのませます。",
+    "vi": "Tôi yêu cầu trẻ nhỏ uống nước.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人に＋他動詞の使役"
+    ],
+    "chunks": [
+      "子どもに水を飲ませます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-010",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "選手に道具を運ばせます。",
+    "kana": "せんしゅにどうぐをはこばせます。",
+    "vi": "Tôi yêu cầu vận động viên mang dụng cụ.",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人に＋他動詞の使役"
+    ],
+    "chunks": [
+      "選手に道具を運ばせます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-011",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "説明させていただけませんか。",
+    "kana": "せつめいさせていただけませんか。",
+    "vi": "Xin phép cho tôi giải thích được không ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "Vさせていただけませんか"
+    ],
+    "chunks": [
+      "説明させていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-012",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "確認させていただけませんか。",
+    "kana": "かくにんさせていただけませんか。",
+    "vi": "Xin phép cho tôi kiểm tra được không ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "Vさせていただけませんか"
+    ],
+    "chunks": [
+      "確認させていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-013",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "質問させていただけませんか。",
+    "kana": "しつもんさせていただけませんか。",
+    "vi": "Xin phép cho tôi đặt câu hỏi được không ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "Vさせていただけませんか"
+    ],
+    "chunks": [
+      "質問させていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-014",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "見学させていただけませんか。",
+    "kana": "けんがくさせていただけませんか。",
+    "vi": "Xin phép cho tôi tham quan được không ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "Vさせていただけませんか"
+    ],
+    "chunks": [
+      "見学させていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-015",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "少し休ませていただけませんか。",
+    "kana": "すこしやすませていただけませんか。",
+    "vi": "Xin phép cho tôi nghỉ một lát được không ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "Vさせていただけませんか"
+    ],
+    "chunks": [
+      "少し休ませていただけませんか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-016",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "今、研修生を休ませますか。",
+    "kana": "いま、けんしゅうせいをやすませますか。",
+    "vi": "Bây giờ anh/chị cho thực tập sinh nghỉ ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "研修生を休ませますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-017",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "今、新人を先に帰らせますか。",
+    "kana": "いま、しんじんをさきにかえらせますか。",
+    "vi": "Bây giờ anh/chị cho nhân viên mới về trước ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "新人を先に帰らせますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-018",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "今、学生を座らせますか。",
+    "kana": "いま、がくせいをすわらせますか。",
+    "vi": "Bây giờ anh/chị cho sinh viên ngồi ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "学生を座らせますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-019",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "今、子どもを外で遊ばせますか。",
+    "kana": "いま、こどもをそとであそばせますか。",
+    "vi": "Bây giờ anh/chị cho trẻ nhỏ chơi ngoài trời ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "子どもを外で遊ばせますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L48-020",
+    "lesson": 48,
+    "level": "N4",
+    "ja": "今、選手を少し走らせますか。",
+    "kana": "いま、せんしゅをすこしはしらせますか。",
+    "vi": "Bây giờ anh/chị cho vận động viên chạy một chút ạ?",
+    "situation_ja": "新入社員の研修",
+    "register": "polite",
+    "grammar": [
+      "人を＋自動詞の使役"
+    ],
+    "chunks": [
+      "選手を少し走らせますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-001",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "田村様は受付にいらっしゃいます。",
+    "kana": "たむらさまはうけつけにいらっしゃいます。",
+    "vi": "quý khách Tamura đang ở lễ tân ạ.",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "田村様は受付にいらっしゃいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-002",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "小野様はロビーにいらっしゃいます。",
+    "kana": "おのさまはろびーにいらっしゃいます。",
+    "vi": "quý khách Ono đang ở sảnh ạ.",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "小野様はロビーにいらっしゃいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-003",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "松本様は会議室にいらっしゃいます。",
+    "kana": "まつもとさまはかいぎしつにいらっしゃいます。",
+    "vi": "quý khách Matsumoto đang ở phòng họp ạ.",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "松本様は会議室にいらっしゃいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-004",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "石田様は入口にいらっしゃいます。",
+    "kana": "いしださまはいりぐちにいらっしゃいます。",
+    "vi": "quý khách Ishida đang ở lối vào ạ.",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "石田様は入口にいらっしゃいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-005",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "川島様は応接室にいらっしゃいます。",
+    "kana": "かわしまさまはおうせつしつにいらっしゃいます。",
+    "vi": "quý khách Kawashima đang ở phòng tiếp khách ạ.",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "川島様は応接室にいらっしゃいます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-006",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "田村様は何時にいらっしゃいますか。",
+    "kana": "たむらさまはなんじにいらっしゃいますか。",
+    "vi": "quý khách Tamura đến lúc mấy giờ ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "田村様は何時にいらっしゃいますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-007",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "小野様は何時にいらっしゃいますか。",
+    "kana": "おのさまはなんじにいらっしゃいますか。",
+    "vi": "quý khách Ono đến lúc mấy giờ ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "小野様は何時にいらっしゃいますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-008",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "松本様は何時にいらっしゃいますか。",
+    "kana": "まつもとさまはなんじにいらっしゃいますか。",
+    "vi": "quý khách Matsumoto đến lúc mấy giờ ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "松本様は何時にいらっしゃいますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-009",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "石田様は何時にいらっしゃいますか。",
+    "kana": "いしださまはなんじにいらっしゃいますか。",
+    "vi": "quý khách Ishida đến lúc mấy giờ ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "石田様は何時にいらっしゃいますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-010",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "川島様は何時にいらっしゃいますか。",
+    "kana": "かわしまさまはなんじにいらっしゃいますか。",
+    "vi": "quý khách Kawashima đến lúc mấy giờ ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "いらっしゃいます"
+    ],
+    "chunks": [
+      "川島様は何時にいらっしゃいますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-011",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "田村様はもうお帰りですか。",
+    "kana": "たむらさまはもうおかえりですか。",
+    "vi": "quý khách Tamura đã về chưa ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "おVます語幹＋です"
+    ],
+    "chunks": [
+      "田村様はもうお帰りですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-012",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "小野様はもうお待ちですか。",
+    "kana": "おのさまはもうおまちですか。",
+    "vi": "quý khách Ono đã đợi chưa ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "おVます語幹＋です"
+    ],
+    "chunks": [
+      "小野様はもうお待ちですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-013",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "松本様はもうお使いですか。",
+    "kana": "まつもとさまはもうおつかいですか。",
+    "vi": "quý khách Matsumoto đã dùng chưa ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "おVます語幹＋です"
+    ],
+    "chunks": [
+      "松本様はもうお使いですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-014",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "石田様はもうお出かけですか。",
+    "kana": "いしださまはもうおでかけですか。",
+    "vi": "quý khách Ishida đã đi ra ngoài chưa ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "おVます語幹＋です"
+    ],
+    "chunks": [
+      "石田様はもうお出かけですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-015",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "川島様はもうお持ちですか。",
+    "kana": "かわしまさまはもうおもちですか。",
+    "vi": "quý khách Kawashima đã mang theo chưa ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "おVます語幹＋です"
+    ],
+    "chunks": [
+      "川島様はもうお持ちですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-016",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "こちらの資料をご覧になりますか。",
+    "kana": "こちらのしりょうをごらんになりますか。",
+    "vi": "Quý khách có muốn xem tài liệu này không ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "ご覧になります"
+    ],
+    "chunks": [
+      "こちらの資料をご覧になりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-017",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "案内図をご覧になりますか。",
+    "kana": "あんないずをごらんになりますか。",
+    "vi": "Quý khách có muốn xem sơ đồ không ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "ご覧になります"
+    ],
+    "chunks": [
+      "案内図をご覧になりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-018",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "予定表をご覧になりますか。",
+    "kana": "よていひょうをごらんになりますか。",
+    "vi": "Quý khách có muốn xem bảng lịch không ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "ご覧になります"
+    ],
+    "chunks": [
+      "予定表をご覧になりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-019",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "新しい写真をご覧になりますか。",
+    "kana": "あたらしいしゃしんをごらんになりますか。",
+    "vi": "Quý khách có muốn xem ảnh mới không ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "ご覧になります"
+    ],
+    "chunks": [
+      "新しい写真をご覧になりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L49-020",
+    "lesson": 49,
+    "level": "N4",
+    "ja": "見本をご覧になりますか。",
+    "kana": "みほんをごらんになりますか。",
+    "vi": "Quý khách có muốn xem mẫu không ạ?",
+    "situation_ja": "会社でお客様を迎えます",
+    "register": "honorific",
+    "grammar": [
+      "ご覧になります"
+    ],
+    "chunks": [
+      "見本をご覧になりますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-001",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "受付の中島と申します。",
+    "kana": "うけつけのなかじまともうします。",
+    "vi": "Tôi là Nakajima, bên lễ tân.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "～と申します"
+    ],
+    "chunks": [
+      "受付の中島と申します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-002",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "営業部の原と申します。",
+    "kana": "えいぎょうぶのはらともうします。",
+    "vi": "Tôi là Hara, bên phòng kinh doanh.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "～と申します"
+    ],
+    "chunks": [
+      "営業部の原と申します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-003",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "総務部の新井と申します。",
+    "kana": "そうむぶのあらいともうします。",
+    "vi": "Tôi là Arai, bên phòng hành chính.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "～と申します"
+    ],
+    "chunks": [
+      "総務部の新井と申します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-004",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "企画部の野村と申します。",
+    "kana": "きかくぶののむらともうします。",
+    "vi": "Tôi là Nomura, bên phòng kế hoạch.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "～と申します"
+    ],
+    "chunks": [
+      "企画部の野村と申します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-005",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "案内所の岡本と申します。",
+    "kana": "あんないじょのおかもとともうします。",
+    "vi": "Tôi là Okamoto, bên quầy thông tin.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "～と申します"
+    ],
+    "chunks": [
+      "案内所の岡本と申します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-006",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "後ほどご案内します。",
+    "kana": "のちほどごあんないします。",
+    "vi": "Lát nữa tôi sẽ hướng dẫn ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "後ほどご案内します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-007",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "後ほどご説明します。",
+    "kana": "のちほどごせつめいします。",
+    "vi": "Lát nữa tôi sẽ giải thích ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "後ほどご説明します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-008",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "後ほどご連絡します。",
+    "kana": "のちほどごれんらくします。",
+    "vi": "Lát nữa tôi sẽ liên hệ ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "後ほどご連絡します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-009",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "後ほどご報告します。",
+    "kana": "のちほどごほうこくします。",
+    "vi": "Lát nữa tôi sẽ báo cáo ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "後ほどご報告します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-010",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "後ほどご紹介します。",
+    "kana": "のちほどごしょうかいします。",
+    "vi": "Lát nữa tôi sẽ giới thiệu ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "後ほどご紹介します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-011",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "お名前をお呼びします。",
+    "kana": "おなまえをおよびします。",
+    "vi": "Tôi xin gọi tên quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "お＋Vます語幹＋します"
+    ],
+    "chunks": [
+      "お名前をお呼びします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-012",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "資料をお渡しします。",
+    "kana": "しりょうをおわたしします。",
+    "vi": "Tôi xin trao tài liệu ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "お＋Vます語幹＋します"
+    ],
+    "chunks": [
+      "資料をお渡しします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-013",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "お荷物をお預かりします。",
+    "kana": "おにもつをおあずかりします。",
+    "vi": "Tôi xin giữ giúp hành lý ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "お＋Vます語幹＋します"
+    ],
+    "chunks": [
+      "お荷物をお預かりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-014",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "見本をお届けします。",
+    "kana": "みほんをおとどけします。",
+    "vi": "Tôi xin chuyển đến mẫu ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "お＋Vます語幹＋します"
+    ],
+    "chunks": [
+      "見本をお届けします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-015",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "お電話をお取り次ぎします。",
+    "kana": "おでんわをおとりつぎします。",
+    "vi": "Tôi xin chuyển tiếp cuộc gọi ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "お＋Vます語幹＋します"
+    ],
+    "chunks": [
+      "お電話をお取り次ぎします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-016",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "私がご案内します。",
+    "kana": "わたしがごあんないします。",
+    "vi": "Tôi sẽ hướng dẫn cho quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "私がご案内します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-017",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "私がご説明します。",
+    "kana": "わたしがごせつめいします。",
+    "vi": "Tôi sẽ giải thích cho quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "私がご説明します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-018",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "私がご連絡します。",
+    "kana": "わたしがごれんらくします。",
+    "vi": "Tôi sẽ liên hệ cho quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "私がご連絡します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-019",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "私がご報告します。",
+    "kana": "わたしがごほうこくします。",
+    "vi": "Tôi sẽ báo cáo cho quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "私がご報告します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L50-020",
+    "lesson": 50,
+    "level": "N4",
+    "ja": "私がご紹介します。",
+    "kana": "わたしがごしょうかいします。",
+    "vi": "Tôi sẽ giới thiệu cho quý khách ạ.",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "register": "humble",
+    "grammar": [
+      "謙譲語",
+      "ご＋漢語サ変語幹＋します"
+    ],
+    "chunks": [
+      "私がご紹介します"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "L16-001",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "顔を洗って、朝ごはんを食べて、家を出ます。",
+    "kana": "かおをあらって、あさごはんをたべて、いえをでます。",
+    "vi": "Tôi rửa mặt, ăn sáng rồi ra khỏi nhà.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vて、Vて、Vます"
+    ],
+    "chunks": [
+      "家を出ます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-002",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "荷物をまとめて、鍵をかけて、駅へ行きます。",
+    "kana": "にもつをまとめて、かぎをかけて、えきへいきます。",
+    "vi": "Tôi thu xếp hành lý, khóa cửa rồi đến ga.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vて、Vて、Vます"
+    ],
+    "chunks": [
+      "駅へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-003",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "手を洗って、上着を脱いで、席に座ります。",
+    "kana": "てをあらって、うわぎをぬいで、せきにすわります。",
+    "vi": "Tôi rửa tay, cởi áo khoác rồi ngồi vào chỗ.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vて、Vて、Vます"
+    ],
+    "chunks": [
+      "席に座ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-004",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "切符を買って、改札を通って、電車に乗ります。",
+    "kana": "きっぷをかって、かいさつをとおって、でんしゃにのります。",
+    "vi": "Tôi mua vé, qua cổng soát vé rồi lên tàu.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vて、Vて、Vます"
+    ],
+    "chunks": [
+      "電車に乗ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-005",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "窓を開けて、机を拭いて、仕事を始めます。",
+    "kana": "まどをあけて、つくえをふいて、しごとをはじめます。",
+    "vi": "Tôi mở cửa sổ, lau bàn rồi bắt đầu làm việc.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vて、Vて、Vます"
+    ],
+    "chunks": [
+      "仕事を始めます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-006",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "朝ごはんを食べてから、家を出ます。",
+    "kana": "あさごはんをたべてから、いえをでます。",
+    "vi": "Sau khi ăn sáng, tôi ra khỏi nhà.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "家を出ます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-007",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "鍵をかけてから、駅へ行きます。",
+    "kana": "かぎをかけてから、えきへいきます。",
+    "vi": "Sau khi khóa cửa, tôi đến ga.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "駅へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-008",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "上着を脱いでから、席に座ります。",
+    "kana": "うわぎをぬいでから、せきにすわります。",
+    "vi": "Sau khi cởi áo khoác, tôi ngồi vào chỗ.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "席に座ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-009",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "改札を通ってから、電車に乗ります。",
+    "kana": "かいさつをとおってから、でんしゃにのります。",
+    "vi": "Sau khi qua cổng soát vé, tôi lên tàu.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "電車に乗ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-010",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "机を拭いてから、仕事を始めます。",
+    "kana": "つくえをふいてから、しごとをはじめます。",
+    "vi": "Sau khi lau bàn, tôi bắt đầu làm việc.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "仕事を始めます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-011",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "顔を洗ってから、家を出ます。",
+    "kana": "かおをあらってから、いえをでます。",
+    "vi": "Sau khi rửa mặt, tôi ra khỏi nhà.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "家を出ます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-012",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "荷物をまとめてから、駅へ行きます。",
+    "kana": "にもつをまとめてから、えきへいきます。",
+    "vi": "Sau khi thu xếp hành lý, tôi đến ga.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "駅へ行きます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-013",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "手を洗ってから、席に座ります。",
+    "kana": "てをあらってから、せきにすわります。",
+    "vi": "Sau khi rửa tay, tôi ngồi vào chỗ.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "席に座ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-014",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "切符を買ってから、電車に乗ります。",
+    "kana": "きっぷをかってから、でんしゃにのります。",
+    "vi": "Sau khi mua vé, tôi lên tàu.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "電車に乗ります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-015",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "窓を開けてから、仕事を始めます。",
+    "kana": "まどをあけてから、しごとをはじめます。",
+    "vi": "Sau khi mở cửa sổ, tôi bắt đầu làm việc.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "Vてから"
+    ],
+    "chunks": [
+      "仕事を始めます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-016",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "この部屋は静かで、明るいです。",
+    "kana": "このへやはしずかで、あかるいです。",
+    "vi": "căn phòng này yên tĩnh và sáng.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋で"
+    ],
+    "chunks": [
+      "明るいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-017",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "この駅は便利で、広いです。",
+    "kana": "このえきはべんりで、ひろいです。",
+    "vi": "nhà ga này tiện lợi và rộng.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋で"
+    ],
+    "chunks": [
+      "広いです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-018",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "この待合室はきれいで、静かです。",
+    "kana": "このまちあいしつはきれいで、しずかです。",
+    "vi": "phòng chờ này sạch đẹp và yên tĩnh.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋で"
+    ],
+    "chunks": [
+      "静かです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-019",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "この劇場は有名で、新しいです。",
+    "kana": "このげきじょうはゆうめいで、あたらしいです。",
+    "vi": "nhà hát này nổi tiếng và mới.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋で"
+    ],
+    "chunks": [
+      "新しいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L16-020",
+    "lesson": 16,
+    "level": "N5",
+    "ja": "この市場はにぎやかで、おもしろいです。",
+    "kana": "このいちばはにぎやかで、おもしろいです。",
+    "vi": "chợ này nhộn nhịp và thú vị.",
+    "situation_ja": "朝から大学へ",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋で"
+    ],
+    "chunks": [
+      "おもしろいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-001",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は走らないでください。",
+    "kana": "きょうははしらないでください。",
+    "vi": "Hôm nay vui lòng đừng chạy.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vないでください"
+    ],
+    "chunks": [
+      "今日は走らないでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-002",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日はお酒を飲まないでください。",
+    "kana": "きょうはおさけをのまないでください。",
+    "vi": "Hôm nay vui lòng đừng uống rượu.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vないでください"
+    ],
+    "chunks": [
+      "今日はお酒を飲まないでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-003",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日はここで待たないでください。",
+    "kana": "きょうはここでまたないでください。",
+    "vi": "Hôm nay vui lòng đừng đợi ở đây.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vないでください"
+    ],
+    "chunks": [
+      "今日はここで待たないでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-004",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は薬を変えないでください。",
+    "kana": "きょうはくすりをかえないでください。",
+    "vi": "Hôm nay vui lòng đừng đổi thuốc.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vないでください"
+    ],
+    "chunks": [
+      "今日は薬を変えないでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-005",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は外へ出ないでください。",
+    "kana": "きょうはそとへでないでください。",
+    "vi": "Hôm nay vui lòng đừng ra ngoài.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vないでください"
+    ],
+    "chunks": [
+      "今日は外へ出ないでください"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-006",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "明日、薬を飲まなければなりません。",
+    "kana": "あした、くすりをのまなければなりません。",
+    "vi": "Ngày mai tôi phải uống thuốc.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなければなりません"
+    ],
+    "chunks": [
+      "薬を飲まなければなりません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-007",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "明日、予約をしなければなりません。",
+    "kana": "あした、よやくをしなければなりません。",
+    "vi": "Ngày mai tôi phải đặt lịch.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなければなりません"
+    ],
+    "chunks": [
+      "予約をしなければなりません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-008",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "明日、体温を測らなければなりません。",
+    "kana": "あした、たいおんをはからなければなりません。",
+    "vi": "Ngày mai tôi phải đo nhiệt độ.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなければなりません"
+    ],
+    "chunks": [
+      "体温を測らなければなりません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-009",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "明日、保険証を見せなければなりません。",
+    "kana": "あした、ほけんしょうをみせなければなりません。",
+    "vi": "Ngày mai tôi phải xuất trình thẻ bảo hiểm.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなければなりません"
+    ],
+    "chunks": [
+      "保険証を見せなければなりません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-010",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "明日、受付へ行かなければなりません。",
+    "kana": "あした、うけつけへいかなければなりません。",
+    "vi": "Ngày mai tôi phải đến quầy tiếp nhận.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなければなりません"
+    ],
+    "chunks": [
+      "受付へ行かなければなりません"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-011",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は薬を飲まなくてもいいです。",
+    "kana": "きょうはくすりをのまなくてもいいです。",
+    "vi": "Hôm nay bạn không cần uống thuốc.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "今日は薬を飲まなくてもいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-012",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は予約をしなくてもいいです。",
+    "kana": "きょうはよやくをしなくてもいいです。",
+    "vi": "Hôm nay bạn không cần đặt lịch.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "今日は予約をしなくてもいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-013",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は体温を測らなくてもいいです。",
+    "kana": "きょうはたいおんをはからなくてもいいです。",
+    "vi": "Hôm nay bạn không cần đo nhiệt độ.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "今日は体温を測らなくてもいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-014",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は保険証を見せなくてもいいです。",
+    "kana": "きょうはほけんしょうをみせなくてもいいです。",
+    "vi": "Hôm nay bạn không cần xuất trình thẻ bảo hiểm.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "今日は保険証を見せなくてもいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-015",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今日は受付へ行かなくてもいいです。",
+    "kana": "きょうはうけつけへいかなくてもいいです。",
+    "vi": "Hôm nay bạn không cần đến quầy tiếp nhận.",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "今日は受付へ行かなくてもいいです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-016",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今、走らなくてもいいですか。",
+    "kana": "いま、はしらなくてもいいですか。",
+    "vi": "Bây giờ tôi không cần chạy, đúng không ạ?",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "走らなくてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-017",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今、お酒を飲まなくてもいいですか。",
+    "kana": "いま、おさけをのまなくてもいいですか。",
+    "vi": "Bây giờ tôi không cần uống rượu, đúng không ạ?",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "お酒を飲まなくてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-018",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今、ここで待たなくてもいいですか。",
+    "kana": "いま、ここでまたなくてもいいですか。",
+    "vi": "Bây giờ tôi không cần đợi ở đây, đúng không ạ?",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "ここで待たなくてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-019",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今、薬を変えなくてもいいですか。",
+    "kana": "いま、くすりをかえなくてもいいですか。",
+    "vi": "Bây giờ tôi không cần đổi thuốc, đúng không ạ?",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "薬を変えなくてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L17-020",
+    "lesson": 17,
+    "level": "N5",
+    "ja": "今、外へ出なくてもいいですか。",
+    "kana": "いま、そとへでなくてもいいですか。",
+    "vi": "Bây giờ tôi không cần ra ngoài, đúng không ạ?",
+    "situation_ja": "風邪と薬",
+    "register": "polite",
+    "grammar": [
+      "Vなくてもいいです"
+    ],
+    "chunks": [
+      "外へ出なくてもいいですか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-001",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "趣味は本を読むことです。",
+    "kana": "しゅみはほんをよむことです。",
+    "vi": "Sở thích của tôi là đọc sách.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "趣味はV辞書形＋ことです"
+    ],
+    "chunks": [
+      "趣味は本を読むことです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-002",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "趣味は写真を撮ることです。",
+    "kana": "しゅみはしゃしんをとることです。",
+    "vi": "Sở thích của tôi là chụp ảnh.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "趣味はV辞書形＋ことです"
+    ],
+    "chunks": [
+      "趣味は写真を撮ることです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-003",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "趣味はピアノを弾くことです。",
+    "kana": "しゅみはぴあのをひくことです。",
+    "vi": "Sở thích của tôi là chơi piano.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "趣味はV辞書形＋ことです"
+    ],
+    "chunks": [
+      "趣味はピアノを弾くことです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-004",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "趣味は泳ぐことです。",
+    "kana": "しゅみはおよぐことです。",
+    "vi": "Sở thích của tôi là bơi.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "趣味はV辞書形＋ことです"
+    ],
+    "chunks": [
+      "趣味は泳ぐことです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-005",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "趣味は絵を描くことです。",
+    "kana": "しゅみはえをかくことです。",
+    "vi": "Sở thích của tôi là vẽ tranh.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "趣味はV辞書形＋ことです"
+    ],
+    "chunks": [
+      "趣味は絵を描くことです"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-006",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "図書館で本を読むことができます。",
+    "kana": "としょかんでほんをよむことができます。",
+    "vi": "Có thể đọc sách ở thư viện.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "図書館で本を読むことができます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-007",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "公園で写真を撮ることができます。",
+    "kana": "こうえんでしゃしんをとることができます。",
+    "vi": "Có thể chụp ảnh ở công viên.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "公園で写真を撮ることができます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-008",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "音楽室でピアノを弾くことができます。",
+    "kana": "おんがくしつでぴあのをひくことができます。",
+    "vi": "Có thể chơi piano ở phòng nhạc.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "音楽室でピアノを弾くことができます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-009",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "市民プールで泳ぐことができます。",
+    "kana": "しみんぷーるでおよぐことができます。",
+    "vi": "Có thể bơi ở hồ bơi công cộng.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "市民プールで泳ぐことができます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-010",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "教室で絵を描くことができます。",
+    "kana": "きょうしつでえをかくことができます。",
+    "vi": "Có thể vẽ tranh ở lớp học.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "教室で絵を描くことができます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-011",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "図書館で本を読むことができますか。",
+    "kana": "としょかんでほんをよむことができますか。",
+    "vi": "Ở thư viện có thể đọc sách không?",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "図書館で本を読むことができますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-012",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "公園で写真を撮ることができますか。",
+    "kana": "こうえんでしゃしんをとることができますか。",
+    "vi": "Ở công viên có thể chụp ảnh không?",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "公園で写真を撮ることができますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-013",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "音楽室でピアノを弾くことができますか。",
+    "kana": "おんがくしつでぴあのをひくことができますか。",
+    "vi": "Ở phòng nhạc có thể chơi piano không?",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "音楽室でピアノを弾くことができますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-014",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "市民プールで泳ぐことができますか。",
+    "kana": "しみんぷーるでおよぐことができますか。",
+    "vi": "Ở hồ bơi công cộng có thể bơi không?",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "市民プールで泳ぐことができますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-015",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "教室で絵を描くことができますか。",
+    "kana": "きょうしつでえをかくことができますか。",
+    "vi": "Ở lớp học có thể vẽ tranh không?",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋ことができます"
+    ],
+    "chunks": [
+      "教室で絵を描くことができますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-016",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "本を読む前に、少し休みます。",
+    "kana": "ほんをよむまえに、すこしやすみます。",
+    "vi": "Tôi nghỉ một lát trước khi đọc sách.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋前に"
+    ],
+    "chunks": [
+      "少し休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-017",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "写真を撮る前に、少し休みます。",
+    "kana": "しゃしんをとるまえに、すこしやすみます。",
+    "vi": "Tôi nghỉ một lát trước khi chụp ảnh.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋前に"
+    ],
+    "chunks": [
+      "少し休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-018",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "ピアノを弾く前に、少し休みます。",
+    "kana": "ぴあのをひくまえに、すこしやすみます。",
+    "vi": "Tôi nghỉ một lát trước khi chơi piano.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋前に"
+    ],
+    "chunks": [
+      "少し休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-019",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "泳ぐ前に、少し休みます。",
+    "kana": "およぐまえに、すこしやすみます。",
+    "vi": "Tôi nghỉ một lát trước khi bơi.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋前に"
+    ],
+    "chunks": [
+      "少し休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L18-020",
+    "lesson": 18,
+    "level": "N5",
+    "ja": "絵を描く前に、少し休みます。",
+    "kana": "えをかくまえに、すこしやすみます。",
+    "vi": "Tôi nghỉ một lát trước khi vẽ tranh.",
+    "situation_ja": "趣味と夜の時間",
+    "register": "polite",
+    "grammar": [
+      "V辞書形＋前に"
+    ],
+    "chunks": [
+      "少し休みます"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-001",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "温泉に入ったことがありますか。",
+    "kana": "おんせんにはいったことがありますか。",
+    "vi": "Bạn đã từng tắm suối nước nóng chưa?",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "温泉に入ったことがありますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-002",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "山に登ったことがありますか。",
+    "kana": "やまにのぼったことがありますか。",
+    "vi": "Bạn đã từng leo núi chưa?",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "山に登ったことがありますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-003",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "海で泳いだことがありますか。",
+    "kana": "うみでおよいだことがありますか。",
+    "vi": "Bạn đã từng bơi ở biển chưa?",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "海で泳いだことがありますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-004",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "弁当を作ったことがありますか。",
+    "kana": "べんとうをつくったことがありますか。",
+    "vi": "Bạn đã từng làm cơm hộp chưa?",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "弁当を作ったことがありますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-005",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "映画を見たことがありますか。",
+    "kana": "えいがをみたことがありますか。",
+    "vi": "Bạn đã từng xem phim chưa?",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "映画を見たことがありますか"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-006",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "そばを食べたことがあります。",
+    "kana": "そばをたべたことがあります。",
+    "vi": "Tôi từng ăn mì soba.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "そばを食べたことがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-007",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "写真を撮ったことがあります。",
+    "kana": "しゃしんをとったことがあります。",
+    "vi": "Tôi từng chụp ảnh.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "写真を撮ったことがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-008",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "浜辺を歩いたことがあります。",
+    "kana": "はまべをあるいたことがあります。",
+    "vi": "Tôi từng đi dọc bãi biển.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "浜辺を歩いたことがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-009",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "公園へ行ったことがあります。",
+    "kana": "こうえんへいったことがあります。",
+    "vi": "Tôi từng đi công viên.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "公園へ行ったことがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-010",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "買い物をしたことがあります。",
+    "kana": "かいものをしたことがあります。",
+    "vi": "Tôi từng mua sắm.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたことがあります"
+    ],
+    "chunks": [
+      "買い物をしたことがあります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-011",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "休みの日は温泉に入ったり、そばを食べたりします。",
+    "kana": "やすみのひはおんせんにはいったり、そばをたべたりします。",
+    "vi": "Ngày nghỉ tôi thường tắm suối nước nóng, ăn mì soba, v.v.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたり、Vたりします"
+    ],
+    "chunks": [
+      "そばを食べたりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-012",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "休みの日は山に登ったり、写真を撮ったりします。",
+    "kana": "やすみのひはやまにのぼったり、しゃしんをとったりします。",
+    "vi": "Ngày nghỉ tôi thường leo núi, chụp ảnh, v.v.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたり、Vたりします"
+    ],
+    "chunks": [
+      "写真を撮ったりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-013",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "休みの日は海で泳いだり、浜辺を歩いたりします。",
+    "kana": "やすみのひはうみでおよいだり、はまべをあるいたりします。",
+    "vi": "Ngày nghỉ tôi thường bơi ở biển, đi dọc bãi biển, v.v.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたり、Vたりします"
+    ],
+    "chunks": [
+      "浜辺を歩いたりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-014",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "休みの日は弁当を作ったり、公園へ行ったりします。",
+    "kana": "やすみのひはべんとうをつくったり、こうえんへいったりします。",
+    "vi": "Ngày nghỉ tôi thường làm cơm hộp, đi công viên, v.v.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたり、Vたりします"
+    ],
+    "chunks": [
+      "公園へ行ったりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-015",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "休みの日は映画を見たり、買い物をしたりします。",
+    "kana": "やすみのひはえいがをみたり、かいものをしたりします。",
+    "vi": "Ngày nghỉ tôi thường xem phim, mua sắm, v.v.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "Vたり、Vたりします"
+    ],
+    "chunks": [
+      "買い物をしたりします"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-016",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "少し元気になります。",
+    "kana": "すこしげんきになります。",
+    "vi": "Sẽ trở nên khỏe khoắn hơn một chút.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋になります"
+    ],
+    "chunks": [
+      "少し元気になります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-017",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "少し上手になります。",
+    "kana": "すこしじょうずになります。",
+    "vi": "Sẽ trở nên thành thạo hơn một chút.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋になります"
+    ],
+    "chunks": [
+      "少し上手になります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-018",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "少し静かになります。",
+    "kana": "すこししずかになります。",
+    "vi": "Sẽ trở nên yên tĩnh hơn một chút.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋になります"
+    ],
+    "chunks": [
+      "少し静かになります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-019",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "少し便利になります。",
+    "kana": "すこしべんりになります。",
+    "vi": "Sẽ trở nên tiện lợi hơn một chút.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋になります"
+    ],
+    "chunks": [
+      "少し便利になります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L19-020",
+    "lesson": 19,
+    "level": "N5",
+    "ja": "少しにぎやかになります。",
+    "kana": "すこしにぎやかになります。",
+    "vi": "Sẽ trở nên nhộn nhịp hơn một chút.",
+    "situation_ja": "北海道と休みの日",
+    "register": "polite",
+    "grammar": [
+      "ナ形容詞＋になります"
+    ],
+    "chunks": [
+      "少しにぎやかになります"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-001",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "明日、映画を見ない？",
+    "kana": "あした、えいがをみない？",
+    "vi": "Mai xem phim cùng mình không?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "Vない？"
+    ],
+    "chunks": [
+      "映画を見ない"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-002",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "明日、ゲームをしない？",
+    "kana": "あした、げーむをしない？",
+    "vi": "Mai chơi game cùng mình không?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "Vない？"
+    ],
+    "chunks": [
+      "ゲームをしない"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-003",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "明日、お茶を飲まない？",
+    "kana": "あした、おちゃをのまない？",
+    "vi": "Mai uống trà cùng mình không?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "Vない？"
+    ],
+    "chunks": [
+      "お茶を飲まない"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-004",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "明日、散歩しない？",
+    "kana": "あした、さんぽしない？",
+    "vi": "Mai đi dạo cùng mình không?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "Vない？"
+    ],
+    "chunks": [
+      "散歩しない"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-005",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "明日、昼ごはんを食べない？",
+    "kana": "あした、ひるごはんをたべない？",
+    "vi": "Mai ăn trưa cùng mình không?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "Vない？"
+    ],
+    "chunks": [
+      "昼ごはんを食べない"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-006",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "日曜は映画だよ。",
+    "kana": "にちようはえいがだよ。",
+    "vi": "Chủ nhật có hẹn xem phim nhé.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "日曜は映画だよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-007",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "日曜はゲームだよ。",
+    "kana": "にちようはげーむだよ。",
+    "vi": "Chủ nhật có hẹn chơi game nhé.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "日曜はゲームだよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-008",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "日曜はお茶だよ。",
+    "kana": "にちようはおちゃだよ。",
+    "vi": "Chủ nhật có hẹn uống trà nhé.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "日曜はお茶だよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-009",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "日曜は散歩だよ。",
+    "kana": "にちようはさんぽだよ。",
+    "vi": "Chủ nhật có hẹn đi dạo nhé.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "日曜は散歩だよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-010",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "日曜は昼ごはんだよ。",
+    "kana": "にちようはひるごはんだよ。",
+    "vi": "Chủ nhật có hẹn ăn trưa nhé.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "日曜は昼ごはんだよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-011",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "映画は何時？",
+    "kana": "えいがはなんじ？",
+    "vi": "Mấy giờ mình xem phim?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "疑問詞＋普通形"
+    ],
+    "chunks": [
+      "映画は何時"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-012",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "ゲームは何時？",
+    "kana": "げーむはなんじ？",
+    "vi": "Mấy giờ mình chơi game?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "疑問詞＋普通形"
+    ],
+    "chunks": [
+      "ゲームは何時"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-013",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "お茶は何時？",
+    "kana": "おちゃはなんじ？",
+    "vi": "Mấy giờ mình uống trà?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "疑問詞＋普通形"
+    ],
+    "chunks": [
+      "お茶は何時"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-014",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "散歩は何時？",
+    "kana": "さんぽはなんじ？",
+    "vi": "Mấy giờ mình đi dạo?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "疑問詞＋普通形"
+    ],
+    "chunks": [
+      "散歩は何時"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-015",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "昼ごはんは何時？",
+    "kana": "ひるごはんはなんじ？",
+    "vi": "Mấy giờ mình ăn trưa?",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "疑問詞＋普通形"
+    ],
+    "chunks": [
+      "昼ごはんは何時"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-016",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "今日は映画を見ないよ。",
+    "kana": "きょうはえいがをみないよ。",
+    "vi": "Hôm nay mình không xem phim đâu.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "今日は映画を見ないよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-017",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "今日はゲームをしないよ。",
+    "kana": "きょうはげーむをしないよ。",
+    "vi": "Hôm nay mình không chơi game đâu.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "今日はゲームをしないよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-018",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "今日はお茶を飲まないよ。",
+    "kana": "きょうはおちゃをのまないよ。",
+    "vi": "Hôm nay mình không uống trà đâu.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "今日はお茶を飲まないよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-019",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "今日は散歩しないよ。",
+    "kana": "きょうはさんぽしないよ。",
+    "vi": "Hôm nay mình không đi dạo đâu.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "今日は散歩しないよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "L20-020",
+    "lesson": 20,
+    "level": "N5",
+    "ja": "今日は昼ごはんを食べないよ。",
+    "kana": "きょうはひるごはんをたべないよ。",
+    "vi": "Hôm nay mình không ăn trưa đâu.",
+    "situation_ja": "友達と日曜日の話",
+    "register": "casual",
+    "grammar": [
+      "普通体の会話"
+    ],
+    "chunks": [
+      "今日は昼ごはんを食べないよ"
+    ],
+    "audio": {
+      "url": "",
+      "kind": "voicevox"
+    },
+    "review_status": "draft"
+  }
+]

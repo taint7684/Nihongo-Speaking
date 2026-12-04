@@ -2,7 +2,7 @@ import "fake-indexeddb/auto";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { Rating } from "ts-fsrs";
-import { sentences } from "../src/data/courseContent.js";
+import { sentenceByStudyId } from "../src/data/curriculum.js";
 import {
   answerQuestion,
   getActiveSession,
@@ -19,9 +19,9 @@ test("study sessions persist FSRS scheduling and lesson pass/mastery state", asy
   await initializeStudyData(start);
 
   const firstSnapshot = await getStudySnapshot(start);
-  assert.equal(firstSnapshot.totalCards, 100);
-  assert.equal(firstSnapshot.dueCount, 100);
-  assert.equal(firstSnapshot.lessonStates.length, 5);
+  assert.equal(firstSnapshot.totalCards, 1000);
+  assert.equal(firstSnapshot.dueCount, 1000);
+  assert.equal(firstSnapshot.lessonStates.length, 50);
 
   let session = await startSession("lesson", 1, start, () => 0);
   assert.equal(session.questionIds.length, 10);
@@ -56,7 +56,7 @@ test("study sessions persist FSRS scheduling and lesson pass/mastery state", asy
   const passedLesson = (await getStudySnapshot(start)).lessonStates[0];
   assert.equal(passedLesson.status, "passed");
   assert.equal(passedLesson.masteryDueAt.toISOString(), "2026-01-08T00:00:00.000Z");
-  assert.ok((await getStudySnapshot(start)).dueCount < 100);
+  assert.ok((await getStudySnapshot(start)).dueCount < 1000);
 
   const savedCard = await studyDb.cards.get(session.answers[2].sentenceId);
   await initializeStudyData(new Date("2026-01-02T00:00:00.000Z"));
@@ -77,7 +77,7 @@ test("study sessions persist FSRS scheduling and lesson pass/mastery state", asy
   session = await startSession("review", null, recheck, () => 0);
   assert.ok(session.questionIds.length > 0 && session.questionIds.length <= 10);
   for (const sentenceId of session.questionIds) {
-    const storedSentence = sentences.find((sentence) => sentence.id === sentenceId);
+    const storedSentence = sentenceByStudyId.get(sentenceId);
     const storedCard = await studyDb.cards.get(sentenceId);
     assert.ok(storedSentence);
     assert.ok(storedCard.due <= recheck);
@@ -102,12 +102,12 @@ test("due-time boundaries include cards exactly when due and keep overdue cards 
   assert.ok(dueAt > start);
   assert.equal(
     (await getStudySnapshot(new Date(dueAt.getTime() - 1))).dueCount,
-    99,
+    999,
   );
-  assert.equal((await getStudySnapshot(dueAt)).dueCount, 100);
+  assert.equal((await getStudySnapshot(dueAt)).dueCount, 1000);
   assert.equal(
     (await getStudySnapshot(new Date(dueAt.getTime() + 14 * 24 * 60 * 60 * 1000))).dueCount,
-    100,
+    1000,
   );
 });
 
@@ -126,10 +126,10 @@ test("FSRS due times remain consistent across timezone offsets and a DST transit
   const beforeLocal = new Date("2026-03-08T03:04:59-07:00");
   const dueLocal = new Date("2026-03-08T17:05:00+07:00");
   assert.equal(beforeUtc.getTime(), beforeLocal.getTime());
-  assert.equal((await getStudySnapshot(beforeUtc)).dueCount, 99);
-  assert.equal((await getStudySnapshot(beforeLocal)).dueCount, 99);
-  assert.equal((await getStudySnapshot(dueAt)).dueCount, 100);
-  assert.equal((await getStudySnapshot(dueLocal)).dueCount, 100);
+  assert.equal((await getStudySnapshot(beforeUtc)).dueCount, 999);
+  assert.equal((await getStudySnapshot(beforeLocal)).dueCount, 999);
+  assert.equal((await getStudySnapshot(dueAt)).dueCount, 1000);
+  assert.equal((await getStudySnapshot(dueLocal)).dueCount, 1000);
 });
 
 test("overdue reviews remain available after 1, 3, and 14 day breaks", async () => {

@@ -1,6 +1,9 @@
-import React, { Suspense, lazy, useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { Rating } from "ts-fsrs";
-import { lessonCatalog, sentences } from "../data/courseContent.js";
+import { lessonCatalog, sentenceByStudyId } from "../data/curriculum.js";
+import SpeakingAssessment from "./SpeakingAssessment.jsx";
+import SyncPanel from "./SyncPanel.jsx";
+import { P5ProgressPanel } from "../features/p5/P5Screens.jsx";
 import {
   answerQuestion,
   getActiveSession,
@@ -8,13 +11,6 @@ import {
   startSession,
 } from "../data/studyStore.js";
 
-const sentenceById = new Map(sentences.map((sentence) => [sentence.id, sentence]));
-const SyncPanel = lazy(() => import("./SyncPanel.jsx"));
-const P5ProgressPanel = lazy(() =>
-  import("../features/p5/P5Screens.jsx").then((module) => ({
-    default: module.P5ProgressPanel,
-  })),
-);
 
 const ratings = [
   { value: Rating.Again, label: "Chưa nhớ", detail: "Cần học lại" },
@@ -58,9 +54,9 @@ function SessionModePicker({ mode, onChange, disabled }) {
   );
 }
 
-export function ReflexScreen({ studyReady, studyError, initialMode = "lesson" }) {
+export function ReflexScreen({ studyReady, studyError, initialMode = "lesson", initialLesson = 1 }) {
   const [mode, setMode] = useState(initialMode);
-  const [lesson, setLesson] = useState(1);
+  const [lesson, setLesson] = useState(initialLesson || 1);
   const [session, setSession] = useState(null);
   const [revealed, setRevealed] = useState(false);
   const [countdown, setCountdown] = useState(5);
@@ -103,7 +99,7 @@ export function ReflexScreen({ studyReady, studyError, initialMode = "lesson" })
 
   const currentSentence = useMemo(() => {
     if (!session || session.status !== "active") return null;
-    return sentenceById.get(session.questionIds[session.currentIndex]) ?? null;
+    return sentenceByStudyId.get(session.questionIds[session.currentIndex]) ?? null;
   }, [session]);
 
   async function beginSession() {
@@ -340,9 +336,10 @@ export function ProgressScreen({ studyReady, studyError, onStartReview }) {
         </div>
       </section>
 
+      <SpeakingAssessment lessonStates={snapshot.lessonStates} />
       <section className="surface-card p3-lessons-card">
         <div className="p3-card-heading">
-          <div><p className="p3-kicker">TRẠNG THÁI BÀI HỌC</p><h2>Tiến độ 5 bài hiện có</h2></div>
+          <div><p className="p3-kicker">TRẠNG THÁI BÀI HỌC</p><h2>Tiến độ 50 bài</h2></div>
         </div>
         <div className="p3-lesson-status-list">
           {snapshot.lessonStates.map((item) => {
@@ -385,12 +382,8 @@ export function ProgressScreen({ studyReady, studyError, onStartReview }) {
           </ul>
         </section>
       )}
-      <Suspense fallback={<p className="p3-inline-status" role="status">Đang tải tiến độ P5…</p>}>
-        <P5ProgressPanel />
-      </Suspense>
-      <Suspense fallback={<p className="p3-inline-status" role="status">Đang tải phần đồng bộ…</p>}>
-        <SyncPanel />
-      </Suspense>
+      <P5ProgressPanel />
+      <SyncPanel />
       <p className="honesty-note">
         Điểm là tự đánh giá khả năng nhớ câu; ứng dụng không nhận dạng lời nói hoặc chấm phát âm.
       </p>

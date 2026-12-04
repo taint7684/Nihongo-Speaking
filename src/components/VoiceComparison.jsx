@@ -14,9 +14,12 @@ export default function VoiceComparison() {
   const streamRef = useRef(null);
   const recorderRef = useRef(null);
   const urlsRef = useRef(new Set());
+  const mountedRef = useRef(false);
 
   useEffect(() => {
+    mountedRef.current = true;
     return () => {
+      mountedRef.current = false;
       if (recorderRef.current && recorderRef.current.state !== "inactive") {
         recorderRef.current.onstop = null;
         recorderRef.current.stop();
@@ -37,6 +40,10 @@ export default function VoiceComparison() {
       }
 
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (!mountedRef.current) {
+        stream.getTracks().forEach((track) => track.stop());
+        return;
+      }
       streamRef.current = stream;
       const mimeType = getRecordingMimeType();
       const recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);

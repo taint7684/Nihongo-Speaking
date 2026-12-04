@@ -1,6 +1,6 @@
 import Dexie from "dexie";
 import { createEmptyCard, fsrs, Rating } from "ts-fsrs";
-import { sentences } from "./courseContent.js";
+import { studySentences as sentences, studySentenceIds } from "./curriculum.js";
 
 const SESSION_SIZE = 10;
 const PASS_SCORE = 8;
@@ -77,11 +77,11 @@ export async function startSession(mode, lesson, now = new Date(), random = Math
     if (activeSession) return activeSession;
 
     const cards = await studyDb.cards.toArray();
-    const eligibleCards = cards.filter((card) =>
+    const eligibleCards = cards.filter((card) => studySentenceIds.has(card.sentenceId) && (
       mode === "lesson"
         ? card.lesson === lesson
-        : card.due.getTime() <= now.getTime(),
-    );
+        : card.due.getTime() <= now.getTime()
+    ));
     if (eligibleCards.length === 0) return null;
 
     const questionIds = shuffled(eligibleCards, random)
@@ -202,9 +202,10 @@ export async function getStudySnapshot(now = new Date()) {
   const recentSessions = [...completedSessions]
     .sort((left, right) => right.startedAt - left.startedAt)
     .slice(0, 5);
+  const currentCards = cards.filter((card) => studySentenceIds.has(card.sentenceId));
   return {
-    totalCards: cards.length,
-    dueCount: cards.filter((card) => card.due.getTime() <= now.getTime()).length,
+    totalCards: currentCards.length,
+    dueCount: currentCards.filter((card) => card.due.getTime() <= now.getTime()).length,
     lessonStates,
     completedSessions: completedSessions.length,
     recentSessions,

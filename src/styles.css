@@ -3830,6 +3830,15 @@ button.kana-cell:disabled {
   gap: 18px;
 }
 
+.p6-practice textarea {
+  display: block;
+  width: 100%;
+  min-height: 5rem;
+  margin-block: 0.375rem 0.75rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
 .p5-heading-card h2 {
   margin: 0;
   color: #34523d;
