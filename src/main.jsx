@@ -1,17 +1,23 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import App from "./App.jsx";
+import PreviousApp from "./App.jsx";
+import Prototype from "./app/prototype";
+import ErrorPage from "./app/error";
+import { ErrorBoundary } from "./components/ErrorBoundary.jsx";
+import "./index.css";
 import "./styles.css";
 
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
   window.addEventListener("load", async () => {
     try {
       const registration = await navigator.serviceWorker.register("/sw.js");
-      const worker = registration.installing || registration.waiting || registration.active;
+      const worker =
+        registration.installing || registration.waiting || registration.active;
       if (!worker) return;
 
       const reportState = () => {
-        if (worker.state === "activated") window.dispatchEvent(new Event("pwa-ready"));
+        if (worker.state === "activated")
+          window.dispatchEvent(new Event("pwa-ready"));
         if (worker.state === "redundant" && !registration.active) {
           window.dispatchEvent(new Event("pwa-error"));
         }
@@ -27,6 +33,12 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <App />
+    <ErrorBoundary fallback={<ErrorPage />}>
+      {location.pathname === "/mic-test" || location.search === "?legacy" ? (
+        <PreviousApp />
+      ) : (
+        <Prototype />
+      )}
+    </ErrorBoundary>
   </React.StrictMode>,
 );

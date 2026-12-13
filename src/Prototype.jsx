@@ -1,8 +1,10 @@
 import React, { useState } from "react";
 import CourseScreen from "./components/CourseScreen.jsx";
 import { ProgressScreen, ReflexScreen } from "./components/StudyScreens.jsx";
-import { initializeStudyData } from "./data/studyStore.js";
+import { getActiveSession, getStudySnapshot, initializeStudyData } from "./data/studyStore.js";
+import { lessonCatalog, sentences } from "./data/curriculum.js";
 import P5Screens from "./features/p5/P5Screens.jsx";
+import { getAllLessonWorkflows, isStepFiveComplete, isStepFourComplete } from "./features/p5/workflowStore.js";
 
 const screens = [
   { id: "today", label: "Hôm nay", icon: "home" },
@@ -44,10 +46,6 @@ function Icon({ name }) {
   );
 }
 
-function PrototypeBadge() {
-  return <span className="prototype-badge">[MOCK] Giao diện mẫu</span>;
-}
-
 function ScreenHeading({ screen }) {
   const [title, subtitle] = screenTitles[screen];
   const isP3 = screen === "reflex" || screen === "progress";
@@ -56,7 +54,7 @@ function ScreenHeading({ screen }) {
   return (
     <div className="screen-heading">
       <div>
-        <p className="screen-kicker">NIHONGO SPEAKING · {phaseLabel}</p>
+        {screen !== "today" && <p className="screen-kicker">NIHONGO SPEAKING · {phaseLabel}</p>}
         <h1>{title}</h1>
         <p>{subtitle}</p>
       </div>
@@ -66,69 +64,88 @@ function ScreenHeading({ screen }) {
           ? <span className={screen === "progress" ? "p5-phase-badge" : "p3-phase-badge"}>{screen === "progress" ? "P3 + P5" : "LƯU CỤC BỘ"}</span>
           : isP5
             ? <span className="p5-phase-badge">REFERENCE THẬT · DRAFT</span>
-          : <PrototypeBadge />}
+          : null}
     </div>
   );
 }
 
-function TodayScreen({ onStart }) {
+const dailySteps = [
+  ["shadowing", "Shadowing 3 nấc"],
+  ["substitution", "Thay thế mẫu"],
+  ["reflex", "Phản xạ"],
+  ["conversation", "Nhập vai"],
+  ["speaking", "Nói tự do"],
+];
+
+function TodayScreen({ study, onStart }) {
+  const [plan, setPlan] = useState(null);
+  const [error, setError] = useState("");
+
+  React.useEffect(() => {
+    if (!study.ready) return undefined;
+    let active = true;
+    Promise.all([getStudySnapshot(), getAllLessonWorkflows(), getActiveSession()])
+      .then(([snapshot, workflows, session]) => {
+        const states = new Map(snapshot.lessonStates.map((state) => [state.lesson, state.status]));
+        const lessons = workflows.map((workflow) => ({
+          lesson: workflow.lesson,
+          completed: [
+            Boolean(workflow.shadowingCompletedAt),
+            Boolean(workflow.substitutionCompletedAt),
+            ["passed", "mastered"].includes(states.get(workflow.lesson)),
+            isStepFourComplete(workflow),
+            isStepFiveComplete(workflow),
+          ],
+        }));
+        const next = lessons.find((item) => item.completed.includes(false));
+        if (active) setPlan({ next, session, dueCount: snapshot.dueCount });
+      })
+      .catch(() => { if (active) setError("Không đọc được tiến độ."); });
+    return () => { active = false; };
+  }, [study.ready]);
+
+  if (!plan) return <p role="status">{error || study.error || "Đang đọc tiến độ…"}</p>;
+  const lesson = plan.next && lessonCatalog[plan.next.lesson];
+  const action = plan.session ? "reflex" : plan.next
+    ? dailySteps[plan.next.completed.indexOf(false)][0] : plan.dueCount > 0 ? "review" : "progress";
+  const sample = lesson && sentences.find((sentence) => sentence.lesson === lesson.lesson)?.ja;
+  const title = plan.session ? "Tiếp tục lượt đang luyện" : lesson?.title ?? "Bạn đã hoàn thành 50 bài";
+
   return (
     <>
-      <section className="welcome-strip">
-        <div>
-          <p className="screen-kicker">THỨ HAI · [MOCK]</p>
-          <h2>Chào buổi sáng, Mai <span aria-hidden="true">🌿</span></h2>
-          <p>Mình cùng luyện nói một chút nhé.</p>
-        </div>
-        <div className="daily-ring" aria-label="Mục tiêu hôm nay, dữ liệu mẫu">
-          <span>10</span><small>PHÚT</small>
-        </div>
-      </section>
-
       <section className="today-hero">
         <div className="hero-copy">
-          <span className="hero-label">BÀI TIẾP THEO · [MOCK]</span>
-          <h2>Lời chào đầu tiên</h2>
-          <p>Bài 01 <span>·</span> N5 <span>·</span> khoảng 10 phút</p>
-          <button className="button-light" onClick={onStart} type="button">
-            Bắt đầu bài hôm nay <Icon name="arrow" />
+          <h2>{title}</h2>
+          {lesson && !plan.session && <p>Bài {lesson.lesson} · {lesson.lesson <= 25 ? "N5" : "N4"}</p>}
+          <button className="button-light" onClick={() => onStart(action, plan.next?.lesson)} type="button">
+            {plan.session ? "Tiếp tục" : action === "review" ? "Ôn tập" : action === "progress" ? "Xem tiến bộ" : "Bắt đầu"}
+            <Icon name="arrow" />
           </button>
         </div>
-        <div className="hero-japanese" lang="ja" aria-hidden="true">こんにちは</div>
+        {sample && !plan.session && <div className="hero-japanese" lang="ja" aria-hidden="true">{sample}</div>}
       </section>
-
-      <div className="content-grid">
-        <section className="surface-card today-plan">
-          <div className="card-heading">
-            <div><p className="screen-kicker">LỘ TRÌNH HÔM NAY</p><h2>Đi từng bước nhỏ</h2></div>
-            <span className="muted-pill">[MOCK] 0/5</span>
-          </div>
-          <ol className="step-list">
-            <li><span className="step-index">01</span><span><b>Shadowing mẫu</b><small>Nghe rồi nhại lại theo 3 nấc</small></span><Icon name="chevron" /></li>
-            <li><span className="step-index">02</span><span><b>Thay thế mẫu</b><small>Đổi thông tin để câu là của bạn</small></span><Icon name="chevron" /></li>
-            <li><span className="step-index">03</span><span><b>Phản xạ nhanh</b><small>Nghe tình huống và trả lời</small></span><Icon name="chevron" /></li>
-          </ol>
-        </section>
-        <aside className="surface-card gentle-card">
-          <div className="gentle-icon"><Icon name="spark" /></div>
-          <p className="screen-kicker">NHẮC NHẸ</p>
-          <h2>Không cần hoàn hảo.</h2>
-          <p>Sai cũng được, cứ nói theo ý bạn. Mỗi câu nói là một lần tiến bộ.</p>
-          <span className="small-note">[MOCK] Thông điệp mẫu</span>
-        </aside>
-      </div>
+      {plan.next && <section className="surface-card today-plan">
+        <div className="card-heading">
+          <h2>Tiến độ Bài {plan.next.lesson}</h2>
+          <span className="muted-pill">{plan.next.completed.filter(Boolean).length}/5 bước</span>
+        </div>
+        <ol className="step-list">
+          {dailySteps.map(([screen, label], index) => (
+            <li key={screen}>
+              <span className="step-index">{plan.next.completed[index] ? "✓" : index + 1}</span>
+              <button className="p3-secondary-button" type="button" onClick={() => onStart(screen, plan.next.lesson)}>{label}</button>
+            </li>
+          ))}
+        </ol>
+      </section>}
     </>
   );
-}
-
-function LessonScreen({ lesson, onLessonChange }) {
-  return <CourseScreen lessonNumber={lesson} onLessonChange={onLessonChange} />;
 }
 
 function renderScreen(screen, setScreen, study, p5) {
   switch (screen) {
     case "lesson":
-      return <LessonScreen lesson={p5.lesson} onLessonChange={p5.setLesson} />;
+      return <CourseScreen lessonNumber={p5.lesson} onLessonChange={p5.setLesson} initialTab={p5.lessonTab} />;
     case "reflex": return (
       <ReflexScreen
         initialLesson={p5.lesson}
@@ -154,17 +171,17 @@ function renderScreen(screen, setScreen, study, p5) {
         studyReady={study.ready}
       />
     );
-    default: return <TodayScreen onStart={() => setScreen("lesson")} />;
+    default: return <TodayScreen study={study} onStart={study.startToday} />;
   }
 }
 
 export default function Prototype() {
   const [activeScreen, setActiveScreen] = useState("today");
-  const [menuOpen, setMenuOpen] = useState(false);
   const [studyReady, setStudyReady] = useState(false);
   const [studyError, setStudyError] = useState("");
   const [initialStudyMode, setInitialStudyMode] = useState("lesson");
   const [p5Lesson, setP5Lesson] = useState(1);
+  const [lessonTab, setLessonTab] = useState("sentences");
 
   React.useEffect(() => {
     let cancelled = false;
@@ -182,18 +199,28 @@ export default function Prototype() {
   }, []);
 
   function navigateTo(screen) {
+    if (screen === "shadowing" || screen === "substitution") {
+      setLessonTab(screen);
+      setActiveScreen("lesson");
+      return;
+    }
+    if (screen === "lesson") setLessonTab("sentences");
     if (screen === "reflex") setInitialStudyMode("lesson");
     if ((screen === "speaking" || screen === "conversation") && p5Lesson < 1) {
       setP5Lesson(1);
     }
     setActiveScreen(screen);
-    setMenuOpen(false);
   }
 
   function startReview() {
     setInitialStudyMode("review");
     setActiveScreen("reflex");
-    setMenuOpen(false);
+  }
+
+  function startToday(screen, lesson) {
+    if (lesson) setP5Lesson(lesson);
+    if (screen === "review") startReview();
+    else navigateTo(screen);
   }
 
   return (
@@ -218,12 +245,6 @@ export default function Prototype() {
             </button>
           ))}
         </nav>
-        <div className="sidebar-footer">
-          <div className="avatar">M</div>
-          <div><b>Mai</b><small>[MOCK] Người học</small></div>
-          <button className="dots-button" onClick={() => setMenuOpen(!menuOpen)} type="button" aria-label="Mở menu người học">···</button>
-          {menuOpen && <div className="mini-menu">Prototype P1 · Chưa có tài khoản</div>}
-        </div>
       </aside>
 
       <div className="app-workspace">
@@ -238,7 +259,7 @@ export default function Prototype() {
                   ? <span className="p5-phase-badge">P3 + P5</span>
                 : activeScreen === "speaking" || activeScreen === "conversation"
                   ? <span className="p5-phase-badge">P5 · REAL REFERENCE</span>
-                : <PrototypeBadge />}
+                : null}
             <OfflineBadge />
             <a className="mic-test-link" href="/mic-test"><Icon name="mic" /><span>Thử micro</span></a>
           </div>
@@ -250,9 +271,11 @@ export default function Prototype() {
             initialMode: initialStudyMode,
             ready: studyReady,
             startReview,
+            startToday,
           }, {
             lesson: p5Lesson,
             setLesson: setP5Lesson,
+            lessonTab,
           })}
         </main>
       </div>

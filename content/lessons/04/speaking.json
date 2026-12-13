@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S40",
+    "prompt": "なんじからですか。",
+    "easy": "くじからです。",
+    "natural": "くじからごじまでです。にちようびはやすみです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Mốc bắt đầu"
+    ],
+    "vi": "Hỏi giờ mở cửa thư viện",
+    "review_status": "draft"
+  },
+  {
+    "id": "S41",
+    "prompt": "なんじまでですか。",
+    "easy": "ろくじまでです。",
+    "natural": "きょうはろくじまでです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Mốc kết thúc"
+    ],
+    "vi": "Đến sáu giờ",
+    "review_status": "draft"
+  },
+  {
+    "id": "S42",
+    "prompt": "どようびもですか。",
+    "easy": "はい、どようびもです。",
+    "natural": "はい、どようびもくじからです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Thêm một ngày tương tự"
+    ],
+    "vi": "Vâng, cả thứ bảy",
+    "review_status": "draft"
+  },
+  {
+    "id": "S43",
+    "prompt": "やすみはなんようびですか。",
+    "easy": "にちようびです。",
+    "natural": "にちようびがやすみです。",
+    "vi": "Nghỉ thứ mấy?",
+    "why": [
+      "が nhấn vào ngày nghỉ cụ thể.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "S44",
+    "prompt": "あしたもくじからですか。",
+    "easy": "いいえ、じゅうじからです。",
+    "natural": "いえ、あしたはじゅうじからです。",
+    "vi": "Ngày mai cũng từ chín giờ à?",
+    "why": [
+      "あしたは cho thấy ngày mai khác hôm nay.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  }
+]

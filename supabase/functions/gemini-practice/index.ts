@@ -45,7 +45,9 @@ Deno.serve(async (request) => {
     });
     if (!userResponse.ok) return json({ error: "unauthorized" }, 401);
     const user = await userResponse.json();
-    if (!user.id || user.is_anonymous) return json({ error: "unauthorized" }, 401);
+    if (!user.id || user.is_anonymous || user.id !== Deno.env.get("NIHONGO_AI_USER_ID")) return json({ error: "owner_only" }, 403);
+    // All provider calls now go through the budgeted route.
+    if (user.id) return json({ error: "use_conversation" }, 410);
 
     const response = await fetch(
       "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S50",
+    "prompt": "どこへいきますか。",
+    "easy": "きょうとへいきます。",
+    "natural": "どようびにともだちとでんしゃできょうとへいきます。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Đánh dấu đích đến"
+    ],
+    "vi": "Nói về chuyến đi Kyoto",
+    "review_status": "draft"
+  },
+  {
+    "id": "S51",
+    "prompt": "なんでいきますか。",
+    "easy": "でんしゃでいきます。",
+    "natural": "きょうとへはでんしゃでいきます。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Phương tiện"
+    ],
+    "vi": "Đi tàu điện",
+    "review_status": "draft"
+  },
+  {
+    "id": "S52",
+    "prompt": "だれといきますか。",
+    "easy": "ともだちといきます。",
+    "natural": "ハノイだいがくのともだちといきます。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Người đi cùng"
+    ],
+    "vi": "Đi cùng bạn",
+    "review_status": "draft"
+  },
+  {
+    "id": "S53",
+    "prompt": "いつきょうとへいきますか。",
+    "easy": "どようびにいきます。",
+    "natural": "こんどのどようびにいきます。",
+    "vi": "Khi nào đi Kyoto?",
+    "why": [
+      "こんどの cho biết thứ Bảy sắp tới.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "S54",
+    "prompt": "バスでいきますか。",
+    "easy": "いいえ、でんしゃでいきます。",
+    "natural": "いえ、でんしゃで。",
+    "vi": "Đi xe buýt à?",
+    "why": [
+      "Lược động từ đã rõ trong câu hỏi.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  }
+]

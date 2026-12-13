@@ -1,0 +1,509 @@
+[
+  {
+    "ja": "にかいです。",
+    "kana": "にかいです。",
+    "vi": "Tầng hai",
+    "intent": "Đáp lời",
+    "tokens": [
+      "に",
+      "かい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0041",
+    "group": "A",
+    "cue": "うりばはなんかいですか。",
+    "variants": [
+      "にかいです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あちらです。",
+    "kana": "あちらです。",
+    "vi": "Đằng kia",
+    "intent": "Đáp lời",
+    "tokens": [
+      "あちら",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0042",
+    "group": "A",
+    "cue": "トイレはどこですか。",
+    "variants": [
+      "あちらです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ごひゃくえんです。",
+    "kana": "ごひゃくえんです。",
+    "vi": "Năm trăm yên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ご",
+      "ひ",
+      "ゃ",
+      "く",
+      "えん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0043",
+    "group": "A",
+    "cue": "これはいくらですか。",
+    "variants": [
+      "ごひゃくえんです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "さんがいです。",
+    "kana": "さんがいです。",
+    "vi": "Tầng ba",
+    "intent": "Đáp lời",
+    "tokens": [
+      "さん",
+      "がい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0044",
+    "group": "A",
+    "cue": "くつはなんかいですか。",
+    "variants": [
+      "さんがいです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いっかいです。",
+    "kana": "いっかいです。",
+    "vi": "Tầng một",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いっか",
+      "い",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0045",
+    "group": "A",
+    "cue": "ここはなんかいですか。",
+    "variants": [
+      "いっかいです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "せんえんです。",
+    "kana": "せんえんです。",
+    "vi": "Một nghìn yên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "せん",
+      "えん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0046",
+    "group": "A",
+    "cue": "このかさは？",
+    "variants": [
+      "せんえんです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいえ、あちらです。",
+    "kana": "いいえ、あちらです。",
+    "vi": "Không, đằng kia",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いいえ",
+      "、",
+      "あちら",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0047",
+    "group": "A",
+    "cue": "レジはこちらですか。",
+    "variants": [
+      "いいえ、あちらです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "こちらです。",
+    "kana": "こちらです。",
+    "vi": "Phía này",
+    "intent": "Đáp lời",
+    "tokens": [
+      "こちら",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0048",
+    "group": "A",
+    "cue": "いりぐちは？",
+    "variants": [
+      "こちらです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、ひゃくえんです。",
+    "kana": "はい、ひゃくえんです。",
+    "vi": "Vâng, một trăm yên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "ひ",
+      "ゃ",
+      "く",
+      "えん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0049",
+    "group": "A",
+    "cue": "このペンもひゃくえんですか。",
+    "variants": [
+      "はい、ひゃくえんです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "レジはなんかいですか。",
+    "kana": "れじはなんかいですか。",
+    "vi": "Quầy thu ngân tầng mấy",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "レジ",
+      "は",
+      "なんか",
+      "い",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0050",
+    "group": "B",
+    "cue": "フロア",
+    "variants": [
+      "レジはなんかいですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "このほんはいくらですか。",
+    "kana": "このほんはいくらですか。",
+    "vi": "Sách này bao nhiêu",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "この",
+      "ほん",
+      "は",
+      "いくら",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0051",
+    "group": "B",
+    "cue": "ねだん",
+    "variants": [
+      "このほんはいくらですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "うりばはあちらです。",
+    "kana": "うりばはあちらです。",
+    "vi": "Quầy hàng đằng kia",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "うり",
+      "ば",
+      "は",
+      "あちら",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0052",
+    "group": "B",
+    "cue": "ばしょ",
+    "variants": [
+      "うりばはあちらです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "くつはにかいです。",
+    "kana": "くつはにかいです。",
+    "vi": "Giày ở tầng hai",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "くつ",
+      "は",
+      "に",
+      "かい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0053",
+    "group": "B",
+    "cue": "あんない",
+    "variants": [
+      "くつはにかいです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ここですか。",
+    "kana": "ここですか。",
+    "vi": "Ở đây à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "ここ",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0054",
+    "group": "B",
+    "cue": "かくにん",
+    "variants": [
+      "ここですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "でぐちはどこですか。",
+    "kana": "でぐちはどこですか。",
+    "vi": "Lối ra ở đâu",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "で",
+      "ぐち",
+      "は",
+      "どこ",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0055",
+    "group": "B",
+    "cue": "でぐち",
+    "variants": [
+      "でぐちはどこですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "このかさ、いくらですか。",
+    "kana": "このかさ、いくらですか。",
+    "vi": "Ô này bao nhiêu",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "この",
+      "かさ",
+      "、",
+      "いくら",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0056",
+    "group": "B",
+    "cue": "かいもの",
+    "variants": [
+      "このかさ、いくらですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "さんがいですか。",
+    "kana": "さんがいですか。",
+    "vi": "Tầng ba à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "さん",
+      "がい",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0057",
+    "group": "B",
+    "cue": "フロアのかくにん",
+    "variants": [
+      "さんがいですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、にかい。",
+    "kana": "あ、にかい。",
+    "vi": "À, tầng hai",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "に",
+      "かい",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0058",
+    "group": "C",
+    "cue": "にかいです。",
+    "variants": [
+      "あ、にかい"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ありがとうございます。",
+    "kana": "ありがとうございます。",
+    "vi": "Xin cảm ơn",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "ありがとう",
+      "ご",
+      "ざ",
+      "い",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0059",
+    "group": "C",
+    "cue": "こちらです。",
+    "variants": [
+      "ありがとうございます"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "えっ、せんえん？",
+    "kana": "えっ、せんえん？",
+    "vi": "Ồ, nghìn yên à",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "えっ",
+      "、",
+      "せん",
+      "えん",
+      "？"
+    ],
+    "audio": "ja-JP",
+    "lesson": 3,
+    "id": "R-0060",
+    "group": "C",
+    "cue": "せんえんです。",
+    "variants": [
+      "えっ、せんえん"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi vị trí quầy hàng",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  }
+]

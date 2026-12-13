@@ -1,5 +1,104 @@
 # Nihongo Speaking
 
+## Bản thử hiện hành · 13/12/2026
+
+Dùng Node 22, chạy `npm.cmd ci` khi cài mới rồi `npm.cmd run dev -- --host localhost --port 3000 --strictPort`. Mở [Hôm nay](http://localhost:3000/today), [Tiến bộ và JLPT](http://localhost:3000/progress) hoặc [Cài đặt](http://localhost:3000/settings). Khách học được khi AI tắt. Nếu đã có dữ liệu ở địa chỉ khác, sao lưu ở đúng địa chỉ trước.
+
+Xem [trạng thái P0–P11](audit/REVIEW-P0-P11.md), [hướng dẫn Vercel](docs/VERCEL.md), [mục 16](docs/MUC-16.md) và [gói duyệt](audit/LOT-1-REVIEW.md). Hiện có 5 bài thử. Kho 1.000 câu cũ không xác nhận đủ 50 bộ bài. Các phần dưới ghi lại những giai đoạn trước.
+
+## P2 · Dữ liệu, tài khoản và sao lưu
+
+- [Mở Cài đặt](http://127.0.0.1:3000/settings) để xem mã kiểm tra dữ liệu, đăng nhập Google, gộp hồ sơ khách hoặc xuất và nhập tệp.
+- [Cài đặt từng bước](docs/P2-SETUP.md) · [SQL P2](supabase/migrations/20261212000000_nihongo_events.sql) · [Báo cáo kiểm thử](audit/PHASE_REPORT_P2.md).
+- Dùng hồ sơ khách không cần cấu hình Supabase. Để chạy lần đầu xem mục 1 của hướng dẫn P2. Khi thử trên máy cũ cần mở đúng địa chỉ và cổng đã học.
+- Thực hiện theo hướng dẫn P2 cho Google PKCE. Các mục P4 và magic link trong tài liệu cũ bên dưới chỉ mô tả phiên bản trước.
+- Màn học [MOCK] chỉ ghi nhận lựa chọn thiết lập và bước học được người dùng xác nhận. Không có kết quả AI hoặc lượt nói giả được ghi tự động.
+
+## P1 · Duyệt 9 màn [MOCK]
+
+1. Mở PowerShell trong thư mục dự án. Cài Node.js 22.15.0 hoặc bản tương thích. Chạy các lệnh sau khi cài mới. Nếu đã có máy chủ chạy đúng phiên bản thì chuyển sang bước 2.
+
+```powershell
+npm.cmd ci
+npm.cmd run dev -- --host 127.0.0.1 --port 3000 --strictPort
+```
+
+2. Mở [Hôm nay](http://127.0.0.1:3000/today) hoặc [thư viện 54 ảnh](http://127.0.0.1:3000/audit/p1/index.html). Bấm biểu tượng trăng để đổi nền. Chọn bài trong thanh trên. Nhãn [MOCK] áp dụng cho toàn bộ dữ liệu và mic mô phỏng. Trang /mic-test vẫn là nơi thử mic thật.
+3. Trên điện thoại, dùng cách chuyển tiếp USB hoặc HTTPS của P0 bên dưới và thay /mic-test bằng /today. Muốn chỉ duyệt giao diện trên Wi-Fi riêng tin cậy, có thể chạy hai lệnh dưới rồi mở địa chỉ Network in ra, thêm /today. Cách này phục vụ bản build cho các máy cùng mạng, không cần quyền micro và không triển khai công khai. Không dùng ở Wi-Fi công cộng. Ctrl+C để dừng.
+
+```powershell
+npm.cmd run build
+npm.cmd run preview -- --port 4173 --strictPort
+```
+
+4. Bấm Luyện nói để chọn màn, Bài học để thử lộ trình, Thêm để vào Ngữ pháp và Từ vựng. Kiểm tra phần chữ Nhật, độ dễ chạm mic và vị trí thanh đáy trong cả hai giao diện. Gửi tên máy, trình duyệt, màn và ảnh nếu có chỗ cần sửa.
+5. Chạy lại kiểm tra tại máy bằng các lệnh sau. Thư viện ảnh cũng mở trực tiếp bằng [tệp HTML](audit/p1/index.html). Bản cũ có thể xem qua /?legacy.
+
+```powershell
+npx.cmd playwright install chromium
+npm.cmd run build
+npm.cmd run audit:p1
+npx.cmd playwright test --workers=1
+```
+
+Xem [báo cáo P1](audit/PHASE_REPORT_P1.md).
+
+## P0 · Thử âm thanh trên laptop
+
+1. Cài Node.js 22.15.0 (bản đã thử trên máy này) từ [Node.js](https://nodejs.org/). Mở PowerShell trong thư mục chứa package.json.
+2. Kiểm tra phiên bản và cài theo tệp khóa nếu chưa có node_modules. Đuôi .cmd giúp chạy khi PowerShell chặn npm.ps1.
+
+```powershell
+node --version
+npm.cmd --version
+npm.cmd ci
+```
+
+3. Khởi động máy chủ cục bộ. Không cần tài khoản, SQL, API key hay .env.local. Không ghi đè .env.local đang có.
+
+```powershell
+npm.cmd run dev -- --host 127.0.0.1 --port 3000 --strictPort
+```
+
+4. Mở [Thử micro](http://127.0.0.1:3000/mic-test) trong Edge hoặc Brave. Nếu máy chủ đã chạy ở cổng này, mở trang luôn. Nhấn Ctrl+C trong cửa sổ chạy Vite khi thử xong.
+5. Chọn từng giọng ja-JP, bấm **Nghe mẫu**. Nếu danh sách trống, ghi “không có”. Bấm mic, cho phép, nói おはようございます。 rồi bấm dừng. Nghe bằng thanh phát hoặc R. Space bật/tắt mic khi con trỏ ngoài ô nhập và nút. Esc hủy.
+6. Bấm **Chép bằng Whisper**. Lần đầu cần mạng để tải mô hình từ Hugging Face và bộ chạy từ CDN. Chép lại thời gian khởi tạo, nhận dạng và tổng. Bấm lần hai trên cùng bản ghi, ghi tổng mới. Đối chiếu chữ và sửa trực tiếp. Tải lại trang sẽ mất bản ghi tạm nếu bạn chưa chọn Lưu bản ghi trên máy.
+7. Nếu đồng ý cho trình duyệt xử lý giọng nói, mở **Thử SpeechRecognition** và nói lượt mới. Có thể bỏ qua. Kiểm tra cả tình huống từ chối quyền mic, nhập tay rồi bật lại quyền trong cài đặt trang.
+
+### Thử trên điện thoại
+
+Địa chỉ 127.0.0.1 trên điện thoại chỉ tới chính điện thoại. HTTP qua IP Wi-Fi thường không cho dùng mic. Chọn một trong các cách sau.
+
+**Android có cáp USB**
+
+1. Giữ Vite chạy như trên. Bật gỡ lỗi USB và kết nối điện thoại với máy tính cá nhân tin cậy. Xác nhận thiết bị trên điện thoại.
+2. Trong Chrome máy tính mở chrome://inspect/#devices, chọn Port forwarding, chuyển cổng 3000 tới 127.0.0.1:3000 rồi bật chuyển tiếp theo [hướng dẫn Chrome](https://developer.chrome.com/docs/devtools/remote-debugging/local-server).
+3. Mở http://localhost:3000/mic-test trong Chrome điện thoại. Lặp lại các bước 5–7. Tắt chuyển tiếp và gỡ lỗi USB sau khi thử.
+
+**iPhone hoặc Android qua HTTPS**
+
+1. Nếu đã có bản HTTPS tin cậy chứa đúng phiên bản này, mở đường dẫn /mic-test trên đó. P0 chưa triển khai lên mạng.
+2. Để thử qua mạng riêng khi đã có chứng chỉ HTTPS được điện thoại tin cậy, đặt các tệp chứng chỉ và khóa ở ngoài repo. Dùng địa chỉ IP có trong chứng chỉ. Xem [mkcert](https://github.com/FiloSottile/mkcert) nếu cần tạo chứng chỉ phát triển. Không chia sẻ khóa riêng, không bỏ qua cảnh báo chứng chỉ.
+3. Chạy bản build trên Wi-Fi riêng. Chỉ chia sẻ thư mục dist qua Vite preview. Nhập IPv4 của laptop và đường dẫn tệp khi được hỏi.
+
+```powershell
+npm.cmd run build
+$env:LAN_IP = Read-Host "IPv4 Wi-Fi laptop"
+$env:TLS_CERT = Read-Host "Duong dan tep chung chi PEM"
+$env:TLS_KEY = Read-Host "Duong dan tep khoa PEM"
+node --input-type=module -e "import {preview} from 'vite'; import {readFileSync as read} from 'node:fs'; const server=await preview({preview:{host:process.env.LAN_IP,port:4173,strictPort:true,https:{cert:read(process.env.TLS_CERT),key:read(process.env.TLS_KEY)}}}); server.printUrls()"
+```
+
+4. Mở địa chỉ HTTPS vừa in, thêm /mic-test trong Safari hoặc Chrome. Lặp lại bước 5–7 và dừng preview bằng Ctrl+C. Cách thử qua HTTPS này CHƯA xác nhận trên điện thoại.
+
+**Mẫu phản hồi** · Máy và trình duyệt … | Giọng ja-JP … | Nghe lại … | Độ dài bản ghi … | Tải … | Nhận dạng … | Tổng lần 1 … | Tổng lần 2 … | Từ chép sai … | SpeechRecognition …
+
+Xem [bảng nguồn](docs/SOURCES.md), [quyết định](docs/DECISIONS.md) và [báo cáo P0](audit/PHASE_REPORT_P0.md).
+
+## Tài liệu cũ của các phiên trước
+
+Các phần dưới mô tả mã đã có, chưa nghiệm thu theo master prompt. Không cần thực hiện cho P0.
+
 ## P7 · 1.000 câu và kiểm tra nói
 
 **Bài học** và **Phản xạ** có nội dung cho cả 50 bài. Mỗi bài có 20 câu giao tiếp
@@ -7,12 +106,20 @@ và một Reference kèm hướng dẫn. Câu mới được lưu theo lô trong
 [`data/sentences`](data/sentences/) và đang ở trạng thái `draft`. Bài 0 về âm
 tiếng Nhật vẫn truy cập được trong **Bài học**.
 
+Màn **Hôm nay** đọc tiến độ cục bộ để mở bước tiếp theo hoặc tiếp tục lượt đang
+luyện. Trong **Bài học**, chọn **Thay thế mẫu** để nói lại 10 câu theo thông tin
+mới, xem câu đối chiếu và tự đánh giá. Kết quả từ 8/10 có thể lưu để hoàn thành
+bước này.
+
+**Tự nói** dùng 50 cảnh minh họa dạng ảnh, tạo bằng ImageGen theo chủ đề từng
+bài. Ảnh nằm trong [`public/scenes`](public/scenes/) và được tải cùng app offline.
+
 Trong **Tiến bộ**, bài kiểm tra nói N5 mở khi Bài 25 đạt “Đã qua” và N4 mở
 khi Bài 50 đạt “Đã qua”. Mỗi bài có phản xạ, nói độc thoại và hội thoại theo
 tình huống. Đồng hồ và kết quả tự đánh giá chạy cục bộ.
 
 ```powershell
-npm run check:p7
+npm run check:p7 -- --media
 npm test
 npm run build
 ```
@@ -30,8 +137,7 @@ tắt, lỗi hoặc quá thời gian chờ.
 3. Cấu hình Supabase frontend như P4, đăng nhập qua **Đồng bộ**, rồi bật AI trong
    màn luyện để kiểm tra. Function xác thực access token qua Supabase Auth.
 
-Lô câu mới dùng [phạm vi ngữ pháp](data/grammar-scope.json) từ bộ 50 Reference.
-[L01–L05](data/sentences/L01-L05.json) gồm 100 câu ở trạng thái `draft`.
+Câu giao tiếp dùng [phạm vi ngữ pháp](data/grammar-scope.json) từ bộ 50 Reference.
 
 ## P3: Phản xạ, ôn tập và offline
 
@@ -81,47 +187,21 @@ thiết bị kia; xác nhận cloud thực tế cần cấu hình Supabase và t
 thiết bị. Kiểm tra offline 30 phút và mobile qua HTTPS vẫn đang chờ chủ dự án
 kiểm tra.
 
-## P2: Bài 0, nội dung 1–5 và luyện nói
+## Bài 0, luyện nói và audio mẫu
 
-Trong màn hình **Bài học**, chọn Bài 0–5 để xem bảng kana, âm đặc biệt, pitch
-accent, 100 câu và năm Reference/Communication Guide. Nội dung câu và hội thoại
-đang ở trạng thái DRAFT. Luyện shadowing có ba nấc; bản ghi micro được so sánh
-giữa các lượt của chính người học, không có điểm phát âm.
+Chọn **Bài 0** để luyện kana, âm đặc biệt và pitch accent. Trong Bài 1–50,
+mỗi câu có nút **Nghe câu**. **Shadowing 3 nấc** gồm nghe toàn đoạn, nghe và
+nhại theo cụm, rồi nói theo cả đoạn. Có thể tự ghi âm và nghe lại.
 
-Audio tham chiếu VOICEVOX chưa được sinh/cài trong dự án. Vì vậy nút nghe mẫu
-đang bị khóa cho tới khi có file audio và thông tin credit. Phần ghi âm yêu cầu
-quyền micro và HTTPS trên điện thoại.
+Audio tạo sẵn bằng VOICEVOX Core. Credit được hiển thị cạnh nút phát.
+**VOICEVOX:四国めたん · VOICEVOX:ずんだもん**.
+[Điều khoản sử dụng giọng](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt)
 
-```powershell
-npm test
-npm run build
-```
+Trong bản build PWA đang có mạng, bấm **Tải audio cho bài này để nghe offline**
+ở bài muốn luyện. Sau khi báo tải xong, có thể mở và nghe lại bài đó offline.
+Ghi âm cần quyền micro và HTTPS trên điện thoại.
 
-## P1: prototype UI
-
-Mở `/` để xem sáu màn hình mẫu: Hôm nay, Bài học, Phản xạ, Tự nói, Hội thoại
-và Tiến bộ. Điều hướng và các lựa chọn chính có thể bấm thử; nội dung mẫu được
-đánh dấu `[MOCK]`. AI và chấm điểm chưa được triển khai.
-
-Trang kiểm tra P0 vẫn truy cập được tại `/mic-test`.
-
-## P0: thử micro, VAD và audio
-
-Yêu cầu: Node.js 20.19+ hoặc 22.12+.
-
-```powershell
-npm install
-npm run dev
-```
-
-Mở địa chỉ localhost mà Vite hiển thị. Cho phép quyền micro, nói câu mẫu,
-kiểm tra thanh tín hiệu và phát lại bản ghi; nút còn lại phát âm thử 440 Hz.
-
-Để thử trên điện thoại, máy tính và điện thoại cần cùng mạng và trình duyệt
-điện thoại phải truy cập trang qua HTTPS. `getUserMedia` thường bị chặn trên
-địa chỉ HTTP dùng IP mạng nội bộ; localhost trên máy tính là ngoại lệ an toàn
-của trình duyệt. Chưa cấu hình chứng chỉ HTTPS trong P0.
-
-Phát hiện giọng nói hiện tại là ngưỡng RMS thử nghiệm, không phải mô hình VAD
-hoàn chỉnh. Âm thanh không gửi lên máy chủ; bản ghi chỉ được giữ trong bộ nhớ
-trình duyệt cho đến khi tải lại trang hoặc đóng tab.
+Để tạo lại audio sau khi chỉnh câu tiếng Nhật, chuẩn bị VOICEVOX Core 0.16.3,
+runtime CPU, từ điển Open JTalk, model `0.vvm` cùng phiên bản và gói Python
+`lameenc==1.8.1`. Chạy
+`python scripts/generate-voicevox.py <thư-mục-model> --lesson <số-bài> --force`.

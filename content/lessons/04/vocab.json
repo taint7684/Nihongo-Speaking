@@ -1,0 +1,106 @@
+[
+  {
+    "id": "V4-0",
+    "ja": "としょかん",
+    "kana": "としょかん",
+    "vi": "thư viện",
+    "intent": "Gọi tên",
+    "tokens": [
+      "と",
+      "しょ",
+      "かん"
+    ],
+    "audio": "ja-JP",
+    "example": "としょかんはくじからです。"
+  },
+  {
+    "id": "V4-1",
+    "ja": "どようび",
+    "kana": "どようび",
+    "vi": "thứ bảy",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ど",
+      "よう",
+      "び"
+    ],
+    "audio": "ja-JP",
+    "example": "はい、どようびもです。"
+  },
+  {
+    "id": "V4-2",
+    "ja": "くじ",
+    "kana": "くじ",
+    "vi": "chín giờ",
+    "intent": "Gọi tên",
+    "tokens": [
+      "くじ"
+    ],
+    "audio": "ja-JP",
+    "example": "くじからです。"
+  },
+  {
+    "id": "V4-3",
+    "ja": "あした",
+    "kana": "あした",
+    "vi": "ngày mai",
+    "intent": "Gọi tên",
+    "tokens": [
+      "あした"
+    ],
+    "audio": "ja-JP",
+    "example": "あしたはじゅうじからです。"
+  },
+  {
+    "id": "V4-4",
+    "ja": "きょう",
+    "kana": "きょう",
+    "vi": "hôm nay",
+    "intent": "Gọi tên",
+    "tokens": [
+      "きょう"
+    ],
+    "audio": "ja-JP",
+    "example": "きょうです。"
+  },
+  {
+    "id": "V4-5",
+    "ja": "ごじ",
+    "kana": "ごじ",
+    "vi": "năm giờ",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ご",
+      "じ"
+    ],
+    "audio": "ja-JP",
+    "example": "ごじまでです。"
+  },
+  {
+    "id": "V4-6",
+    "ja": "にちようび",
+    "kana": "にちようび",
+    "vi": "chủ nhật",
+    "intent": "Gọi tên",
+    "tokens": [
+      "に",
+      "ちよ",
+      "う",
+      "び"
+    ],
+    "audio": "ja-JP",
+    "example": "にちようびはやすみです。"
+  },
+  {
+    "id": "V4-7",
+    "ja": "やすみ",
+    "kana": "やすみ",
+    "vi": "ngày nghỉ",
+    "intent": "Gọi tên",
+    "tokens": [
+      "やすみ"
+    ],
+    "audio": "ja-JP",
+    "example": "にちようびはやすみです。"
+  }
+]

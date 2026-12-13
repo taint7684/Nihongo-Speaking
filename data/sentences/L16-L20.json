@@ -15,7 +15,7 @@
       "家を出ます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -36,7 +36,7 @@
       "駅へ行きます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -57,7 +57,7 @@
       "席に座ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -78,7 +78,7 @@
       "電車に乗ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -99,7 +99,7 @@
       "仕事を始めます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -120,7 +120,7 @@
       "家を出ます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -141,7 +141,7 @@
       "駅へ行きます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -162,7 +162,7 @@
       "席に座ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -183,7 +183,7 @@
       "電車に乗ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -204,7 +204,7 @@
       "仕事を始めます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -225,7 +225,7 @@
       "家を出ます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -246,7 +246,7 @@
       "駅へ行きます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -267,7 +267,7 @@
       "席に座ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -288,7 +288,7 @@
       "電車に乗ります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -309,7 +309,7 @@
       "仕事を始めます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -320,7 +320,7 @@
     "level": "N5",
     "ja": "この部屋は静かで、明るいです。",
     "kana": "このへやはしずかで、あかるいです。",
-    "vi": "căn phòng này yên tĩnh và sáng.",
+    "vi": "Căn phòng này yên tĩnh và sáng.",
     "situation_ja": "朝から大学へ",
     "register": "polite",
     "grammar": [
@@ -330,7 +330,7 @@
       "明るいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -341,7 +341,7 @@
     "level": "N5",
     "ja": "この駅は便利で、広いです。",
     "kana": "このえきはべんりで、ひろいです。",
-    "vi": "nhà ga này tiện lợi và rộng.",
+    "vi": "Nhà ga này tiện lợi và rộng.",
     "situation_ja": "朝から大学へ",
     "register": "polite",
     "grammar": [
@@ -351,7 +351,7 @@
       "広いです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -362,7 +362,7 @@
     "level": "N5",
     "ja": "この待合室はきれいで、静かです。",
     "kana": "このまちあいしつはきれいで、しずかです。",
-    "vi": "phòng chờ này sạch đẹp và yên tĩnh.",
+    "vi": "Phòng chờ này sạch đẹp và yên tĩnh.",
     "situation_ja": "朝から大学へ",
     "register": "polite",
     "grammar": [
@@ -372,7 +372,7 @@
       "静かです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -383,7 +383,7 @@
     "level": "N5",
     "ja": "この劇場は有名で、新しいです。",
     "kana": "このげきじょうはゆうめいで、あたらしいです。",
-    "vi": "nhà hát này nổi tiếng và mới.",
+    "vi": "Nhà hát này nổi tiếng và mới.",
     "situation_ja": "朝から大学へ",
     "register": "polite",
     "grammar": [
@@ -393,7 +393,7 @@
       "新しいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -404,7 +404,7 @@
     "level": "N5",
     "ja": "この市場はにぎやかで、おもしろいです。",
     "kana": "このいちばはにぎやかで、おもしろいです。",
-    "vi": "chợ này nhộn nhịp và thú vị.",
+    "vi": "Chợ này nhộn nhịp và thú vị.",
     "situation_ja": "朝から大学へ",
     "register": "polite",
     "grammar": [
@@ -414,7 +414,7 @@
       "おもしろいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L16-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -435,7 +435,7 @@
       "今日は走らないでください"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -456,7 +456,7 @@
       "今日はお酒を飲まないでください"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -477,7 +477,7 @@
       "今日はここで待たないでください"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -498,7 +498,7 @@
       "今日は薬を変えないでください"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -519,7 +519,7 @@
       "今日は外へ出ないでください"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -540,7 +540,7 @@
       "薬を飲まなければなりません"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -561,7 +561,7 @@
       "予約をしなければなりません"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -582,7 +582,7 @@
       "体温を測らなければなりません"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -603,7 +603,7 @@
       "保険証を見せなければなりません"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -624,7 +624,7 @@
       "受付へ行かなければなりません"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -645,7 +645,7 @@
       "今日は薬を飲まなくてもいいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -666,7 +666,7 @@
       "今日は予約をしなくてもいいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -687,7 +687,7 @@
       "今日は体温を測らなくてもいいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -708,7 +708,7 @@
       "今日は保険証を見せなくてもいいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -729,7 +729,7 @@
       "今日は受付へ行かなくてもいいです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -750,7 +750,7 @@
       "走らなくてもいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -771,7 +771,7 @@
       "お酒を飲まなくてもいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -792,7 +792,7 @@
       "ここで待たなくてもいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -813,7 +813,7 @@
       "薬を変えなくてもいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -834,7 +834,7 @@
       "外へ出なくてもいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L17-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -855,7 +855,7 @@
       "趣味は本を読むことです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -876,7 +876,7 @@
       "趣味は写真を撮ることです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -897,7 +897,7 @@
       "趣味はピアノを弾くことです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -918,7 +918,7 @@
       "趣味は泳ぐことです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -939,7 +939,7 @@
       "趣味は絵を描くことです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -960,7 +960,7 @@
       "図書館で本を読むことができます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -981,7 +981,7 @@
       "公園で写真を撮ることができます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1002,7 +1002,7 @@
       "音楽室でピアノを弾くことができます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1023,7 +1023,7 @@
       "市民プールで泳ぐことができます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1044,7 +1044,7 @@
       "教室で絵を描くことができます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1065,7 +1065,7 @@
       "図書館で本を読むことができますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1086,7 +1086,7 @@
       "公園で写真を撮ることができますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1107,7 +1107,7 @@
       "音楽室でピアノを弾くことができますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1128,7 +1128,7 @@
       "市民プールで泳ぐことができますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1149,7 +1149,7 @@
       "教室で絵を描くことができますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1170,7 +1170,7 @@
       "少し休みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1191,7 +1191,7 @@
       "少し休みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1212,7 +1212,7 @@
       "少し休みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1233,7 +1233,7 @@
       "少し休みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1254,7 +1254,7 @@
       "少し休みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L18-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1275,7 +1275,7 @@
       "温泉に入ったことがありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1296,7 +1296,7 @@
       "山に登ったことがありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1317,7 +1317,7 @@
       "海で泳いだことがありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1338,7 +1338,7 @@
       "弁当を作ったことがありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1359,7 +1359,7 @@
       "映画を見たことがありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1380,7 +1380,7 @@
       "そばを食べたことがあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1401,7 +1401,7 @@
       "写真を撮ったことがあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1422,7 +1422,7 @@
       "浜辺を歩いたことがあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1443,7 +1443,7 @@
       "公園へ行ったことがあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1464,7 +1464,7 @@
       "買い物をしたことがあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1485,7 +1485,7 @@
       "そばを食べたりします"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1506,7 +1506,7 @@
       "写真を撮ったりします"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1527,7 +1527,7 @@
       "浜辺を歩いたりします"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1548,7 +1548,7 @@
       "公園へ行ったりします"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1569,7 +1569,7 @@
       "買い物をしたりします"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1590,7 +1590,7 @@
       "少し元気になります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1611,7 +1611,7 @@
       "少し上手になります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1632,7 +1632,7 @@
       "少し静かになります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1653,7 +1653,7 @@
       "少し便利になります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1674,7 +1674,7 @@
       "少しにぎやかになります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L19-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1695,7 +1695,7 @@
       "映画を見ない"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1716,7 +1716,7 @@
       "ゲームをしない"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1737,7 +1737,7 @@
       "お茶を飲まない"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1758,7 +1758,7 @@
       "散歩しない"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1779,7 +1779,7 @@
       "昼ごはんを食べない"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1800,7 +1800,7 @@
       "日曜は映画だよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1821,7 +1821,7 @@
       "日曜はゲームだよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1842,7 +1842,7 @@
       "日曜はお茶だよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1863,7 +1863,7 @@
       "日曜は散歩だよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1884,7 +1884,7 @@
       "日曜は昼ごはんだよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1905,7 +1905,7 @@
       "映画は何時"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1926,7 +1926,7 @@
       "ゲームは何時"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1947,7 +1947,7 @@
       "お茶は何時"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1968,7 +1968,7 @@
       "散歩は何時"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1989,7 +1989,7 @@
       "昼ごはんは何時"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2010,7 +2010,7 @@
       "今日は映画を見ないよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2031,7 +2031,7 @@
       "今日はゲームをしないよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2052,7 +2052,7 @@
       "今日はお茶を飲まないよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2073,7 +2073,7 @@
       "今日は散歩しないよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2094,7 +2094,7 @@
       "今日は昼ごはんを食べないよ"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L20-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"

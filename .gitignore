@@ -3,3 +3,11 @@ dist/
 .env
 .env.*
 !.env.example
+.vercel/
+test-results/
+playwright-report/
+audit/*-run.txt
+audit/course/*.png
+audit/release/*.png
+audit/course-data-incomplete.js.txt
+public/scenes/*.jpg

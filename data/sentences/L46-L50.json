@@ -215,7 +215,7 @@
     "level": "N4",
     "ja": "会議が終わったばかりです。",
     "kana": "かいぎがおわったばかりです。",
-    "vi": "Vừa mới cuộc họp kết thúc.",
+    "vi": "Cuộc họp vừa kết thúc.",
     "situation_ja": "会議の進み方",
     "register": "polite",
     "grammar": [
@@ -299,7 +299,7 @@
     "level": "N4",
     "ja": "電話が終わったばかりです。",
     "kana": "でんわがおわったばかりです。",
-    "vi": "Vừa mới cuộc gọi kết thúc.",
+    "vi": "Cuộc gọi vừa kết thúc.",
     "situation_ja": "会議の進み方",
     "register": "polite",
     "grammar": [
@@ -1275,7 +1275,7 @@
     "level": "N4",
     "ja": "田村様は受付にいらっしゃいます。",
     "kana": "たむらさまはうけつけにいらっしゃいます。",
-    "vi": "quý khách Tamura đang ở lễ tân ạ.",
+    "vi": "Quý khách Tamura đang ở lễ tân ạ.",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1297,7 +1297,7 @@
     "level": "N4",
     "ja": "小野様はロビーにいらっしゃいます。",
     "kana": "おのさまはろびーにいらっしゃいます。",
-    "vi": "quý khách Ono đang ở sảnh ạ.",
+    "vi": "Quý khách Ono đang ở sảnh ạ.",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1319,7 +1319,7 @@
     "level": "N4",
     "ja": "松本様は会議室にいらっしゃいます。",
     "kana": "まつもとさまはかいぎしつにいらっしゃいます。",
-    "vi": "quý khách Matsumoto đang ở phòng họp ạ.",
+    "vi": "Quý khách Matsumoto đang ở phòng họp ạ.",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1341,7 +1341,7 @@
     "level": "N4",
     "ja": "石田様は入口にいらっしゃいます。",
     "kana": "いしださまはいりぐちにいらっしゃいます。",
-    "vi": "quý khách Ishida đang ở lối vào ạ.",
+    "vi": "Quý khách Ishida đang ở lối vào ạ.",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1363,7 +1363,7 @@
     "level": "N4",
     "ja": "川島様は応接室にいらっしゃいます。",
     "kana": "かわしまさまはおうせつしつにいらっしゃいます。",
-    "vi": "quý khách Kawashima đang ở phòng tiếp khách ạ.",
+    "vi": "Quý khách Kawashima đang ở phòng tiếp khách ạ.",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1385,7 +1385,7 @@
     "level": "N4",
     "ja": "田村様は何時にいらっしゃいますか。",
     "kana": "たむらさまはなんじにいらっしゃいますか。",
-    "vi": "quý khách Tamura đến lúc mấy giờ ạ?",
+    "vi": "Quý khách Tamura đến lúc mấy giờ ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1406,7 +1406,7 @@
     "level": "N4",
     "ja": "小野様は何時にいらっしゃいますか。",
     "kana": "おのさまはなんじにいらっしゃいますか。",
-    "vi": "quý khách Ono đến lúc mấy giờ ạ?",
+    "vi": "Quý khách Ono đến lúc mấy giờ ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1427,7 +1427,7 @@
     "level": "N4",
     "ja": "松本様は何時にいらっしゃいますか。",
     "kana": "まつもとさまはなんじにいらっしゃいますか。",
-    "vi": "quý khách Matsumoto đến lúc mấy giờ ạ?",
+    "vi": "Quý khách Matsumoto đến lúc mấy giờ ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1448,7 +1448,7 @@
     "level": "N4",
     "ja": "石田様は何時にいらっしゃいますか。",
     "kana": "いしださまはなんじにいらっしゃいますか。",
-    "vi": "quý khách Ishida đến lúc mấy giờ ạ?",
+    "vi": "Quý khách Ishida đến lúc mấy giờ ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1469,7 +1469,7 @@
     "level": "N4",
     "ja": "川島様は何時にいらっしゃいますか。",
     "kana": "かわしまさまはなんじにいらっしゃいますか。",
-    "vi": "quý khách Kawashima đến lúc mấy giờ ạ?",
+    "vi": "Quý khách Kawashima đến lúc mấy giờ ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1490,7 +1490,7 @@
     "level": "N4",
     "ja": "田村様はもうお帰りですか。",
     "kana": "たむらさまはもうおかえりですか。",
-    "vi": "quý khách Tamura đã về chưa ạ?",
+    "vi": "Quý khách Tamura đã về chưa ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1511,7 +1511,7 @@
     "level": "N4",
     "ja": "小野様はもうお待ちですか。",
     "kana": "おのさまはもうおまちですか。",
-    "vi": "quý khách Ono đã đợi chưa ạ?",
+    "vi": "Quý khách Ono đã đợi chưa ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1532,7 +1532,7 @@
     "level": "N4",
     "ja": "松本様はもうお使いですか。",
     "kana": "まつもとさまはもうおつかいですか。",
-    "vi": "quý khách Matsumoto đã dùng chưa ạ?",
+    "vi": "Quý khách Matsumoto đã dùng chưa ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1553,7 +1553,7 @@
     "level": "N4",
     "ja": "石田様はもうお出かけですか。",
     "kana": "いしださまはもうおでかけですか。",
-    "vi": "quý khách Ishida đã đi ra ngoài chưa ạ?",
+    "vi": "Quý khách Ishida đã đi ra ngoài chưa ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [
@@ -1574,7 +1574,7 @@
     "level": "N4",
     "ja": "川島様はもうお持ちですか。",
     "kana": "かわしまさまはもうおもちですか。",
-    "vi": "quý khách Kawashima đã mang theo chưa ạ?",
+    "vi": "Quý khách Kawashima đã mang theo chưa ạ?",
     "situation_ja": "会社でお客様を迎えます",
     "register": "honorific",
     "grammar": [

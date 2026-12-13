@@ -1060,7 +1060,7 @@
     "level": "N5",
     "ja": "その店は高くないです。",
     "kana": "そのみせはたかくないです。",
-    "vi": "cửa hàng đó không đắt.",
+    "vi": "Cửa hàng đó không đắt.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1081,7 +1081,7 @@
     "level": "N5",
     "ja": "その町は大きくないです。",
     "kana": "そのまちはおおきくないです。",
-    "vi": "thị trấn đó không lớn.",
+    "vi": "Thị trấn đó không lớn.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1102,7 +1102,7 @@
     "level": "N5",
     "ja": "その通りは長くないです。",
     "kana": "そのとおりはながくないです。",
-    "vi": "con phố đó không dài.",
+    "vi": "Con phố đó không dài.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1123,7 +1123,7 @@
     "level": "N5",
     "ja": "その公園は遠くないです。",
     "kana": "そのこうえんはとおくないです。",
-    "vi": "công viên đó không xa.",
+    "vi": "Công viên đó không xa.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1144,7 +1144,7 @@
     "level": "N5",
     "ja": "その市場は古くないです。",
     "kana": "そのいちばはふるくないです。",
-    "vi": "chợ đó không cũ.",
+    "vi": "Chợ đó không cũ.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1165,7 +1165,7 @@
     "level": "N5",
     "ja": "この店はとても広いです。",
     "kana": "このみせはとてもひろいです。",
-    "vi": "cửa hàng này rất rộng.",
+    "vi": "Cửa hàng này rất rộng.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1186,7 +1186,7 @@
     "level": "N5",
     "ja": "この町はとても明るいです。",
     "kana": "このまちはとてもあかるいです。",
-    "vi": "thị trấn này rất sáng.",
+    "vi": "Thị trấn này rất sáng.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1207,7 +1207,7 @@
     "level": "N5",
     "ja": "この通りはとてもきれいです。",
     "kana": "このとおりはとてもきれいです。",
-    "vi": "con phố này rất đẹp.",
+    "vi": "Con phố này rất đẹp.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1228,7 +1228,7 @@
     "level": "N5",
     "ja": "この公園はとても静かです。",
     "kana": "このこうえんはとてもしずかです。",
-    "vi": "công viên này rất yên tĩnh.",
+    "vi": "Công viên này rất yên tĩnh.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1249,7 +1249,7 @@
     "level": "N5",
     "ja": "この市場はとてもにぎやかです。",
     "kana": "このいちばはとてもにぎやかです。",
-    "vi": "chợ này rất nhộn nhịp.",
+    "vi": "Chợ này rất nhộn nhịp.",
     "situation_ja": "町と食べ物",
     "register": "polite",
     "grammar": [
@@ -1700,7 +1700,7 @@
     "level": "N5",
     "ja": "書類は受付にあります。",
     "kana": "しょるいはうけつけにあります。",
-    "vi": "hồ sơ ở quầy lễ tân.",
+    "vi": "Hồ sơ ở quầy lễ tân.",
     "situation_ja": "事務所の人と物",
     "register": "polite",
     "grammar": [
@@ -1721,7 +1721,7 @@
     "level": "N5",
     "ja": "鍵は事務室にあります。",
     "kana": "かぎはじむしつにあります。",
-    "vi": "chìa khóa ở văn phòng.",
+    "vi": "Chìa khóa ở văn phòng.",
     "situation_ja": "事務所の人と物",
     "register": "polite",
     "grammar": [
@@ -1742,7 +1742,7 @@
     "level": "N5",
     "ja": "印鑑は会議室にあります。",
     "kana": "いんかんはかいぎしつにあります。",
-    "vi": "con dấu ở phòng họp.",
+    "vi": "Con dấu ở phòng họp.",
     "situation_ja": "事務所の人と物",
     "register": "polite",
     "grammar": [
@@ -1763,7 +1763,7 @@
     "level": "N5",
     "ja": "予定表は休憩室にあります。",
     "kana": "よていひょうはきゅうけいしつにあります。",
-    "vi": "bảng lịch ở phòng nghỉ.",
+    "vi": "Bảng lịch ở phòng nghỉ.",
     "situation_ja": "事務所の人と物",
     "register": "polite",
     "grammar": [
@@ -1784,7 +1784,7 @@
     "level": "N5",
     "ja": "案内図は入口にあります。",
     "kana": "あんないずはいりぐちにあります。",
-    "vi": "sơ đồ ở lối vào.",
+    "vi": "Sơ đồ ở lối vào.",
     "situation_ja": "事務所の人と物",
     "register": "polite",
     "grammar": [

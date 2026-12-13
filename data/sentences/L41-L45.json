@@ -110,7 +110,7 @@
     "level": "N4",
     "ja": "先生が相談に乗ってくださいました。",
     "kana": "せんせいがそうだんにのってくださいました。",
-    "vi": "giáo viên đã lắng nghe và góp ý cho tôi.",
+    "vi": "Giáo viên đã lắng nghe và góp ý cho tôi.",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -131,7 +131,7 @@
     "level": "N4",
     "ja": "先輩が道を教えてくださいました。",
     "kana": "せんぱいがみちをおしえてくださいました。",
-    "vi": "anh chị khóa trên đã chỉ đường cho tôi.",
+    "vi": "Anh chị khóa trên đã chỉ đường cho tôi.",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -152,7 +152,7 @@
     "level": "N4",
     "ja": "部長が資料を送ってくださいました。",
     "kana": "ぶちょうがしりょうをおくってくださいました。",
-    "vi": "trưởng phòng đã gửi tài liệu cho tôi.",
+    "vi": "Trưởng phòng đã gửi tài liệu cho tôi.",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -173,7 +173,7 @@
     "level": "N4",
     "ja": "お客様が電話してくださいました。",
     "kana": "おきゃくさまがでんわしてくださいました。",
-    "vi": "khách hàng đã gọi điện cho tôi.",
+    "vi": "Khách hàng đã gọi điện cho tôi.",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -194,7 +194,7 @@
     "level": "N4",
     "ja": "校長先生が来てくださいました。",
     "kana": "こうちょうせんせいがきてくださいました。",
-    "vi": "hiệu trưởng đã đến cho tôi.",
+    "vi": "Hiệu trưởng đã đến cho tôi.",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -215,7 +215,7 @@
     "level": "N4",
     "ja": "先生が相談に乗ってくださいますか。",
     "kana": "せんせいがそうだんにのってくださいますか。",
-    "vi": "giáo viên sẽ lắng nghe và góp ý cho tôi ạ?",
+    "vi": "Giáo viên sẽ lắng nghe và góp ý cho tôi ạ?",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -236,7 +236,7 @@
     "level": "N4",
     "ja": "先輩が道を教えてくださいますか。",
     "kana": "せんぱいがみちをおしえてくださいますか。",
-    "vi": "anh chị khóa trên sẽ chỉ đường cho tôi ạ?",
+    "vi": "Anh chị khóa trên sẽ chỉ đường cho tôi ạ?",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -257,7 +257,7 @@
     "level": "N4",
     "ja": "部長が資料を送ってくださいますか。",
     "kana": "ぶちょうがしりょうをおくってくださいますか。",
-    "vi": "trưởng phòng sẽ gửi tài liệu cho tôi ạ?",
+    "vi": "Trưởng phòng sẽ gửi tài liệu cho tôi ạ?",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -278,7 +278,7 @@
     "level": "N4",
     "ja": "お客様が電話してくださいますか。",
     "kana": "おきゃくさまがでんわしてくださいますか。",
-    "vi": "khách hàng sẽ gọi điện cho tôi ạ?",
+    "vi": "Khách hàng sẽ gọi điện cho tôi ạ?",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -299,7 +299,7 @@
     "level": "N4",
     "ja": "校長先生が来てくださいますか。",
     "kana": "こうちょうせんせいがきてくださいますか。",
-    "vi": "hiệu trưởng sẽ đến cho tôi ạ?",
+    "vi": "Hiệu trưởng sẽ đến cho tôi ạ?",
     "situation_ja": "先生とお祝い",
     "register": "humble",
     "grammar": [
@@ -635,7 +635,7 @@
     "level": "N4",
     "ja": "電子辞書は記事を読むのに便利です。",
     "kana": "でんしじしょはきじをよむのにべんりです。",
-    "vi": "từ điển điện tử tiện để đọc bài báo.",
+    "vi": "Từ điển điện tử tiện để đọc bài báo.",
     "situation_ja": "留学の準備",
     "register": "polite",
     "grammar": [
@@ -656,7 +656,7 @@
     "level": "N4",
     "ja": "録音機は発音を確認するのに便利です。",
     "kana": "ろくおんきははつおんをかくにんするのにべんりです。",
-    "vi": "máy ghi âm tiện để kiểm tra cách phát âm.",
+    "vi": "Máy ghi âm tiện để kiểm tra cách phát âm.",
     "situation_ja": "留学の準備",
     "register": "polite",
     "grammar": [
@@ -677,7 +677,7 @@
     "level": "N4",
     "ja": "地図のアプリは道を調べるのに便利です。",
     "kana": "ちずのあぷりはみちをしらべるのにべんりです。",
-    "vi": "ứng dụng bản đồ tiện để tra đường.",
+    "vi": "Ứng dụng bản đồ tiện để tra đường.",
     "situation_ja": "留学の準備",
     "register": "polite",
     "grammar": [
@@ -698,7 +698,7 @@
     "level": "N4",
     "ja": "手帳は予定を確認するのに便利です。",
     "kana": "てちょうはよていをかくにんするのにべんりです。",
-    "vi": "sổ tay tiện để xem lại lịch.",
+    "vi": "Sổ tay tiện để xem lại lịch.",
     "situation_ja": "留学の準備",
     "register": "polite",
     "grammar": [
@@ -719,7 +719,7 @@
     "level": "N4",
     "ja": "辞書は例を探すのに便利です。",
     "kana": "じしょはれいをさがすのにべんりです。",
-    "vi": "từ điển tiện để tìm ví dụ.",
+    "vi": "Từ điển tiện để tìm ví dụ.",
     "situation_ja": "留学の準備",
     "register": "polite",
     "grammar": [
@@ -845,7 +845,7 @@
     "level": "N4",
     "ja": "スープはおいしそうです。",
     "kana": "すーぷはおいしそうです。",
-    "vi": "súp trông có vẻ ngon.",
+    "vi": "Súp trông có vẻ ngon.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -866,7 +866,7 @@
     "level": "N4",
     "ja": "飲み物は冷たそうです。",
     "kana": "のみものはつめたそうです。",
-    "vi": "đồ uống trông có vẻ lạnh.",
+    "vi": "Đồ uống trông có vẻ lạnh.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -887,7 +887,7 @@
     "level": "N4",
     "ja": "カレーは辛そうです。",
     "kana": "かれーはからそうです。",
-    "vi": "cà ri trông có vẻ cay.",
+    "vi": "Cà ri trông có vẻ cay.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -908,7 +908,7 @@
     "level": "N4",
     "ja": "弁当は安そうです。",
     "kana": "べんとうはやすそうです。",
-    "vi": "cơm hộp trông có vẻ rẻ.",
+    "vi": "Cơm hộp trông có vẻ rẻ.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -929,7 +929,7 @@
     "level": "N4",
     "ja": "このケーキは甘そうです。",
     "kana": "このけーきはあまそうです。",
-    "vi": "bánh này trông có vẻ ngọt.",
+    "vi": "Bánh này trông có vẻ ngọt.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -950,7 +950,7 @@
     "level": "N4",
     "ja": "この写真のスープはおいしそうです。",
     "kana": "このしゃしんのすーぷはおいしそうです。",
-    "vi": "súp trong ảnh này có vẻ ngon.",
+    "vi": "Súp trong ảnh này có vẻ ngon.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -971,7 +971,7 @@
     "level": "N4",
     "ja": "この写真の飲み物は冷たそうです。",
     "kana": "このしゃしんののみものはつめたそうです。",
-    "vi": "đồ uống trong ảnh này có vẻ lạnh.",
+    "vi": "Đồ uống trong ảnh này có vẻ lạnh.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -992,7 +992,7 @@
     "level": "N4",
     "ja": "この写真のカレーは辛そうです。",
     "kana": "このしゃしんのかれーはからそうです。",
-    "vi": "cà ri trong ảnh này có vẻ cay.",
+    "vi": "Cà ri trong ảnh này có vẻ cay.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1013,7 +1013,7 @@
     "level": "N4",
     "ja": "この写真の弁当は安そうです。",
     "kana": "このしゃしんのべんとうはやすそうです。",
-    "vi": "cơm hộp trong ảnh này có vẻ rẻ.",
+    "vi": "Cơm hộp trong ảnh này có vẻ rẻ.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1034,7 +1034,7 @@
     "level": "N4",
     "ja": "この写真のケーキは甘そうです。",
     "kana": "このしゃしんのけーきはあまそうです。",
-    "vi": "bánh này trong ảnh này có vẻ ngọt.",
+    "vi": "Bánh này trong ảnh này có vẻ ngọt.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1055,7 +1055,7 @@
     "level": "N4",
     "ja": "もうすぐ雨が降りそうです。",
     "kana": "もうすぐあめがふりそうです。",
-    "vi": "Xem chừng sắp trời mưa.",
+    "vi": "Xem chừng trời sắp mưa.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1076,7 +1076,7 @@
     "level": "N4",
     "ja": "もうすぐ風が強くなりそうです。",
     "kana": "もうすぐかぜがつよくなりそうです。",
-    "vi": "Xem chừng sắp gió mạnh lên.",
+    "vi": "Xem chừng gió sắp mạnh lên.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1097,7 +1097,7 @@
     "level": "N4",
     "ja": "もうすぐ雪が降りそうです。",
     "kana": "もうすぐゆきがふりそうです。",
-    "vi": "Xem chừng sắp tuyết rơi.",
+    "vi": "Xem chừng tuyết sắp rơi.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1118,7 +1118,7 @@
     "level": "N4",
     "ja": "もうすぐ電車が遅れそうです。",
     "kana": "もうすぐでんしゃがおくれそうです。",
-    "vi": "Xem chừng sắp tàu đến muộn.",
+    "vi": "Xem chừng tàu sắp đến muộn.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1139,7 +1139,7 @@
     "level": "N4",
     "ja": "もうすぐ店が混みそうです。",
     "kana": "もうすぐみせがこみそうです。",
-    "vi": "Xem chừng sắp cửa hàng đông lên.",
+    "vi": "Xem chừng cửa hàng sắp đông lên.",
     "situation_ja": "昼ごはんと空の様子",
     "register": "polite",
     "grammar": [
@@ -1265,7 +1265,7 @@
     "level": "N4",
     "ja": "この椅子は高すぎます。",
     "kana": "このいすはたかすぎます。",
-    "vi": "ghế này cao quá.",
+    "vi": "Ghế này cao quá.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1286,7 +1286,7 @@
     "level": "N4",
     "ja": "この机は大きすぎます。",
     "kana": "このつくえはおおきすぎます。",
-    "vi": "bàn này to quá.",
+    "vi": "Bàn này to quá.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1307,7 +1307,7 @@
     "level": "N4",
     "ja": "このかばんは重すぎます。",
     "kana": "このかばんはおもすぎます。",
-    "vi": "túi này nặng quá.",
+    "vi": "Túi này nặng quá.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1328,7 +1328,7 @@
     "level": "N4",
     "ja": "このスープは熱すぎます。",
     "kana": "このすーぷはあつすぎます。",
-    "vi": "súp này nóng quá.",
+    "vi": "Súp này nóng quá.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1349,7 +1349,7 @@
     "level": "N4",
     "ja": "この部屋は暗すぎます。",
     "kana": "このへやはくらすぎます。",
-    "vi": "phòng này tối quá.",
+    "vi": "Phòng này tối quá.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1370,7 +1370,7 @@
     "level": "N4",
     "ja": "この椅子は座りやすいです。",
     "kana": "このいすはすわりやすいです。",
-    "vi": "ghế này dễ ngồi.",
+    "vi": "Ghế này dễ ngồi.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1391,7 +1391,7 @@
     "level": "N4",
     "ja": "この机は使いやすいです。",
     "kana": "このつくえはつかいやすいです。",
-    "vi": "bàn này dễ dùng.",
+    "vi": "Bàn này dễ dùng.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1412,7 +1412,7 @@
     "level": "N4",
     "ja": "このかばんは持ちやすいです。",
     "kana": "このかばんはもちやすいです。",
-    "vi": "túi này dễ xách.",
+    "vi": "Túi này dễ xách.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1433,7 +1433,7 @@
     "level": "N4",
     "ja": "このスープは飲みやすいです。",
     "kana": "このすーぷはのみやすいです。",
-    "vi": "súp này dễ uống.",
+    "vi": "Súp này dễ uống.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [
@@ -1454,7 +1454,7 @@
     "level": "N4",
     "ja": "この部屋は片付けやすいです。",
     "kana": "このへやはかたづけやすいです。",
-    "vi": "phòng này dễ dọn.",
+    "vi": "Phòng này dễ dọn.",
     "situation_ja": "買い物と部屋の準備",
     "register": "polite",
     "grammar": [

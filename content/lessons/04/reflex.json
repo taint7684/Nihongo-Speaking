@@ -1,0 +1,525 @@
+[
+  {
+    "ja": "くじからです。",
+    "kana": "くじからです。",
+    "vi": "Từ chín giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "くじ",
+      "から",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0061",
+    "group": "A",
+    "cue": "なんじからですか。",
+    "variants": [
+      "くじからです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ろくじまでです。",
+    "kana": "ろくじまでです。",
+    "vi": "Đến sáu giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ろ",
+      "くじ",
+      "まで",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0062",
+    "group": "A",
+    "cue": "なんじまでですか。",
+    "variants": [
+      "ろくじまでです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、どようびもです。",
+    "kana": "はい、どようびもです。",
+    "vi": "Vâng, cả thứ bảy",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "ど",
+      "よう",
+      "び",
+      "も",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0063",
+    "group": "A",
+    "cue": "どようびもですか。",
+    "variants": [
+      "はい、どようびもです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "げつようびです。",
+    "kana": "げつようびです。",
+    "vi": "Thứ hai",
+    "intent": "Đáp lời",
+    "tokens": [
+      "げ",
+      "つ",
+      "よう",
+      "び",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0064",
+    "group": "A",
+    "cue": "やすみはいつですか。",
+    "variants": [
+      "げつようびです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "よじです。",
+    "kana": "よじです。",
+    "vi": "Bốn giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "よ",
+      "じ",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0065",
+    "group": "A",
+    "cue": "いまなんじですか。",
+    "variants": [
+      "よじです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "にちようびはやすみです。",
+    "kana": "にちようびはやすみです。",
+    "vi": "Chủ nhật nghỉ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "に",
+      "ちよ",
+      "う",
+      "び",
+      "は",
+      "やすみ",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0066",
+    "group": "A",
+    "cue": "にちようびも？",
+    "variants": [
+      "にちようびはやすみです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ごじまでです。",
+    "kana": "ごじまでです。",
+    "vi": "Đến năm giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ご",
+      "じ",
+      "まで",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0067",
+    "group": "A",
+    "cue": "きょうはなんじまで？",
+    "variants": [
+      "ごじまでです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あしたはじゅうじからです。",
+    "kana": "あしたはじゅうじからです。",
+    "vi": "Mai từ mười giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "あした",
+      "は",
+      "じゅう",
+      "じ",
+      "から",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0068",
+    "group": "A",
+    "cue": "あしたもくじからですか。",
+    "variants": [
+      "あしたはじゅうじからです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "きんようびです。",
+    "kana": "きんようびです。",
+    "vi": "Thứ sáu",
+    "intent": "Đáp lời",
+    "tokens": [
+      "きん",
+      "よう",
+      "び",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0069",
+    "group": "A",
+    "cue": "きょうはなんようびですか。",
+    "variants": [
+      "きんようびです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "としょかんはくじからです。",
+    "kana": "としょかんはくじからです。",
+    "vi": "Thư viện từ chín giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "と",
+      "しょ",
+      "かん",
+      "は",
+      "くじ",
+      "から",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0070",
+    "group": "B",
+    "cue": "かいかん",
+    "variants": [
+      "としょかんはくじからです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はちじまでです。",
+    "kana": "はちじまでです。",
+    "vi": "Đến tám giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "は",
+      "ち",
+      "じ",
+      "まで",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0071",
+    "group": "B",
+    "cue": "へいかん",
+    "variants": [
+      "はちじまでです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "どようびもくじからです。",
+    "kana": "どようびもくじからです。",
+    "vi": "Thứ bảy cũng từ chín giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "ど",
+      "よう",
+      "び",
+      "も",
+      "くじ",
+      "から",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0072",
+    "group": "B",
+    "cue": "しゅうまつ",
+    "variants": [
+      "どようびもくじからです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "くじからごじまでです。",
+    "kana": "くじからごじまでです。",
+    "vi": "Chín đến năm giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "くじ",
+      "から",
+      "ご",
+      "じ",
+      "まで",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0073",
+    "group": "B",
+    "cue": "じかん",
+    "variants": [
+      "くじからごじまでです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "じゅうにじからです。",
+    "kana": "じゅうにじからです。",
+    "vi": "Từ mười hai giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "じゅう",
+      "に",
+      "じ",
+      "から",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0074",
+    "group": "B",
+    "cue": "ひるやすみ",
+    "variants": [
+      "じゅうにじからです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "にちようびもですか。",
+    "kana": "にちようびもですか。",
+    "vi": "Cả chủ nhật à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "に",
+      "ちよ",
+      "う",
+      "び",
+      "も",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0075",
+    "group": "B",
+    "cue": "かくにん",
+    "variants": [
+      "にちようびもですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "なんじからですか。",
+    "kana": "なんじからですか。",
+    "vi": "Từ mấy giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "なん",
+      "じ",
+      "から",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0076",
+    "group": "B",
+    "cue": "うけつけ",
+    "variants": [
+      "なんじからですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "なんじまでですか。",
+    "kana": "なんじまでですか。",
+    "vi": "Đến mấy giờ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "なん",
+      "じ",
+      "まで",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0077",
+    "group": "B",
+    "cue": "へいてん",
+    "variants": [
+      "なんじまでですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、そうですか。",
+    "kana": "あ、そうですか。",
+    "vi": "À, vậy à",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "そう",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0078",
+    "group": "C",
+    "cue": "おやすみです。",
+    "variants": [
+      "あ、そうですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "しちじですね。",
+    "kana": "しちじですね。",
+    "vi": "Bảy giờ nhỉ",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "し",
+      "ち",
+      "じ",
+      "です",
+      "ね",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0079",
+    "group": "C",
+    "cue": "しちじまでです。",
+    "variants": [
+      "しちじですね"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、あした。",
+    "kana": "あ、あした。",
+    "vi": "À, ngày mai",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "あした",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 4,
+    "id": "R-0080",
+    "group": "C",
+    "cue": "あしたです。",
+    "variants": [
+      "あ、あした"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi giờ mở cửa thư viện",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  }
+]

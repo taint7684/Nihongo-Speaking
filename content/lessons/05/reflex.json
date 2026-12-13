@@ -1,0 +1,519 @@
+[
+  {
+    "ja": "きょうとへいきます。",
+    "kana": "きょうとへいきます。",
+    "vi": "Đi Kyoto",
+    "intent": "Đáp lời",
+    "tokens": [
+      "きょう",
+      "と",
+      "へ",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0081",
+    "group": "A",
+    "cue": "どこへいきますか。",
+    "variants": [
+      "きょうとへいきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "でんしゃでいきます。",
+    "kana": "でんしゃでいきます。",
+    "vi": "Đi tàu điện",
+    "intent": "Đáp lời",
+    "tokens": [
+      "で",
+      "ん",
+      "し",
+      "ゃ",
+      "で",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0082",
+    "group": "A",
+    "cue": "なんでいきますか。",
+    "variants": [
+      "でんしゃでいきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ともだちといきます。",
+    "kana": "ともだちといきます。",
+    "vi": "Đi cùng bạn",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ともだち",
+      "と",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0083",
+    "group": "A",
+    "cue": "だれといきますか。",
+    "variants": [
+      "ともだちといきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "どようびにいきます。",
+    "kana": "どようびにいきます。",
+    "vi": "Đi thứ bảy",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ど",
+      "よう",
+      "び",
+      "に",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0084",
+    "group": "A",
+    "cue": "いついきますか。",
+    "variants": [
+      "どようびにいきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいえ、でんしゃで。",
+    "kana": "いいえ、でんしゃで。",
+    "vi": "Không, bằng tàu",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いいえ",
+      "、",
+      "で",
+      "ん",
+      "し",
+      "ゃ",
+      "で",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0085",
+    "group": "A",
+    "cue": "バスでいきますか。",
+    "variants": [
+      "いいえ、でんしゃで"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、ひとりで。",
+    "kana": "はい、ひとりで。",
+    "vi": "Vâng, một mình",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "ひとり",
+      "で",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0086",
+    "group": "A",
+    "cue": "ひとりですか。",
+    "variants": [
+      "はい、ひとりで"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "うちへかえります。",
+    "kana": "うちへかえります。",
+    "vi": "Về nhà",
+    "intent": "Đáp lời",
+    "tokens": [
+      "うち",
+      "へ",
+      "か",
+      "えり",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0087",
+    "group": "A",
+    "cue": "どこへかえりますか。",
+    "variants": [
+      "うちへかえります"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "くじにいきます。",
+    "kana": "くじにいきます。",
+    "vi": "Đi lúc chín giờ",
+    "intent": "Đáp lời",
+    "tokens": [
+      "くじ",
+      "に",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0088",
+    "group": "A",
+    "cue": "なんじにいきますか。",
+    "variants": [
+      "くじにいきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "マイさんもいきます。",
+    "kana": "まいさんもいきます。",
+    "vi": "Mai cũng đi",
+    "intent": "Đáp lời",
+    "tokens": [
+      "マイ",
+      "さん",
+      "も",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0089",
+    "group": "A",
+    "cue": "マイさんもいきますか。",
+    "variants": [
+      "マイさんもいきます"
+    ],
+    "freqTier": 1,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "おおさかへいきます。",
+    "kana": "おおさかへいきます。",
+    "vi": "Đi Osaka",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "おおさか",
+      "へ",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0090",
+    "group": "B",
+    "cue": "りょこう",
+    "variants": [
+      "おおさかへいきます"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あしたいきます。",
+    "kana": "あしたいきます。",
+    "vi": "Ngày mai đi",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "あした",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0091",
+    "group": "B",
+    "cue": "しゅっぱつ",
+    "variants": [
+      "あしたいきます"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "バスでいきます。",
+    "kana": "ばすでいきます。",
+    "vi": "Đi xe buýt",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "バス",
+      "で",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0092",
+    "group": "B",
+    "cue": "こうつう",
+    "variants": [
+      "バスでいきます"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ははといきます。",
+    "kana": "ははといきます。",
+    "vi": "Đi với mẹ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "は",
+      "は",
+      "と",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0093",
+    "group": "B",
+    "cue": "かぞく",
+    "variants": [
+      "ははといきます"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "にちようびにかえります。",
+    "kana": "にちようびにかえります。",
+    "vi": "Về chủ nhật",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "に",
+      "ちよ",
+      "う",
+      "び",
+      "に",
+      "か",
+      "えり",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0094",
+    "group": "B",
+    "cue": "かえり",
+    "variants": [
+      "にちようびにかえります"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "えきへいきます。",
+    "kana": "えきへいきます。",
+    "vi": "Đi đến ga",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "え",
+      "き",
+      "へ",
+      "いき",
+      "ます",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0095",
+    "group": "B",
+    "cue": "いきさき",
+    "variants": [
+      "えきへいきます"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "だれといきますか。",
+    "kana": "だれといきますか。",
+    "vi": "Đi cùng ai",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "だれ",
+      "と",
+      "いき",
+      "ます",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0096",
+    "group": "B",
+    "cue": "あいて",
+    "variants": [
+      "だれといきますか"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いつかえりますか。",
+    "kana": "いつかえりますか。",
+    "vi": "Khi nào về",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "いつか",
+      "えり",
+      "ます",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0097",
+    "group": "B",
+    "cue": "よてい",
+    "variants": [
+      "いつかえりますか"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいですね。",
+    "kana": "いいですね。",
+    "vi": "Hay nhỉ",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "いい",
+      "です",
+      "ね",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0098",
+    "group": "C",
+    "cue": "きょうとへいきます。",
+    "variants": [
+      "いいですね"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、バスで。",
+    "kana": "あ、ばすで。",
+    "vi": "À, bằng xe buýt",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "バス",
+      "で",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0099",
+    "group": "C",
+    "cue": "バスでいきます。",
+    "variants": [
+      "あ、バスで"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "どようびですね。",
+    "kana": "どようびですね。",
+    "vi": "Thứ bảy nhỉ",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "ど",
+      "よう",
+      "び",
+      "です",
+      "ね",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 5,
+    "id": "R-0100",
+    "group": "C",
+    "cue": "どようびです。",
+    "variants": [
+      "どようびですね"
+    ],
+    "freqTier": 2,
+    "situation": "Nói về chuyến đi Kyoto",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  }
+]

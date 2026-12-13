@@ -3955,37 +3955,28 @@ button.kana-cell:disabled {
 }
 
 .p5-scene-card {
-  min-height: 300px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 25px;
+  margin: 0;
+  overflow: hidden;
   text-align: center;
 }
 
-.p5-scene-illustration {
-  width: min(100%, 260px);
-  max-height: 150px;
-  border: 7px solid #f7f4e8;
-  border-radius: 18px;
-  background: linear-gradient(145deg, #dcebe5, #fffefa);
-  box-shadow: 0 8px 15px #3d665017;
+.p5-scene-photo {
+  width: 100%;
+  background-repeat: no-repeat;
 }
 
-.p5-scene-card > b {
+.p5-scene-card figcaption {
+  padding: 0.75rem 1rem;
   color: #34523d;
-  font-size: 15px;
+  font-size: 0.9rem;
 }
 
-.p5-scene-card > p {
-  max-width: 290px;
-  margin: 0;
-  color: #5e7064;
-  font-family: "Noto Sans JP", sans-serif;
-  font-size: 13px;
-  line-height: 1.6;
+.voicevox-credit {
+  display: block;
+  margin-block: 0.35rem;
+  color: #465a4c;
 }
 
 .p5-level-card {

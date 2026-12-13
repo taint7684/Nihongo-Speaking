@@ -425,7 +425,7 @@
     "level": "N5",
     "ja": "去年の春は暖かかったです。",
     "kana": "きょねんのはるはあたたかかったです。",
-    "vi": "mùa xuân năm ngoái trời ấm.",
+    "vi": "Mùa xuân năm ngoái trời ấm.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -446,7 +446,7 @@
     "level": "N5",
     "ja": "去年の夏は暑かったです。",
     "kana": "きょねんのなつはあつかったです。",
-    "vi": "mùa hè năm ngoái trời nóng.",
+    "vi": "Mùa hè năm ngoái trời nóng.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -467,7 +467,7 @@
     "level": "N5",
     "ja": "去年の冬は寒かったです。",
     "kana": "きょねんのふゆはさむかったです。",
-    "vi": "mùa đông năm ngoái trời lạnh.",
+    "vi": "Mùa đông năm ngoái trời lạnh.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -488,7 +488,7 @@
     "level": "N5",
     "ja": "去年の六月は蒸し暑かったです。",
     "kana": "きょねんのろくがつはむしあつかったです。",
-    "vi": "tháng Sáu năm ngoái trời oi bức.",
+    "vi": "Tháng Sáu năm ngoái trời oi bức.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -509,7 +509,7 @@
     "level": "N5",
     "ja": "去年の十一月は涼しかったです。",
     "kana": "きょねんのじゅういちがつはすずしかったです。",
-    "vi": "tháng Mười Một năm ngoái trời mát.",
+    "vi": "Tháng Mười Một năm ngoái trời mát.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -530,7 +530,7 @@
     "level": "N5",
     "ja": "春は秋より暖かいです。",
     "kana": "はるはあきよりあたたかいです。",
-    "vi": "mùa xuân ấm hơn mùa thu.",
+    "vi": "Mùa xuân ấm hơn mùa thu.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -551,7 +551,7 @@
     "level": "N5",
     "ja": "夏は春より暑いです。",
     "kana": "なつははるよりあついです。",
-    "vi": "mùa hè nóng hơn mùa xuân.",
+    "vi": "Mùa hè nóng hơn mùa xuân.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -572,7 +572,7 @@
     "level": "N5",
     "ja": "冬は秋より寒いです。",
     "kana": "ふゆはあきよりさむいです。",
-    "vi": "mùa đông lạnh hơn mùa thu.",
+    "vi": "Mùa đông lạnh hơn mùa thu.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -593,7 +593,7 @@
     "level": "N5",
     "ja": "六月は五月より蒸し暑いです。",
     "kana": "ろくがつはごがつよりむしあついです。",
-    "vi": "tháng Sáu oi bức hơn tháng Năm.",
+    "vi": "Tháng Sáu oi bức hơn tháng Năm.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -612,16 +612,16 @@
     "id": "L12-010",
     "lesson": 12,
     "level": "N5",
-    "ja": "十一月は十二月より涼しいです。",
-    "kana": "じゅういちがつはじゅうにがつよりすずしいです。",
-    "vi": "tháng Mười Một mát hơn tháng Mười Hai.",
+    "ja": "十一月は十二月より暖かいです。",
+    "kana": "じゅういちがつはじゅうにがつよりあたたかいです。",
+    "vi": "Tháng Mười Một ấm hơn tháng Mười Hai.",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
       "AはBより～"
     ],
     "chunks": [
-      "十一月は十二月より涼しいです"
+      "十一月は十二月より暖かいです"
     ],
     "audio": {
       "url": "",
@@ -740,7 +740,7 @@
     "level": "N5",
     "ja": "今年の春は暖かかったですか。",
     "kana": "ことしのはるはあたたかかったですか。",
-    "vi": "mùa xuân năm nay trời ấm không?",
+    "vi": "Mùa xuân năm nay trời ấm không?",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -761,7 +761,7 @@
     "level": "N5",
     "ja": "今年の夏は暑かったですか。",
     "kana": "ことしのなつはあつかったですか。",
-    "vi": "mùa hè năm nay trời nóng không?",
+    "vi": "Mùa hè năm nay trời nóng không?",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -782,7 +782,7 @@
     "level": "N5",
     "ja": "今年の冬は寒かったですか。",
     "kana": "ことしのふゆはさむかったですか。",
-    "vi": "mùa đông năm nay trời lạnh không?",
+    "vi": "Mùa đông năm nay trời lạnh không?",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -803,7 +803,7 @@
     "level": "N5",
     "ja": "今年の六月は蒸し暑かったですか。",
     "kana": "ことしのろくがつはむしあつかったですか。",
-    "vi": "tháng Sáu năm nay trời oi bức không?",
+    "vi": "Tháng Sáu năm nay trời oi bức không?",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -824,7 +824,7 @@
     "level": "N5",
     "ja": "今年の十一月は涼しかったですか。",
     "kana": "ことしのじゅういちがつはすずしかったですか。",
-    "vi": "tháng Mười Một năm nay trời mát không?",
+    "vi": "Tháng Mười Một năm nay trời mát không?",
     "situation_ja": "天気と季節",
     "register": "polite",
     "grammar": [
@@ -1349,7 +1349,7 @@
     "level": "N5",
     "ja": "電話をかけてください。",
     "kana": "でんわをかけてください。",
-    "vi": "Vui lòng gọi cuộc điện thoại.",
+    "vi": "Vui lòng gọi điện.",
     "situation_ja": "荷物とタクシー",
     "register": "polite",
     "grammar": [
@@ -1454,7 +1454,7 @@
     "level": "N5",
     "ja": "私が電話をかけましょうか。",
     "kana": "わたしがでんわをかけましょうか。",
-    "vi": "Tôi gọi cuộc điện thoại giúp nhé?",
+    "vi": "Tôi gọi điện giúp nhé?",
     "situation_ja": "荷物とタクシー",
     "register": "polite",
     "grammar": [
@@ -1559,7 +1559,7 @@
     "level": "N5",
     "ja": "今、電話をかけています。",
     "kana": "いま、でんわをかけています。",
-    "vi": "Tôi đang gọi cuộc điện thoại.",
+    "vi": "Tôi đang gọi điện.",
     "situation_ja": "荷物とタクシー",
     "register": "polite",
     "grammar": [
@@ -1664,7 +1664,7 @@
     "level": "N5",
     "ja": "先に電話をかけてください。",
     "kana": "さきにでんわをかけてください。",
-    "vi": "Vui lòng gọi cuộc điện thoại trước.",
+    "vi": "Vui lòng gọi điện trước.",
     "situation_ja": "荷物とタクシー",
     "register": "polite",
     "grammar": [

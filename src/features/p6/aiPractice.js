@@ -1,7 +1,14 @@
 import { getSupabaseClient } from "../../data/supabaseClient.js";
+import { checkAIAvailability, recordAIRequest } from "../../data/aiBudget.js";
 
 export async function requestPracticeReply({ consent, mode, lesson, context, cue, text }, signal) {
   if (consent !== true || signal.aborted || globalThis.navigator?.onLine === false) return null;
+
+  const availability = checkAIAvailability();
+  if (!availability.available) {
+    console.warn("AI request blocked:", availability.reason);
+    return null;
+  }
 
   const controller = new AbortController();
   const deadline = controller.signal;
@@ -25,11 +32,18 @@ export async function requestPracticeReply({ consent, mode, lesson, context, cue
       });
       return !error && typeof result?.reply === "string" ? result.reply.trim() || null : null;
     };
-    return await Promise.race([answered(), aborted]);
+    const reply = await Promise.race([answered(), aborted]);
+    recordAIRequest(!!reply);
+    return reply;
   } catch {
+    recordAIRequest(false);
     return null;
   } finally {
     clearTimeout(timer);
     signal.removeEventListener("abort", cancel);
   }
+}
+
+export function getAIStatus() {
+  return checkAIAvailability();
 }

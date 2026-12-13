@@ -1,0 +1,500 @@
+[
+  {
+    "ja": "てちょうです。",
+    "kana": "てちょうです。",
+    "vi": "Sổ tay",
+    "intent": "Đáp lời",
+    "tokens": [
+      "て",
+      "ちょう",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0021",
+    "group": "A",
+    "cue": "これはなんですか。",
+    "variants": [
+      "てちょうです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ペンです。",
+    "kana": "ぺんです。",
+    "vi": "Bút",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ペン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0022",
+    "group": "A",
+    "cue": "それはなんですか。",
+    "variants": [
+      "ペンです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、かばんです。",
+    "kana": "はい、かばんです。",
+    "vi": "Vâng, cái túi",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "かばん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0023",
+    "group": "A",
+    "cue": "あれはかばんですか。",
+    "variants": [
+      "はい、かばんです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "わたしのです。",
+    "kana": "わたしのです。",
+    "vi": "Của tôi",
+    "intent": "Đáp lời",
+    "tokens": [
+      "わたし",
+      "の",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0024",
+    "group": "A",
+    "cue": "だれのほんですか。",
+    "variants": [
+      "わたしのです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "マイさんのです。",
+    "kana": "まいさんのです。",
+    "vi": "Của Mai",
+    "intent": "Đáp lời",
+    "tokens": [
+      "マイ",
+      "さん",
+      "の",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0025",
+    "group": "A",
+    "cue": "このペンは？",
+    "variants": [
+      "マイさんのです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "わたしのじゃありません。",
+    "kana": "わたしのじゃありません。",
+    "vi": "Không phải của tôi",
+    "intent": "Đáp lời",
+    "tokens": [
+      "わたし",
+      "の",
+      "じゃ",
+      "ありま",
+      "せん",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0026",
+    "group": "A",
+    "cue": "リンさんのですか。",
+    "variants": [
+      "わたしのじゃありません"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ほんです。",
+    "kana": "ほんです。",
+    "vi": "Sách",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ほん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0027",
+    "group": "A",
+    "cue": "ほんですか、てちょうですか。",
+    "variants": [
+      "ほんです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "これもペンです。",
+    "kana": "これもぺんです。",
+    "vi": "Cái này cũng là bút",
+    "intent": "Đáp lời",
+    "tokens": [
+      "これ",
+      "も",
+      "ペン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0028",
+    "group": "A",
+    "cue": "それもペンですか。",
+    "variants": [
+      "これもペンです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいえ、ペンです。",
+    "kana": "いいえ、ぺんです。",
+    "vi": "Không, bút",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いいえ",
+      "、",
+      "ペン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0029",
+    "group": "A",
+    "cue": "これはかぎですか。",
+    "variants": [
+      "いいえ、ペンです"
+    ],
+    "freqTier": 1,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "これはほんです。",
+    "kana": "これはほんです。",
+    "vi": "Đây là sách",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "これ",
+      "は",
+      "ほん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0030",
+    "group": "B",
+    "cue": "てもと",
+    "variants": [
+      "これはほんです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "それはかぎですか。",
+    "kana": "それはかぎですか。",
+    "vi": "Đó là chìa khóa à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "それ",
+      "は",
+      "かぎ",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0031",
+    "group": "B",
+    "cue": "あいてのそば",
+    "variants": [
+      "それはかぎですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あれはなんですか。",
+    "kana": "あれはなんですか。",
+    "vi": "Kia là gì",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "あれ",
+      "は",
+      "なんで",
+      "すか",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0032",
+    "group": "B",
+    "cue": "とおく",
+    "variants": [
+      "あれはなんですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "このかさはだれのですか。",
+    "kana": "このかさはだれのですか。",
+    "vi": "Ô này của ai",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "この",
+      "かさ",
+      "はだれ",
+      "の",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0033",
+    "group": "B",
+    "cue": "もちぬし",
+    "variants": [
+      "このかさはだれのですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "このほんですか。",
+    "kana": "このほんですか。",
+    "vi": "Quyển này à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "この",
+      "ほん",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0034",
+    "group": "B",
+    "cue": "かくにん",
+    "variants": [
+      "このほんですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ペンですか、かぎですか。",
+    "kana": "ぺんですか、かぎですか。",
+    "vi": "Bút hay chìa khóa",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "ペン",
+      "です",
+      "か",
+      "、",
+      "かぎ",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0035",
+    "group": "B",
+    "cue": "にたく",
+    "variants": [
+      "ペンですか、かぎですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "リンさんのかばんです。",
+    "kana": "りんさんのかばんです。",
+    "vi": "Túi của Linh",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "リン",
+      "さん",
+      "の",
+      "かばん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0036",
+    "group": "B",
+    "cue": "なふだ",
+    "variants": [
+      "リンさんのかばんです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "わたしのてちょうです。",
+    "kana": "わたしのてちょうです。",
+    "vi": "Sổ tay của tôi",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "わたし",
+      "の",
+      "て",
+      "ちょう",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0037",
+    "group": "B",
+    "cue": "じぶんのもの",
+    "variants": [
+      "わたしのてちょうです"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ありがとう。",
+    "kana": "ありがとう。",
+    "vi": "Cảm ơn",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "ありがとう",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0038",
+    "group": "C",
+    "cue": "どうぞ。",
+    "variants": [
+      "ありがとう"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、これですか。",
+    "kana": "あ、これですか。",
+    "vi": "À, cái này à",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "これ",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0039",
+    "group": "C",
+    "cue": "それです。",
+    "variants": [
+      "あ、これですか"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "なるほど。",
+    "kana": "なるほど。",
+    "vi": "Hiểu rồi",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "なるほど",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 2,
+    "id": "R-0040",
+    "group": "C",
+    "cue": "マイさんのです。",
+    "variants": [
+      "なるほど"
+    ],
+    "freqTier": 2,
+    "situation": "Hỏi đồ dùng thuộc về ai",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  }
+]

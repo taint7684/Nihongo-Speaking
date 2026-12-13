@@ -15,7 +15,7 @@
       "口座を作りたいんです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -36,7 +36,7 @@
       "住所を変えたいんです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -57,7 +57,7 @@
       "お金を送りたいんです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -78,7 +78,7 @@
       "通帳をなくしたんです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -89,7 +89,7 @@
     "level": "N4",
     "ja": "実は、カードが届かないんです。",
     "kana": "じつは、かーどがとどかないんです。",
-    "vi": "Thật ra tôi thẻ chưa đến.",
+    "vi": "Thật ra tôi vẫn chưa nhận được thẻ.",
     "situation_ja": "銀行で口座",
     "register": "polite",
     "grammar": [
@@ -99,7 +99,7 @@
       "カードが届かないんです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -121,7 +121,7 @@
       "手続きを教えていただけませんか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -143,7 +143,7 @@
       "手続きを教えていただけませんか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -165,7 +165,7 @@
       "手続きを教えていただけませんか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -187,7 +187,7 @@
       "手続きを教えていただけませんか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -198,7 +198,7 @@
     "level": "N4",
     "ja": "カードが届かないんですが、手続きを教えていただけませんか。",
     "kana": "かーどがとどかないんですが、てつづきをおしえていただけませんか。",
-    "vi": "Tôi thẻ chưa đến. Anh/chị có thể chỉ giúp tôi thủ tục không ạ?",
+    "vi": "Tôi vẫn chưa nhận được thẻ. Anh/chị có thể chỉ giúp tôi thủ tục không ạ?",
     "situation_ja": "銀行で口座",
     "register": "polite",
     "grammar": [
@@ -209,7 +209,7 @@
       "手続きを教えていただけませんか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -230,7 +230,7 @@
       "どこで申し込んだらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -251,7 +251,7 @@
       "どこに書いたらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -272,7 +272,7 @@
       "いくら払ったらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -293,7 +293,7 @@
       "どこに連絡したらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -314,7 +314,7 @@
       "いつまで待ったらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -336,7 +336,7 @@
       "どこで申し込んだらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -358,7 +358,7 @@
       "どこに書いたらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -380,7 +380,7 @@
       "いくら払ったらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -402,7 +402,7 @@
       "どこに連絡したらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -413,7 +413,7 @@
     "level": "N4",
     "ja": "カードが届かないんですが、いつまで待ったらいいですか。",
     "kana": "かーどがとどかないんですが、いつまでまったらいいですか。",
-    "vi": "Tôi thẻ chưa đến. Tôi nên đợi đến bao giờ ạ?",
+    "vi": "Tôi vẫn chưa nhận được thẻ. Tôi nên đợi đến bao giờ ạ?",
     "situation_ja": "銀行で口座",
     "register": "polite",
     "grammar": [
@@ -424,7 +424,7 @@
       "いつまで待ったらいいですか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L26-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -445,7 +445,7 @@
       "日本語のニュースが読めます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -467,7 +467,7 @@
       "この漢字だけ書けます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -488,7 +488,7 @@
       "和食が作れます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -509,7 +509,7 @@
       "この曲が弾けます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -530,7 +530,7 @@
       "自転車に乗れます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -551,7 +551,7 @@
       "日本語のニュースが読めますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -572,7 +572,7 @@
       "漢字が書けますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -593,7 +593,7 @@
       "和食が作れますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -614,7 +614,7 @@
       "この曲が弾けますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -635,7 +635,7 @@
       "自転車に乗れますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -656,7 +656,7 @@
       "窓から山が見えます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -677,7 +677,7 @@
       "海から波の音が聞こえます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -698,7 +698,7 @@
       "ここから富士山が見えます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -719,7 +719,7 @@
       "隣の部屋から音楽が聞こえます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -740,7 +740,7 @@
       "丘から町が見えます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -761,7 +761,7 @@
       "窓から山が見えますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -782,7 +782,7 @@
       "海から波の音が聞こえますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -803,7 +803,7 @@
       "ここから富士山が見えますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -824,7 +824,7 @@
       "隣の部屋から音楽が聞こえますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -845,7 +845,7 @@
       "丘から町が見えますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L27-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -866,7 +866,7 @@
       "料理します"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -887,7 +887,7 @@
       "散歩します"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -908,7 +908,7 @@
       "お茶を飲みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -929,7 +929,7 @@
       "掃除します"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -950,7 +950,7 @@
       "説明を聞きます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -971,7 +971,7 @@
       "ニュースを聞いています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -992,7 +992,7 @@
       "散歩します"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1013,7 +1013,7 @@
       "お茶を飲みます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1034,7 +1034,7 @@
       "掃除します"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1055,7 +1055,7 @@
       "説明を聞きます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1076,7 +1076,7 @@
       "いい所です"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1097,7 +1097,7 @@
       "いい所です"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1118,7 +1118,7 @@
       "いい所です"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1139,7 +1139,7 @@
       "いい所です"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1160,7 +1160,7 @@
       "いい所です"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1181,7 +1181,7 @@
       "好きです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1202,7 +1202,7 @@
       "好きです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1223,7 +1223,7 @@
       "好きです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1244,7 +1244,7 @@
       "好きです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1265,7 +1265,7 @@
       "好きです"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L28-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1276,7 +1276,7 @@
     "level": "N4",
     "ja": "ドアが開いています。",
     "kana": "どあがあいています。",
-    "vi": "cửa đang mở.",
+    "vi": "Cửa đang mở.",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1286,7 +1286,7 @@
       "ドアが開いています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1297,7 +1297,7 @@
     "level": "N4",
     "ja": "窓が閉まっています。",
     "kana": "まどがしまっています。",
-    "vi": "cửa sổ đang đóng.",
+    "vi": "Cửa sổ đang đóng.",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1307,7 +1307,7 @@
       "窓が閉まっています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1318,7 +1318,7 @@
     "level": "N4",
     "ja": "電気が消えています。",
     "kana": "でんきがきえています。",
-    "vi": "đèn đang tắt.",
+    "vi": "Đèn đang tắt.",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1328,7 +1328,7 @@
       "電気が消えています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1339,7 +1339,7 @@
     "level": "N4",
     "ja": "時計が止まっています。",
     "kana": "とけいがとまっています。",
-    "vi": "đồng hồ đang dừng.",
+    "vi": "Đồng hồ đang dừng.",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1349,7 +1349,7 @@
       "時計が止まっています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1360,7 +1360,7 @@
     "level": "N4",
     "ja": "椅子が壊れています。",
     "kana": "いすがこわれています。",
-    "vi": "ghế đang hỏng.",
+    "vi": "Ghế đang hỏng.",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1370,7 +1370,7 @@
       "椅子が壊れています"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1381,7 +1381,7 @@
     "level": "N4",
     "ja": "このドアは開いていますか。",
     "kana": "このどあはあいていますか。",
-    "vi": "cửa này đang mở à?",
+    "vi": "Cửa này đang mở à?",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1391,7 +1391,7 @@
       "このドアは開いていますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1402,7 +1402,7 @@
     "level": "N4",
     "ja": "この窓は閉まっていますか。",
     "kana": "このまどはしまっていますか。",
-    "vi": "cửa sổ này đang đóng à?",
+    "vi": "Cửa sổ này đang đóng à?",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1412,7 +1412,7 @@
       "この窓は閉まっていますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1423,7 +1423,7 @@
     "level": "N4",
     "ja": "この電気は消えていますか。",
     "kana": "このでんきはきえていますか。",
-    "vi": "đèn này đang tắt à?",
+    "vi": "Đèn này đang tắt à?",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1433,7 +1433,7 @@
       "この電気は消えていますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1444,7 +1444,7 @@
     "level": "N4",
     "ja": "この時計は止まっていますか。",
     "kana": "このとけいはとまっていますか。",
-    "vi": "đồng hồ này đang dừng à?",
+    "vi": "Đồng hồ này đang dừng à?",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1454,7 +1454,7 @@
       "この時計は止まっていますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1465,7 +1465,7 @@
     "level": "N4",
     "ja": "この椅子は壊れていますか。",
     "kana": "このいすはこわれていますか。",
-    "vi": "ghế này đang hỏng à?",
+    "vi": "Ghế này đang hỏng à?",
     "situation_ja": "事務所の窓と鍵",
     "register": "polite",
     "grammar": [
@@ -1475,7 +1475,7 @@
       "この椅子は壊れていますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1496,7 +1496,7 @@
       "さっき鍵をなくしてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1517,7 +1517,7 @@
       "さっき傘を忘れてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1538,7 +1538,7 @@
       "さっき切符を落としてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1559,7 +1559,7 @@
       "さっき皿を割ってしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1580,7 +1580,7 @@
       "さっき飲み物をこぼしてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1601,7 +1601,7 @@
       "また鍵をなくしてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1622,7 +1622,7 @@
       "また傘を忘れてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1643,7 +1643,7 @@
       "また切符を落としてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1664,7 +1664,7 @@
       "また皿を割ってしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1685,7 +1685,7 @@
       "また飲み物をこぼしてしまいました"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L29-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1696,7 +1696,7 @@
     "level": "N4",
     "ja": "壁に地図が貼ってあります。",
     "kana": "かべにちずがはってあります。",
-    "vi": "bản đồ đã được dán ở tường.",
+    "vi": "Bản đồ đã được dán ở tường.",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1706,7 +1706,7 @@
       "壁に地図が貼ってあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-001.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1717,7 +1717,7 @@
     "level": "N4",
     "ja": "封筒に名前が書いてあります。",
     "kana": "ふうとうになまえがかいてあります。",
-    "vi": "tên đã được viết ở phong bì.",
+    "vi": "Tên đã được viết ở phong bì.",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1727,7 +1727,7 @@
       "封筒に名前が書いてあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-002.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1738,7 +1738,7 @@
     "level": "N4",
     "ja": "入口に荷物が置いてあります。",
     "kana": "いりぐちににもつがおいてあります。",
-    "vi": "hành lý đã được đặt ở lối vào.",
+    "vi": "Hành lý đã được đặt ở lối vào.",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1748,7 +1748,7 @@
       "入口に荷物が置いてあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-003.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1759,7 +1759,7 @@
     "level": "N4",
     "ja": "掲示板に予定表が貼ってあります。",
     "kana": "けいじばんによていひょうがはってあります。",
-    "vi": "bảng lịch đã được dán ở bảng thông báo.",
+    "vi": "Bảng lịch đã được dán ở bảng thông báo.",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1769,7 +1769,7 @@
       "掲示板に予定表が貼ってあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-004.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1780,7 +1780,7 @@
     "level": "N4",
     "ja": "机の上に書類が並べてあります。",
     "kana": "つくえのうえにしょるいがならべてあります。",
-    "vi": "hồ sơ đã được xếp ở mặt bàn.",
+    "vi": "Hồ sơ đã được xếp ở mặt bàn.",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1790,7 +1790,7 @@
       "机の上に書類が並べてあります"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-005.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1801,7 +1801,7 @@
     "level": "N4",
     "ja": "地図は壁に貼ってありますか。",
     "kana": "ちずはかべにはってありますか。",
-    "vi": "bản đồ đã được dán ở tường chưa?",
+    "vi": "Bản đồ đã được dán ở tường chưa?",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1811,7 +1811,7 @@
       "地図は壁に貼ってありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-006.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1822,7 +1822,7 @@
     "level": "N4",
     "ja": "名前は封筒に書いてありますか。",
     "kana": "なまえはふうとうにかいてありますか。",
-    "vi": "tên đã được viết ở phong bì chưa?",
+    "vi": "Tên đã được viết ở phong bì chưa?",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1832,7 +1832,7 @@
       "名前は封筒に書いてありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-007.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1843,7 +1843,7 @@
     "level": "N4",
     "ja": "荷物は入口に置いてありますか。",
     "kana": "にもつはいりぐちにおいてありますか。",
-    "vi": "hành lý đã được đặt ở lối vào chưa?",
+    "vi": "Hành lý đã được đặt ở lối vào chưa?",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1853,7 +1853,7 @@
       "荷物は入口に置いてありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-008.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1864,7 +1864,7 @@
     "level": "N4",
     "ja": "予定表は掲示板に貼ってありますか。",
     "kana": "よていひょうはけいじばんにはってありますか。",
-    "vi": "bảng lịch đã được dán ở bảng thông báo chưa?",
+    "vi": "Bảng lịch đã được dán ở bảng thông báo chưa?",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1874,7 +1874,7 @@
       "予定表は掲示板に貼ってありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-009.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1885,7 +1885,7 @@
     "level": "N4",
     "ja": "書類は机の上に並べてありますか。",
     "kana": "しょるいはつくえのうえにならべてありますか。",
-    "vi": "hồ sơ đã được xếp ở mặt bàn chưa?",
+    "vi": "Hồ sơ đã được xếp ở mặt bàn chưa?",
     "situation_ja": "会議の準備",
     "register": "polite",
     "grammar": [
@@ -1895,7 +1895,7 @@
       "書類は机の上に並べてありますか"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-010.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1916,7 +1916,7 @@
       "先に切符を買っておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-011.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1937,7 +1937,7 @@
       "先にお金を出しておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-012.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1958,7 +1958,7 @@
       "先に荷物をまとめておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-013.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -1979,7 +1979,7 @@
       "先に予定を確かめておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-014.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2000,7 +2000,7 @@
       "先に書類をコピーしておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-015.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2021,7 +2021,7 @@
       "会議室の机はそのままにしておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-016.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2042,7 +2042,7 @@
       "明日のためにお金を出しておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-017.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2063,7 +2063,7 @@
       "明日のために荷物をまとめておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-018.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2084,7 +2084,7 @@
       "明日のために予定を確かめておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-019.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"
@@ -2105,7 +2105,7 @@
       "明日のために書類をコピーしておきます"
     ],
     "audio": {
-      "url": "",
+      "url": "/audio/L30-020.mp3",
       "kind": "voicevox"
     },
     "review_status": "draft"

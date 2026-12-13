@@ -1,0 +1,107 @@
+[
+  {
+    "id": "V5-0",
+    "ja": "きょうと",
+    "kana": "きょうと",
+    "vi": "Kyoto",
+    "intent": "Gọi tên",
+    "tokens": [
+      "きょう",
+      "と"
+    ],
+    "audio": "ja-JP",
+    "example": "きょうとへいきます。"
+  },
+  {
+    "id": "V5-1",
+    "ja": "でんしゃ",
+    "kana": "でんしゃ",
+    "vi": "tàu điện",
+    "intent": "Gọi tên",
+    "tokens": [
+      "で",
+      "ん",
+      "し",
+      "ゃ"
+    ],
+    "audio": "ja-JP",
+    "example": "でんしゃでいきます。"
+  },
+  {
+    "id": "V5-2",
+    "ja": "ともだち",
+    "kana": "ともだち",
+    "vi": "bạn",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ともだち"
+    ],
+    "audio": "ja-JP",
+    "example": "ともだちといきます。"
+  },
+  {
+    "id": "V5-3",
+    "ja": "バス",
+    "kana": "ばす",
+    "vi": "xe buýt",
+    "intent": "Gọi tên",
+    "tokens": [
+      "バス"
+    ],
+    "audio": "ja-JP",
+    "example": "バスでいきます。"
+  },
+  {
+    "id": "V5-4",
+    "ja": "えき",
+    "kana": "えき",
+    "vi": "ga",
+    "intent": "Gọi tên",
+    "tokens": [
+      "え",
+      "き"
+    ],
+    "audio": "ja-JP",
+    "example": "えきへいきます。"
+  },
+  {
+    "id": "V5-5",
+    "ja": "はは",
+    "kana": "はは",
+    "vi": "mẹ tôi",
+    "intent": "Gọi tên",
+    "tokens": [
+      "は",
+      "は"
+    ],
+    "audio": "ja-JP",
+    "example": "ははといきます。"
+  },
+  {
+    "id": "V5-6",
+    "ja": "いきます",
+    "kana": "いきます",
+    "vi": "đi",
+    "intent": "Gọi tên",
+    "tokens": [
+      "いき",
+      "ます"
+    ],
+    "audio": "ja-JP",
+    "example": "きょうとへいきます。"
+  },
+  {
+    "id": "V5-7",
+    "ja": "かえります",
+    "kana": "かえります",
+    "vi": "về",
+    "intent": "Gọi tên",
+    "tokens": [
+      "か",
+      "えり",
+      "ます"
+    ],
+    "audio": "ja-JP",
+    "example": "うちへかえります。"
+  }
+]

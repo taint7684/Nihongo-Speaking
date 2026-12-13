@@ -1,0 +1,3105 @@
+[
+  {
+    "lesson": 1,
+    "goal": "Tự giới thiệu khi gặp lần đầu",
+    "situation_ja": "初めまして",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Tự giới thiệu khi gặp lần đầu",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Tự giới thiệu khi gặp lần đầu",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Tự giới thiệu khi gặp lần đầu",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Tự giới thiệu khi gặp lần đầu",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Tự giới thiệu khi gặp lần đầu",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [],
+    "introduces": [
+      "L1"
+    ],
+    "grammar": [
+      "Nです",
+      "NのN",
+      "Nも",
+      "～ですか",
+      "Nじゃありません"
+    ],
+    "recycles": [
+      "L0"
+    ],
+    "unlocks": [
+      2
+    ],
+    "bridgeIn": "Chào và xin nhắc lại",
+    "bridgeOut": "Tự giới thiệu khi gặp lần đầu",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 2,
+    "goal": "Hỏi đồ dùng thuộc về ai",
+    "situation_ja": "手帳とボールペン",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi đồ dùng thuộc về ai",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi đồ dùng thuộc về ai",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi đồ dùng thuộc về ai",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi đồ dùng thuộc về ai",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi đồ dùng thuộc về ai",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      1
+    ],
+    "introduces": [
+      "L2"
+    ],
+    "grammar": [
+      "これ／それ／あれ",
+      "この＋N",
+      "Aですか、Bですか",
+      "Nのです"
+    ],
+    "recycles": [
+      "L0",
+      "L1"
+    ],
+    "unlocks": [
+      3
+    ],
+    "bridgeIn": "Tự giới thiệu khi gặp lần đầu",
+    "bridgeOut": "Hỏi đồ dùng thuộc về ai",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 3,
+    "goal": "Hỏi vị trí quầy hàng",
+    "situation_ja": "デパート",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi vị trí quầy hàng",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi vị trí quầy hàng",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi vị trí quầy hàng",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi vị trí quầy hàng",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi vị trí quầy hàng",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      2
+    ],
+    "introduces": [
+      "L3"
+    ],
+    "grammar": [
+      "Nは何階ですか",
+      "Nはあちらです",
+      "Nはいくらですか"
+    ],
+    "recycles": [
+      "L1",
+      "L2"
+    ],
+    "unlocks": [
+      4
+    ],
+    "bridgeIn": "Hỏi đồ dùng thuộc về ai",
+    "bridgeOut": "Hỏi vị trí quầy hàng",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 4,
+    "goal": "Hỏi giờ mở cửa thư viện",
+    "situation_ja": "図書館の時間",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi giờ mở cửa thư viện",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi giờ mở cửa thư viện",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi giờ mở cửa thư viện",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi giờ mở cửa thư viện",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi giờ mở cửa thư viện",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      3
+    ],
+    "introduces": [
+      "L4"
+    ],
+    "grammar": [
+      "時刻＋から",
+      "時刻＋まで",
+      "曜日＋も"
+    ],
+    "recycles": [
+      "L2",
+      "L3"
+    ],
+    "unlocks": [
+      5
+    ],
+    "bridgeIn": "Hỏi vị trí quầy hàng",
+    "bridgeOut": "Hỏi giờ mở cửa thư viện",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 5,
+    "goal": "Nói về chuyến đi Kyoto",
+    "situation_ja": "土曜日、京都へ",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nói về chuyến đi Kyoto",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nói về chuyến đi Kyoto",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nói về chuyến đi Kyoto",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nói về chuyến đi Kyoto",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nói về chuyến đi Kyoto",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      4
+    ],
+    "introduces": [
+      "L5"
+    ],
+    "grammar": [
+      "場所＋へ行きます",
+      "乗り物＋で",
+      "人＋と",
+      "曜日＋に"
+    ],
+    "recycles": [
+      "L3",
+      "L4"
+    ],
+    "unlocks": [
+      6
+    ],
+    "bridgeIn": "Hỏi giờ mở cửa thư viện",
+    "bridgeOut": "Nói về chuyến đi Kyoto",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 6,
+    "goal": "Rủ bạn ăn trưa",
+    "situation_ja": "明日の昼ごはん",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Rủ bạn ăn trưa",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Rủ bạn ăn trưa",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Rủ bạn ăn trưa",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Rủ bạn ăn trưa",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Rủ bạn ăn trưa",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      5
+    ],
+    "introduces": [
+      "L6"
+    ],
+    "grammar": [
+      "NをVます",
+      "場所＋でVます",
+      "Vませんか",
+      "Vましょう"
+    ],
+    "recycles": [
+      "L4",
+      "L5"
+    ],
+    "unlocks": [
+      7
+    ],
+    "bridgeIn": "Nói về chuyến đi Kyoto",
+    "bridgeOut": "Rủ bạn ăn trưa",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 7,
+    "goal": "Kể chuyện tặng quà",
+    "situation_ja": "誕生日のプレゼント",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể chuyện tặng quà",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể chuyện tặng quà",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể chuyện tặng quà",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể chuyện tặng quà",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể chuyện tặng quà",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      6
+    ],
+    "introduces": [
+      "L7"
+    ],
+    "grammar": [
+      "人にNをあげます",
+      "人にNをもらいます",
+      "もうVましたか"
+    ],
+    "recycles": [
+      "L5",
+      "L6"
+    ],
+    "unlocks": [
+      8
+    ],
+    "bridgeIn": "Rủ bạn ăn trưa",
+    "bridgeOut": "Kể chuyện tặng quà",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 8,
+    "goal": "Mô tả món ăn địa phương",
+    "situation_ja": "町と食べ物",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Mô tả món ăn địa phương",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Mô tả món ăn địa phương",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Mô tả món ăn địa phương",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Mô tả món ăn địa phương",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Mô tả món ăn địa phương",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      7
+    ],
+    "introduces": [
+      "L8"
+    ],
+    "grammar": [
+      "どんなN",
+      "ナ形容詞＋な＋N",
+      "イ形容詞＋くないです",
+      "とても＋形容詞"
+    ],
+    "recycles": [
+      "L6",
+      "L7"
+    ],
+    "unlocks": [
+      9
+    ],
+    "bridgeIn": "Kể chuyện tặng quà",
+    "bridgeOut": "Mô tả món ăn địa phương",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 9,
+    "goal": "Hẹn đi xem nhạc",
+    "situation_ja": "日曜日のコンサート",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hẹn đi xem nhạc",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hẹn đi xem nhạc",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hẹn đi xem nhạc",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hẹn đi xem nhạc",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hẹn đi xem nhạc",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      8
+    ],
+    "introduces": [
+      "L9"
+    ],
+    "grammar": [
+      "Nが好きです",
+      "Nがあります",
+      "理由＋から"
+    ],
+    "recycles": [
+      "L7",
+      "L8"
+    ],
+    "unlocks": [
+      10
+    ],
+    "bridgeIn": "Mô tả món ăn địa phương",
+    "bridgeOut": "Hẹn đi xem nhạc",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 10,
+    "goal": "Nói vị trí đồ trong văn phòng",
+    "situation_ja": "事務所の人と物",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nói vị trí đồ trong văn phòng",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nói vị trí đồ trong văn phòng",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nói vị trí đồ trong văn phòng",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nói vị trí đồ trong văn phòng",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nói vị trí đồ trong văn phòng",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      9
+    ],
+    "introduces": [
+      "L10"
+    ],
+    "grammar": [
+      "物は場所にあります",
+      "場所に人がいます",
+      "場所に物があります",
+      "NやN"
+    ],
+    "recycles": [
+      "L8",
+      "L9"
+    ],
+    "unlocks": [
+      11
+    ],
+    "bridgeIn": "Hẹn đi xem nhạc",
+    "bridgeOut": "Nói vị trí đồ trong văn phòng",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 11,
+    "goal": "Kể việc mua sắm và học tập",
+    "situation_ja": "買い物と勉強",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể việc mua sắm và học tập",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể việc mua sắm và học tập",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể việc mua sắm và học tập",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể việc mua sắm và học tập",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể việc mua sắm và học tập",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      10
+    ],
+    "introduces": [
+      "L11"
+    ],
+    "grammar": [
+      "Nを数量詞V",
+      "数量詞＋ください",
+      "期間に～回"
+    ],
+    "recycles": [
+      "L9",
+      "L10"
+    ],
+    "unlocks": [
+      12
+    ],
+    "bridgeIn": "Nói vị trí đồ trong văn phòng",
+    "bridgeOut": "Kể việc mua sắm và học tập",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 12,
+    "goal": "So sánh thời tiết các mùa",
+    "situation_ja": "天気と季節",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · So sánh thời tiết các mùa",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · So sánh thời tiết các mùa",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · So sánh thời tiết các mùa",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · So sánh thời tiết các mùa",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · So sánh thời tiết các mùa",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      11
+    ],
+    "introduces": [
+      "L12"
+    ],
+    "grammar": [
+      "イ形容詞＋かったです",
+      "AはBより～",
+      "範囲でNがいちばん～"
+    ],
+    "recycles": [
+      "L10",
+      "L11"
+    ],
+    "unlocks": [
+      13
+    ],
+    "bridgeIn": "Kể việc mua sắm và học tập",
+    "bridgeOut": "So sánh thời tiết các mùa",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 13,
+    "goal": "Kể kế hoạch cuối tuần",
+    "situation_ja": "買い物と週末",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể kế hoạch cuối tuần",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể kế hoạch cuối tuần",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể kế hoạch cuối tuần",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể kế hoạch cuối tuần",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể kế hoạch cuối tuần",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      12
+    ],
+    "introduces": [
+      "L13"
+    ],
+    "grammar": [
+      "Nが欲しいです",
+      "Vたいです",
+      "Vます語幹＋に行きます"
+    ],
+    "recycles": [
+      "L11",
+      "L12"
+    ],
+    "unlocks": [
+      14
+    ],
+    "bridgeIn": "So sánh thời tiết các mùa",
+    "bridgeOut": "Kể kế hoạch cuối tuần",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 14,
+    "goal": "Nhờ gọi taxi",
+    "situation_ja": "荷物とタクシー",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nhờ gọi taxi",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nhờ gọi taxi",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nhờ gọi taxi",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nhờ gọi taxi",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nhờ gọi taxi",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      13
+    ],
+    "introduces": [
+      "L14"
+    ],
+    "grammar": [
+      "Vてください",
+      "Vましょうか",
+      "Vています"
+    ],
+    "recycles": [
+      "L12",
+      "L13"
+    ],
+    "unlocks": [
+      15
+    ],
+    "bridgeIn": "Kể kế hoạch cuối tuần",
+    "bridgeOut": "Nhờ gọi taxi",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 15,
+    "goal": "Xin phép chụp ảnh",
+    "situation_ja": "美術館で写真",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Xin phép chụp ảnh",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Xin phép chụp ảnh",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Xin phép chụp ảnh",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Xin phép chụp ảnh",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Xin phép chụp ảnh",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      14
+    ],
+    "introduces": [
+      "L15"
+    ],
+    "grammar": [
+      "Vてもいいですか",
+      "Vてはいけません",
+      "場所では"
+    ],
+    "recycles": [
+      "L13",
+      "L14"
+    ],
+    "unlocks": [
+      16
+    ],
+    "bridgeIn": "Nhờ gọi taxi",
+    "bridgeOut": "Xin phép chụp ảnh",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 16,
+    "goal": "Kể hành trình đi học",
+    "situation_ja": "朝から大学へ",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể hành trình đi học",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể hành trình đi học",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể hành trình đi học",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể hành trình đi học",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể hành trình đi học",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      15
+    ],
+    "introduces": [
+      "L16"
+    ],
+    "grammar": [
+      "Vて、Vて、Vます",
+      "Vてから",
+      "ナ形容詞＋で"
+    ],
+    "recycles": [
+      "L14",
+      "L15"
+    ],
+    "unlocks": [
+      17
+    ],
+    "bridgeIn": "Xin phép chụp ảnh",
+    "bridgeOut": "Kể hành trình đi học",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 17,
+    "goal": "Hỏi cách uống thuốc",
+    "situation_ja": "風邪と薬",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi cách uống thuốc",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi cách uống thuốc",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi cách uống thuốc",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi cách uống thuốc",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi cách uống thuốc",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      16
+    ],
+    "introduces": [
+      "L17"
+    ],
+    "grammar": [
+      "Vないでください",
+      "Vなければなりません",
+      "Vなくてもいいです"
+    ],
+    "recycles": [
+      "L15",
+      "L16"
+    ],
+    "unlocks": [
+      18
+    ],
+    "bridgeIn": "Kể hành trình đi học",
+    "bridgeOut": "Hỏi cách uống thuốc",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 18,
+    "goal": "Chia sẻ sở thích",
+    "situation_ja": "趣味と夜の時間",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Chia sẻ sở thích",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Chia sẻ sở thích",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Chia sẻ sở thích",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Chia sẻ sở thích",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Chia sẻ sở thích",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      17
+    ],
+    "introduces": [
+      "L18"
+    ],
+    "grammar": [
+      "趣味はV辞書形＋ことです",
+      "V辞書形＋ことができます",
+      "V辞書形＋前に"
+    ],
+    "recycles": [
+      "L16",
+      "L17"
+    ],
+    "unlocks": [
+      19
+    ],
+    "bridgeIn": "Hỏi cách uống thuốc",
+    "bridgeOut": "Chia sẻ sở thích",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 19,
+    "goal": "Kể chuyến đi Hokkaido",
+    "situation_ja": "北海道と休みの日",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể chuyến đi Hokkaido",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể chuyến đi Hokkaido",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể chuyến đi Hokkaido",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể chuyến đi Hokkaido",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể chuyến đi Hokkaido",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      18
+    ],
+    "introduces": [
+      "L19"
+    ],
+    "grammar": [
+      "Vたことがあります",
+      "Vたり、Vたりします",
+      "ナ形容詞＋になります"
+    ],
+    "recycles": [
+      "L17",
+      "L18"
+    ],
+    "unlocks": [
+      20
+    ],
+    "bridgeIn": "Chia sẻ sở thích",
+    "bridgeOut": "Kể chuyến đi Hokkaido",
+    "register": "polite",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 20,
+    "goal": "Hẹn bạn ngày Chủ nhật",
+    "situation_ja": "友達と日曜日の話",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hẹn bạn ngày Chủ nhật",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hẹn bạn ngày Chủ nhật",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hẹn bạn ngày Chủ nhật",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hẹn bạn ngày Chủ nhật",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hẹn bạn ngày Chủ nhật",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      19
+    ],
+    "introduces": [
+      "L20"
+    ],
+    "grammar": [
+      "普通体の会話",
+      "Vない？",
+      "疑問詞＋普通形"
+    ],
+    "recycles": [
+      "L18",
+      "L19"
+    ],
+    "unlocks": [
+      21
+    ],
+    "bridgeIn": "Kể chuyến đi Hokkaido",
+    "bridgeOut": "Hẹn bạn ngày Chủ nhật",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 21,
+    "goal": "Kể về trận đấu",
+    "situation_ja": "試合の話",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể về trận đấu",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể về trận đấu",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể về trận đấu",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể về trận đấu",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể về trận đấu",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      20
+    ],
+    "introduces": [
+      "L21"
+    ],
+    "grammar": [
+      "普通形＋と思います",
+      "直接引用＋と言いました",
+      "～でしょう？"
+    ],
+    "recycles": [
+      "L19",
+      "L20"
+    ],
+    "unlocks": [
+      22
+    ],
+    "bridgeIn": "Hẹn bạn ngày Chủ nhật",
+    "bridgeOut": "Kể về trận đấu",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 22,
+    "goal": "Mô tả phòng muốn thuê",
+    "situation_ja": "部屋を探します",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Mô tả phòng muốn thuê",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Mô tả phòng muốn thuê",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Mô tả phòng muốn thuê",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Mô tả phòng muốn thuê",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Mô tả phòng muốn thuê",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      21
+    ],
+    "introduces": [
+      "L22"
+    ],
+    "grammar": [
+      "連体修飾",
+      "動詞普通形＋名詞",
+      "修飾節内のが"
+    ],
+    "recycles": [
+      "L20",
+      "L21"
+    ],
+    "unlocks": [
+      23
+    ],
+    "bridgeIn": "Kể về trận đấu",
+    "bridgeOut": "Mô tả phòng muốn thuê",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 23,
+    "goal": "Chỉ đường đến ngân hàng",
+    "situation_ja": "駅から銀行へ",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Chỉ đường đến ngân hàng",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Chỉ đường đến ngân hàng",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Chỉ đường đến ngân hàng",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Chỉ đường đến ngân hàng",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Chỉ đường đến ngân hàng",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      22
+    ],
+    "introduces": [
+      "L23"
+    ],
+    "grammar": [
+      "普通形＋とき",
+      "V辞書形＋と",
+      "経路＋を"
+    ],
+    "recycles": [
+      "L21",
+      "L22"
+    ],
+    "unlocks": [
+      24
+    ],
+    "bridgeIn": "Mô tả phòng muốn thuê",
+    "bridgeOut": "Chỉ đường đến ngân hàng",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 24,
+    "goal": "Nhờ giúp chuyển nhà",
+    "situation_ja": "引っ越しの手伝い",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nhờ giúp chuyển nhà",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nhờ giúp chuyển nhà",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nhờ giúp chuyển nhà",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nhờ giúp chuyển nhà",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nhờ giúp chuyển nhà",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      23
+    ],
+    "introduces": [
+      "L24"
+    ],
+    "grammar": [
+      "Vてくれます",
+      "Vてもらいます",
+      "Vてあげます"
+    ],
+    "recycles": [
+      "L22",
+      "L23"
+    ],
+    "unlocks": [
+      25
+    ],
+    "bridgeIn": "Chỉ đường đến ngân hàng",
+    "bridgeOut": "Nhờ giúp chuyển nhà",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 25,
+    "goal": "Đổi lịch khi trời mưa",
+    "situation_ja": "週末の予定と雨",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Đổi lịch khi trời mưa",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Đổi lịch khi trời mưa",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Đổi lịch khi trời mưa",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Đổi lịch khi trời mưa",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Đổi lịch khi trời mưa",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      24
+    ],
+    "introduces": [
+      "L25"
+    ],
+    "grammar": [
+      "Vたら",
+      "Nがあったら",
+      "Vても"
+    ],
+    "recycles": [
+      "L23",
+      "L24"
+    ],
+    "unlocks": [
+      26
+    ],
+    "bridgeIn": "Nhờ giúp chuyển nhà",
+    "bridgeOut": "Đổi lịch khi trời mưa",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 26,
+    "goal": "Hỏi cách mở tài khoản",
+    "situation_ja": "銀行で口座",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi cách mở tài khoản",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi cách mở tài khoản",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi cách mở tài khoản",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi cách mở tài khoản",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi cách mở tài khoản",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      25
+    ],
+    "introduces": [
+      "L26"
+    ],
+    "grammar": [
+      "～んです",
+      "～んですが",
+      "疑問詞＋Vたらいいですか",
+      "Vていただけませんか"
+    ],
+    "recycles": [
+      "L24",
+      "L25"
+    ],
+    "unlocks": [
+      27
+    ],
+    "bridgeIn": "Đổi lịch khi trời mưa",
+    "bridgeOut": "Hỏi cách mở tài khoản",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 27,
+    "goal": "Đặt phòng gần biển",
+    "situation_ja": "海の近くのホテル",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Đặt phòng gần biển",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Đặt phòng gần biển",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Đặt phòng gần biển",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Đặt phòng gần biển",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Đặt phòng gần biển",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      26
+    ],
+    "introduces": [
+      "L27"
+    ],
+    "grammar": [
+      "可能動詞",
+      "見えます",
+      "聞こえます",
+      "Nだけ"
+    ],
+    "recycles": [
+      "L25",
+      "L26"
+    ],
+    "unlocks": [
+      28
+    ],
+    "bridgeIn": "Hỏi cách mở tài khoản",
+    "bridgeOut": "Đặt phòng gần biển",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 28,
+    "goal": "Kể thói quen tự học",
+    "situation_ja": "毎日の勉強",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Kể thói quen tự học",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Kể thói quen tự học",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Kể thói quen tự học",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Kể thói quen tự học",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Kể thói quen tự học",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      27
+    ],
+    "introduces": [
+      "L28"
+    ],
+    "grammar": [
+      "Vます語幹＋ながら",
+      "習慣のVています",
+      "普通形＋し"
+    ],
+    "recycles": [
+      "L26",
+      "L27"
+    ],
+    "unlocks": [
+      29
+    ],
+    "bridgeIn": "Đặt phòng gần biển",
+    "bridgeOut": "Kể thói quen tự học",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 29,
+    "goal": "Xác nhận đã khóa cửa",
+    "situation_ja": "事務所の窓と鍵",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Xác nhận đã khóa cửa",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Xác nhận đã khóa cửa",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Xác nhận đã khóa cửa",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Xác nhận đã khóa cửa",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Xác nhận đã khóa cửa",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      28
+    ],
+    "introduces": [
+      "L29"
+    ],
+    "grammar": [
+      "自動詞＋ています",
+      "Vてしまいました"
+    ],
+    "recycles": [
+      "L27",
+      "L28"
+    ],
+    "unlocks": [
+      30
+    ],
+    "bridgeIn": "Kể thói quen tự học",
+    "bridgeOut": "Xác nhận đã khóa cửa",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 30,
+    "goal": "Phân công chuẩn bị họp",
+    "situation_ja": "会議の準備",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Phân công chuẩn bị họp",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Phân công chuẩn bị họp",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Phân công chuẩn bị họp",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Phân công chuẩn bị họp",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Phân công chuẩn bị họp",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      29
+    ],
+    "introduces": [
+      "L30"
+    ],
+    "grammar": [
+      "他動詞＋てあります",
+      "Vておきます",
+      "そのままにしておきます"
+    ],
+    "recycles": [
+      "L28",
+      "L29"
+    ],
+    "unlocks": [
+      31
+    ],
+    "bridgeIn": "Xác nhận đã khóa cửa",
+    "bridgeOut": "Phân công chuẩn bị họp",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 31,
+    "goal": "Bàn kế hoạch nghỉ hè",
+    "situation_ja": "夏休みの計画",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Bàn kế hoạch nghỉ hè",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Bàn kế hoạch nghỉ hè",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Bàn kế hoạch nghỉ hè",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Bàn kế hoạch nghỉ hè",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Bàn kế hoạch nghỉ hè",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      30
+    ],
+    "introduces": [
+      "L31"
+    ],
+    "grammar": [
+      "意向形＋と思っています",
+      "V辞書形＋つもりです",
+      "V辞書形＋予定です"
+    ],
+    "recycles": [
+      "L29",
+      "L30"
+    ],
+    "unlocks": [
+      32
+    ],
+    "bridgeIn": "Phân công chuẩn bị họp",
+    "bridgeOut": "Bàn kế hoạch nghỉ hè",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 32,
+    "goal": "Hỏi thăm sức khỏe",
+    "situation_ja": "風邪と明日の天気",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi thăm sức khỏe",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi thăm sức khỏe",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi thăm sức khỏe",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi thăm sức khỏe",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi thăm sức khỏe",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      31
+    ],
+    "introduces": [
+      "L32"
+    ],
+    "grammar": [
+      "Vたほうがいいです",
+      "普通形＋でしょう",
+      "普通形＋かもしれません"
+    ],
+    "recycles": [
+      "L30",
+      "L31"
+    ],
+    "unlocks": [
+      33
+    ],
+    "bridgeIn": "Bàn kế hoạch nghỉ hè",
+    "bridgeOut": "Hỏi thăm sức khỏe",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 33,
+    "goal": "Nhắn lại chỗ đỗ xe",
+    "situation_ja": "駐車場と伝言",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nhắn lại chỗ đỗ xe",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nhắn lại chỗ đỗ xe",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nhắn lại chỗ đỗ xe",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nhắn lại chỗ đỗ xe",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nhắn lại chỗ đỗ xe",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      32
+    ],
+    "introduces": [
+      "L33"
+    ],
+    "grammar": [
+      "命令形",
+      "禁止形",
+      "～と書いてあります",
+      "～という意味です",
+      "～と伝えていただけませんか"
+    ],
+    "recycles": [
+      "L31",
+      "L32"
+    ],
+    "unlocks": [
+      34
+    ],
+    "bridgeIn": "Hỏi thăm sức khỏe",
+    "bridgeOut": "Nhắn lại chỗ đỗ xe",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 34,
+    "goal": "Trao đổi việc nấu tối",
+    "situation_ja": "晩ごはんの準備",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Trao đổi việc nấu tối",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Trao đổi việc nấu tối",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Trao đổi việc nấu tối",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Trao đổi việc nấu tối",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Trao đổi việc nấu tối",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      33
+    ],
+    "introduces": [
+      "L34"
+    ],
+    "grammar": [
+      "Nのとおりに",
+      "Vたあとで",
+      "VないでV"
+    ],
+    "recycles": [
+      "L32",
+      "L33"
+    ],
+    "unlocks": [
+      35
+    ],
+    "bridgeIn": "Nhắn lại chỗ đỗ xe",
+    "bridgeOut": "Trao đổi việc nấu tối",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 35,
+    "goal": "Giải thích đường đến ga",
+    "situation_ja": "駅への行き方",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Giải thích đường đến ga",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Giải thích đường đến ga",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Giải thích đường đến ga",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Giải thích đường đến ga",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Giải thích đường đến ga",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      34
+    ],
+    "introduces": [
+      "L35"
+    ],
+    "grammar": [
+      "Vば",
+      "Nなら",
+      "条件形＋可能表現"
+    ],
+    "recycles": [
+      "L33",
+      "L34"
+    ],
+    "unlocks": [
+      36
+    ],
+    "bridgeIn": "Trao đổi việc nấu tối",
+    "bridgeOut": "Giải thích đường đến ga",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 36,
+    "goal": "Trao đổi qua điện thoại",
+    "situation_ja": "電話と日本語",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Trao đổi qua điện thoại",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Trao đổi qua điện thoại",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Trao đổi qua điện thoại",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Trao đổi qua điện thoại",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Trao đổi qua điện thoại",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      35
+    ],
+    "introduces": [
+      "L36"
+    ],
+    "grammar": [
+      "可能形＋ように",
+      "Vようになります",
+      "Vないようにしています"
+    ],
+    "recycles": [
+      "L34",
+      "L35"
+    ],
+    "unlocks": [
+      37
+    ],
+    "bridgeIn": "Giải thích đường đến ga",
+    "bridgeOut": "Trao đổi qua điện thoại",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 37,
+    "goal": "Hỏi giấy tờ cần mang",
+    "situation_ja": "会社の書類と会議",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi giấy tờ cần mang",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi giấy tờ cần mang",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi giấy tờ cần mang",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi giấy tờ cần mang",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi giấy tờ cần mang",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      36
+    ],
+    "introduces": [
+      "L37"
+    ],
+    "grammar": [
+      "直接受身",
+      "持ち主の受身",
+      "物を主語にする受身"
+    ],
+    "recycles": [
+      "L35",
+      "L36"
+    ],
+    "unlocks": [
+      38
+    ],
+    "bridgeIn": "Trao đổi qua điện thoại",
+    "bridgeOut": "Hỏi giấy tờ cần mang",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 38,
+    "goal": "Lập danh sách đi chợ",
+    "situation_ja": "料理と買い物",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Lập danh sách đi chợ",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Lập danh sách đi chợ",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Lập danh sách đi chợ",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Lập danh sách đi chợ",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Lập danh sách đi chợ",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      37
+    ],
+    "introduces": [
+      "L38"
+    ],
+    "grammar": [
+      "V普通形＋のが好きです",
+      "V辞書形＋のを忘れます",
+      "V普通形＋のはNです"
+    ],
+    "recycles": [
+      "L36",
+      "L37"
+    ],
+    "unlocks": [
+      39
+    ],
+    "bridgeIn": "Hỏi giấy tờ cần mang",
+    "bridgeOut": "Lập danh sách đi chợ",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 39,
+    "goal": "Báo thay đổi do bão",
+    "situation_ja": "台風の日の連絡",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Báo thay đổi do bão",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Báo thay đổi do bão",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Báo thay đổi do bão",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Báo thay đổi do bão",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Báo thay đổi do bão",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      38
+    ],
+    "introduces": [
+      "L39"
+    ],
+    "grammar": [
+      "原因のNで",
+      "Vなくて",
+      "普通形＋ので"
+    ],
+    "recycles": [
+      "L37",
+      "L38"
+    ],
+    "unlocks": [
+      40
+    ],
+    "bridgeIn": "Lập danh sách đi chợ",
+    "bridgeOut": "Báo thay đổi do bão",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 40,
+    "goal": "Xác nhận trước chuyến đi",
+    "situation_ja": "旅行の前の確認",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Xác nhận trước chuyến đi",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Xác nhận trước chuyến đi",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Xác nhận trước chuyến đi",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Xác nhận trước chuyến đi",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Xác nhận trước chuyến đi",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      39
+    ],
+    "introduces": [
+      "L40"
+    ],
+    "grammar": [
+      "疑問詞＋普通形＋か",
+      "普通形＋かどうか",
+      "Vてみます"
+    ],
+    "recycles": [
+      "L38",
+      "L39"
+    ],
+    "unlocks": [
+      41
+    ],
+    "bridgeIn": "Báo thay đổi do bão",
+    "bridgeOut": "Xác nhận trước chuyến đi",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 41,
+    "goal": "Chúc mừng thầy cô",
+    "situation_ja": "先生とお祝い",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Chúc mừng thầy cô",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Chúc mừng thầy cô",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Chúc mừng thầy cô",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Chúc mừng thầy cô",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Chúc mừng thầy cô",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      40
+    ],
+    "introduces": [
+      "L41"
+    ],
+    "grammar": [
+      "Nをいただきます",
+      "Vてくださいます",
+      "NにNをやります"
+    ],
+    "recycles": [
+      "L39",
+      "L40"
+    ],
+    "unlocks": [
+      42
+    ],
+    "bridgeIn": "Xác nhận trước chuyến đi",
+    "bridgeOut": "Chúc mừng thầy cô",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 42,
+    "goal": "Hỏi thủ tục du học",
+    "situation_ja": "留学の準備",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi thủ tục du học",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi thủ tục du học",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi thủ tục du học",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi thủ tục du học",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi thủ tục du học",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      41
+    ],
+    "introduces": [
+      "L42"
+    ],
+    "grammar": [
+      "V辞書形＋ために",
+      "V辞書形＋のに便利です",
+      "V辞書形＋のに使います"
+    ],
+    "recycles": [
+      "L40",
+      "L41"
+    ],
+    "unlocks": [
+      43
+    ],
+    "bridgeIn": "Chúc mừng thầy cô",
+    "bridgeOut": "Hỏi thủ tục du học",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 43,
+    "goal": "Đề xuất nơi ăn trưa",
+    "situation_ja": "昼ごはんと空の様子",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Đề xuất nơi ăn trưa",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Đề xuất nơi ăn trưa",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Đề xuất nơi ăn trưa",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Đề xuất nơi ăn trưa",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Đề xuất nơi ăn trưa",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      42
+    ],
+    "introduces": [
+      "L43"
+    ],
+    "grammar": [
+      "イ形容詞語幹＋そうです",
+      "Vます語幹＋そうです",
+      "Vて来ます"
+    ],
+    "recycles": [
+      "L41",
+      "L42"
+    ],
+    "unlocks": [
+      44
+    ],
+    "bridgeIn": "Hỏi thủ tục du học",
+    "bridgeOut": "Đề xuất nơi ăn trưa",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 44,
+    "goal": "Nhờ chuẩn bị phòng",
+    "situation_ja": "買い物と部屋の準備",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Nhờ chuẩn bị phòng",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Nhờ chuẩn bị phòng",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Nhờ chuẩn bị phòng",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Nhờ chuẩn bị phòng",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Nhờ chuẩn bị phòng",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      43
+    ],
+    "introduces": [
+      "L44"
+    ],
+    "grammar": [
+      "～すぎます",
+      "Vます語幹＋やすいです",
+      "イ形容詞＋くします"
+    ],
+    "recycles": [
+      "L42",
+      "L43"
+    ],
+    "unlocks": [
+      45
+    ],
+    "bridgeIn": "Đề xuất nơi ăn trưa",
+    "bridgeOut": "Nhờ chuẩn bị phòng",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 45,
+    "goal": "Thông báo lịch họp",
+    "situation_ja": "会議の連絡",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Thông báo lịch họp",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Thông báo lịch họp",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Thông báo lịch họp",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Thông báo lịch họp",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Thông báo lịch họp",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      44
+    ],
+    "introduces": [
+      "L45"
+    ],
+    "grammar": [
+      "V普通形＋場合は",
+      "普通形＋のに"
+    ],
+    "recycles": [
+      "L43",
+      "L44"
+    ],
+    "unlocks": [
+      46
+    ],
+    "bridgeIn": "Nhờ chuẩn bị phòng",
+    "bridgeOut": "Thông báo lịch họp",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 46,
+    "goal": "Đề nghị cách điều hành họp",
+    "situation_ja": "会議の進み方",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Đề nghị cách điều hành họp",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Đề nghị cách điều hành họp",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Đề nghị cách điều hành họp",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Đề nghị cách điều hành họp",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Đề nghị cách điều hành họp",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      45
+    ],
+    "introduces": [
+      "L46"
+    ],
+    "grammar": [
+      "V辞書形＋ところです",
+      "Vている＋ところです",
+      "Vたばかりです",
+      "普通形＋はずです"
+    ],
+    "recycles": [
+      "L44",
+      "L45"
+    ],
+    "unlocks": [
+      47
+    ],
+    "bridgeIn": "Thông báo lịch họp",
+    "bridgeOut": "Đề nghị cách điều hành họp",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 47,
+    "goal": "Mô tả tình hình ở ga",
+    "situation_ja": "天気と駅の様子",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Mô tả tình hình ở ga",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Mô tả tình hình ở ga",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Mô tả tình hình ở ga",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Mô tả tình hình ở ga",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Mô tả tình hình ở ga",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      46
+    ],
+    "introduces": [
+      "L47"
+    ],
+    "grammar": [
+      "伝聞の普通形＋そうです",
+      "～によると",
+      "推量の～ようです"
+    ],
+    "recycles": [
+      "L45",
+      "L46"
+    ],
+    "unlocks": [
+      48
+    ],
+    "bridgeIn": "Đề nghị cách điều hành họp",
+    "bridgeOut": "Mô tả tình hình ở ga",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 48,
+    "goal": "Hỏi về buổi đào tạo",
+    "situation_ja": "新入社員の研修",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hỏi về buổi đào tạo",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hỏi về buổi đào tạo",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hỏi về buổi đào tạo",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hỏi về buổi đào tạo",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hỏi về buổi đào tạo",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      47
+    ],
+    "introduces": [
+      "L48"
+    ],
+    "grammar": [
+      "使役形",
+      "人を＋自動詞の使役",
+      "人に＋他動詞の使役",
+      "Vさせていただけませんか"
+    ],
+    "recycles": [
+      "L46",
+      "L47"
+    ],
+    "unlocks": [
+      49
+    ],
+    "bridgeIn": "Mô tả tình hình ở ga",
+    "bridgeOut": "Hỏi về buổi đào tạo",
+    "register": "polite/casual",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 49,
+    "goal": "Đón khách tại công ty",
+    "situation_ja": "会社でお客様を迎えます",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Đón khách tại công ty",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Đón khách tại công ty",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Đón khách tại công ty",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Đón khách tại công ty",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Đón khách tại công ty",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      48
+    ],
+    "introduces": [],
+    "grammar": [
+      "尊敬語",
+      "いらっしゃいます",
+      "おVます語幹＋です",
+      "ご覧になります"
+    ],
+    "recycles": [
+      "L47",
+      "L48"
+    ],
+    "unlocks": [
+      50
+    ],
+    "bridgeIn": "Hỏi về buổi đào tạo",
+    "bridgeOut": "Đón khách tại công ty",
+    "register": "keigo",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 50,
+    "goal": "Hướng dẫn khách ở lễ tân",
+    "situation_ja": "会社の受付でお客様を案内します",
+    "functions": [
+      "Mở lời",
+      "Hỏi thông tin",
+      "Trả lời",
+      "Xác nhận lại",
+      "Kết thúc"
+    ],
+    "canDo": [
+      {
+        "action": "Mở lời",
+        "task": "Mở lời · Hướng dẫn khách ở lễ tân",
+        "evidence": "chào đúng vai"
+      },
+      {
+        "action": "Hỏi thông tin",
+        "task": "Hỏi thông tin · Hướng dẫn khách ở lễ tân",
+        "evidence": "đặt câu hỏi"
+      },
+      {
+        "action": "Trả lời",
+        "task": "Trả lời · Hướng dẫn khách ở lễ tân",
+        "evidence": "nêu một chi tiết"
+      },
+      {
+        "action": "Xác nhận lại",
+        "task": "Xác nhận lại · Hướng dẫn khách ở lễ tân",
+        "evidence": "nhắc lại thông tin"
+      },
+      {
+        "action": "Kết thúc",
+        "task": "Kết thúc · Hướng dẫn khách ở lễ tân",
+        "evidence": "đáp lời lịch sự"
+      }
+    ],
+    "requires": [
+      49
+    ],
+    "introduces": [],
+    "grammar": [
+      "謙譲語",
+      "～と申します",
+      "ご＋漢語サ変語幹＋します",
+      "お＋Vます語幹＋します"
+    ],
+    "recycles": [
+      "L48"
+    ],
+    "unlocks": [],
+    "bridgeIn": "Đón khách tại công ty",
+    "bridgeOut": "Hướng dẫn khách ở lễ tân",
+    "register": "keigo",
+    "source": "docs/SOURCES.md · JF A2 (mục tiêu tự soạn), data/grammar-scope.json",
+    "review_status": "draft"
+  }
+]

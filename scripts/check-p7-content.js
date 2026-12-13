@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
-import { readdirSync } from "node:fs";
+import { readdirSync, statSync } from "node:fs";
 import scope from "../data/grammar-scope.json" with { type: "json" };
 import { lessonCatalog, references, sentences } from "../src/data/curriculum.js";
 import { createP5References } from "../src/features/p5/referenceAdapter.js";
+import { getScenePhoto } from "../src/features/p5/scenePhotos.js";
+import { getReferenceAudio, getSentenceAudio } from "../src/data/voicevox.js";
 
 const batchName = (first) => [first, first + 4]
   .map((lesson) => `L${String(lesson).padStart(2, "0")}`).join("-") + ".json";
@@ -41,7 +43,10 @@ for (const [index, lessonScope] of scope.lessons.entries()) {
     assert.equal(sentence.level, lesson <= 25 ? "N5" : "N4", id);
     assert.ok(registers.has(sentence.register), id);
     assert.equal(sentence.review_status, "draft", id);
-    assert.deepEqual(sentence.audio, { kind: "voicevox", url: "" }, id);
+    assert.deepEqual(sentence.audio, {
+      kind: "voicevox",
+      url: sentence.audio.url ? `/audio/${id}.mp3` : "",
+    }, id);
     assert.ok(sentence.ja.trim() && sentence.vi.trim() && sentence.situation_ja.trim(), id);
     assert.match(sentence.kana, /^[\p{Script=Hiragana}ー、。「」？！?!]+$/u, id);
     assert.ok(sentence.grammar.length && sentence.grammar.every((tag) => allowed.has(tag)), id);
@@ -54,3 +59,29 @@ for (const [index, lessonScope] of scope.lessons.entries()) {
 }
 
 console.log("P7: 1,000 sentences in 10 batches, 20 per lesson, and 50 References with guides validated.");
+
+if (process.argv.includes("--media")) {
+  const scenes = new Set();
+  const files = new Set();
+  function checkAudio(asset) {
+    assert.ok(asset.endsWith(".mp3") && !files.has(asset), asset);
+    assert.ok(statSync(new URL(`../public${asset}`, import.meta.url)).size > 512, asset);
+    files.add(asset);
+  }
+
+  for (const reference of references) {
+    const scene = getScenePhoto(reference.lesson);
+    const photo = scene.style.backgroundImage.match(/"(\/scenes\/[^"]+)"/u)?.[1];
+    assert.ok(photo && statSync(new URL(`../public${photo}`, import.meta.url)).size > 512);
+    scenes.add(`${photo} ${scene.style.backgroundPosition}`);
+    const expectedClips = reference.script.flatMap(({ ja }) =>
+      (ja.match(/[^。！？!?]+[。！？!?]*/gu) ?? []).filter((text) => text.trim()),
+    );
+    const clips = getReferenceAudio(reference);
+    assert.equal(clips.length, expectedClips.length, reference.id);
+    clips.forEach(({ url }) => checkAudio(url));
+  }
+  sentences.forEach((sentence) => checkAudio(getSentenceAudio(sentence)));
+  assert.equal(scenes.size, 50);
+  console.log(`Media: 50 distinct scenes and ${files.size.toLocaleString("en-US")} VOICEVOX clips validated.`);
+}

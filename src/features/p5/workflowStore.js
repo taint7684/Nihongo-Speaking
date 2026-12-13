@@ -1,4 +1,5 @@
 import Dexie from "dexie";
+import { SUBSTITUTION_PASS_SCORE } from "../../data/substitution.js";
 
 const MIN_LESSON = 1;
 const MAX_LESSON = 50;
@@ -23,6 +24,8 @@ function normalizeWorkflow(workflow, lesson) {
   return {
     lesson,
     roleplayCompletedAt: workflow?.roleplayCompletedAt ?? null,
+    substitutionCompletedAt: workflow?.substitutionCompletedAt ?? null,
+    shadowingCompletedAt: workflow?.shadowingCompletedAt ?? null,
     completedSpeakingLevels: [...new Set(workflow?.completedSpeakingLevels ?? [])]
       .filter((level) => Number.isInteger(level) && level >= 1 && level <= MAX_SPEAKING_LEVEL)
       .sort((left, right) => left - right),
@@ -68,6 +71,21 @@ export function isStepFiveComplete(workflow) {
 export async function markRoleplayComplete(lesson) {
   return updateWorkflow(lesson, (current) => ({
     roleplayCompletedAt: current.roleplayCompletedAt ?? new Date(),
+  }));
+}
+
+export async function markSubstitutionComplete(lesson, score) {
+  if (!Number.isInteger(score) || score < SUBSTITUTION_PASS_SCORE || score > 10) {
+    throw new Error("Substitution requires at least 8 correct answers out of 10.");
+  }
+  return updateWorkflow(lesson, (current) => ({
+    substitutionCompletedAt: current.substitutionCompletedAt ?? new Date(),
+  }));
+}
+
+export async function markShadowingComplete(lesson) {
+  return updateWorkflow(lesson, (current) => ({
+    shadowingCompletedAt: current.shadowingCompletedAt ?? new Date(),
   }));
 }
 

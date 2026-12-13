@@ -1,0 +1,104 @@
+[
+  {
+    "id": "V1-0",
+    "ja": "リン",
+    "kana": "りん",
+    "vi": "Linh",
+    "intent": "Gọi tên",
+    "tokens": [
+      "リン"
+    ],
+    "audio": "ja-JP",
+    "example": "リンです。"
+  },
+  {
+    "id": "V1-1",
+    "ja": "がくせい",
+    "kana": "がくせい",
+    "vi": "sinh viên",
+    "intent": "Gọi tên",
+    "tokens": [
+      "が",
+      "く",
+      "せい"
+    ],
+    "audio": "ja-JP",
+    "example": "はい、がくせいです。"
+  },
+  {
+    "id": "V1-2",
+    "ja": "せんせい",
+    "kana": "せんせい",
+    "vi": "giáo viên",
+    "intent": "Gọi tên",
+    "tokens": [
+      "せんせい"
+    ],
+    "audio": "ja-JP",
+    "example": "せんせいじゃありません。"
+  },
+  {
+    "id": "V1-3",
+    "ja": "かいしゃいん",
+    "kana": "かいしゃいん",
+    "vi": "nhân viên công ty",
+    "intent": "Gọi tên",
+    "tokens": [
+      "かいしゃ",
+      "い",
+      "ん"
+    ],
+    "audio": "ja-JP",
+    "example": "かいしゃいんです。"
+  },
+  {
+    "id": "V1-4",
+    "ja": "ベトナム",
+    "kana": "べとなむ",
+    "vi": "Việt Nam",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ベトナム"
+    ],
+    "audio": "ja-JP",
+    "example": "ベトナムです。"
+  },
+  {
+    "id": "V1-5",
+    "ja": "わたし",
+    "kana": "わたし",
+    "vi": "tôi",
+    "intent": "Gọi tên",
+    "tokens": [
+      "わたし"
+    ],
+    "audio": "ja-JP",
+    "example": "わたしもがくせいです。"
+  },
+  {
+    "id": "V1-6",
+    "ja": "だいがく",
+    "kana": "だいがく",
+    "vi": "đại học",
+    "intent": "Gọi tên",
+    "tokens": [
+      "だい",
+      "が",
+      "く"
+    ],
+    "audio": "ja-JP",
+    "example": "ハノイだいがくのリンです。"
+  },
+  {
+    "id": "V1-7",
+    "ja": "マイ",
+    "kana": "まい",
+    "vi": "Mai",
+    "intent": "Gọi tên",
+    "tokens": [
+      "マイ"
+    ],
+    "audio": "ja-JP",
+    "example": "マイさんもですか。"
+  }
+]

@@ -1,0 +1,497 @@
+[
+  {
+    "ja": "リンです。",
+    "kana": "りんです。",
+    "vi": "Tôi là Linh",
+    "intent": "Đáp lời",
+    "tokens": [
+      "リン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0001",
+    "group": "A",
+    "cue": "おなまえは？",
+    "variants": [
+      "リンです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、がくせいです。",
+    "kana": "はい、がくせいです。",
+    "vi": "Vâng, sinh viên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "が",
+      "く",
+      "せい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0002",
+    "group": "A",
+    "cue": "がくせいですか。",
+    "variants": [
+      "はい、がくせいです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいえ、がくせいです。",
+    "kana": "いいえ、がくせいです。",
+    "vi": "Không, tôi là sinh viên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いいえ",
+      "、",
+      "が",
+      "く",
+      "せい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0003",
+    "group": "A",
+    "cue": "かいしゃいんですか。",
+    "variants": [
+      "いいえ、がくせいです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ベトナムです。",
+    "kana": "べとなむです。",
+    "vi": "Việt Nam",
+    "intent": "Đáp lời",
+    "tokens": [
+      "ベトナム",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0004",
+    "group": "A",
+    "cue": "おくには？",
+    "variants": [
+      "ベトナムです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい、そうです。",
+    "kana": "はい、そうです。",
+    "vi": "Vâng, đúng rồi",
+    "intent": "Đáp lời",
+    "tokens": [
+      "はい",
+      "、",
+      "そう",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0005",
+    "group": "A",
+    "cue": "ハノイだいがくですか。",
+    "variants": [
+      "はい、そうです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "いいえ、リンです。",
+    "kana": "いいえ、りんです。",
+    "vi": "Không, tôi là Linh",
+    "intent": "Đáp lời",
+    "tokens": [
+      "いいえ",
+      "、",
+      "リン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0006",
+    "group": "A",
+    "cue": "マイさんですか。",
+    "variants": [
+      "いいえ、リンです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "せんせいじゃありません。",
+    "kana": "せんせいじゃありません。",
+    "vi": "Không phải giáo viên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "せんせい",
+      "じゃ",
+      "ありま",
+      "せん",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0007",
+    "group": "A",
+    "cue": "せんせいですか。",
+    "variants": [
+      "せんせいじゃありません"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "わたしもがくせいです。",
+    "kana": "わたしもがくせいです。",
+    "vi": "Tôi cũng là sinh viên",
+    "intent": "Đáp lời",
+    "tokens": [
+      "わたし",
+      "もがく",
+      "せい",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0008",
+    "group": "A",
+    "cue": "わたしはがくせいです。",
+    "variants": [
+      "わたしもがくせいです"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "こちらこそ。",
+    "kana": "こちらこそ。",
+    "vi": "Tôi cũng vậy",
+    "intent": "Đáp lời",
+    "tokens": [
+      "こちら",
+      "こそ",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0009",
+    "group": "A",
+    "cue": "よろしくおねがいします。",
+    "variants": [
+      "こちらこそ"
+    ],
+    "freqTier": 1,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はじめまして。",
+    "kana": "はじめまして。",
+    "vi": "Lần đầu gặp mặt",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "はじめまして",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0010",
+    "group": "B",
+    "cue": "しょたいめん",
+    "variants": [
+      "はじめまして"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ベトナムじんです。",
+    "kana": "べとなむじんです。",
+    "vi": "Tôi là người Việt",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "ベトナム",
+      "じん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0011",
+    "group": "B",
+    "cue": "じこしょうかい",
+    "variants": [
+      "ベトナムじんです"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "かいしゃいんです。",
+    "kana": "かいしゃいんです。",
+    "vi": "Nhân viên công ty",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "かいしゃ",
+      "い",
+      "ん",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0012",
+    "group": "B",
+    "cue": "しごと",
+    "variants": [
+      "かいしゃいんです"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "ハノイだいがくのリンです。",
+    "kana": "はのいだいがくのりんです。",
+    "vi": "Linh ở ĐH Hà Nội",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "ハノイ",
+      "だい",
+      "が",
+      "く",
+      "の",
+      "リン",
+      "です",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0013",
+    "group": "B",
+    "cue": "だいがく",
+    "variants": [
+      "ハノイだいがくのリンです"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "がくせいですか。",
+    "kana": "がくせいですか。",
+    "vi": "Bạn là sinh viên à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "が",
+      "く",
+      "せい",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0014",
+    "group": "B",
+    "cue": "あいてのしごと",
+    "variants": [
+      "がくせいですか"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "マイさんもですか。",
+    "kana": "まいさんもですか。",
+    "vi": "Mai cũng vậy à",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "マイ",
+      "さん",
+      "も",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0015",
+    "group": "B",
+    "cue": "きょうつうてん",
+    "variants": [
+      "マイさんもですか"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "がくせいじゃありません。",
+    "kana": "がくせいじゃありません。",
+    "vi": "Không phải sinh viên",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "が",
+      "く",
+      "せい",
+      "じゃ",
+      "ありま",
+      "せん",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0016",
+    "group": "B",
+    "cue": "ひてい",
+    "variants": [
+      "がくせいじゃありません"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "どうぞよろしく。",
+    "kana": "どうぞよろしく。",
+    "vi": "Mong được giúp đỡ",
+    "intent": "Nói theo tình huống",
+    "tokens": [
+      "どうぞ",
+      "よろしく",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0017",
+    "group": "B",
+    "cue": "あいさつ",
+    "variants": [
+      "どうぞよろしく"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Ngắt nhẹ sau chủ đề, giữ nguyên độ dài âm.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "あ、マイさん。",
+    "kana": "あ、まいさん。",
+    "vi": "À, bạn Mai",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "あ",
+      "、",
+      "マイ",
+      "さん",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0018",
+    "group": "C",
+    "cue": "マイです。",
+    "variants": [
+      "あ、マイさん"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "そうですか。",
+    "kana": "そうですか。",
+    "vi": "Ra vậy",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "そう",
+      "です",
+      "か",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0019",
+    "group": "C",
+    "cue": "せんせいです。",
+    "variants": [
+      "そうですか"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  },
+  {
+    "ja": "はい。",
+    "kana": "はい。",
+    "vi": "Vâng",
+    "intent": "Giữ nhịp",
+    "tokens": [
+      "はい",
+      "。"
+    ],
+    "audio": "ja-JP",
+    "lesson": 1,
+    "id": "R-0020",
+    "group": "C",
+    "cue": "リンさん？",
+    "variants": [
+      "はい"
+    ],
+    "freqTier": 2,
+    "situation": "Tự giới thiệu khi gặp lần đầu",
+    "nativeNote": "Đáp ngắn, giữ nhịp của người đối diện.",
+    "review_status": "draft"
+  }
+]

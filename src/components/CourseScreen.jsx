@@ -2,6 +2,10 @@ import React, { useMemo, useState } from "react";
 import { lessonCatalog, references, sentences } from "../data/curriculum.js";
 import LessonZero from "./LessonZero.jsx";
 import VoiceComparison from "./VoiceComparison.jsx";
+import ModelAudio, { VoiceCredit } from "./ModelAudio.jsx";
+import SubstitutionPanel from "./SubstitutionPanel.jsx";
+import { getReferenceAudio, getSentenceAudio } from "../data/voicevox.js";
+import { markShadowingComplete } from "../features/p5/workflowStore.js";
 
 const shadowingStages = [
   {
@@ -49,6 +53,7 @@ function Translation({ lesson, children }) {
 }
 
 function SentenceCard({ sentence, showFurigana }) {
+  const audioUrl = getSentenceAudio(sentence);
   return (
     <article className="p2-sentence-card">
       <div className="p2-sentence-meta">
@@ -63,9 +68,10 @@ function SentenceCard({ sentence, showFurigana }) {
         <div className="p2-tags">
           {sentence.grammar.map((item) => <span key={item}>{item}</span>)}
         </div>
-        <button className="p2-audio-pending" disabled title="Chưa có tệp audio VOICEVOX trong dự án" type="button">
-          Audio chờ tạo
-        </button>
+        {audioUrl && <div>
+          <ModelAudio urls={[audioUrl]} label="Nghe câu" />
+          <VoiceCredit sentence />
+        </div>}
       </div>
     </article>
   );
@@ -156,9 +162,38 @@ function ReferencePanel({ reference, showFurigana }) {
 
 function ShadowingPanel({ reference, lessonSentences, showFurigana }) {
   const [stage, setStage] = useState(1);
+  const [part, setPart] = useState(0);
+  const [listened, setListened] = useState([]);
+  const [completed, setCompleted] = useState([]);
+  const [saving, setSaving] = useState(false);
+  const [notice, setNotice] = useState("");
   const currentStage = shadowingStages.find((item) => item.id === stage);
-  const practiceText = reference.script[0];
   const supportingSentence = lessonSentences[0];
+  const clips = getReferenceAudio(reference);
+  const urls = clips.map(({ url }) => url);
+  const stageReady = stage === 2 ? listened.filter((item) => item.startsWith("2:")).length === clips.length
+    : listened.includes(String(stage));
+
+  function markListened() {
+    const key = stage === 2 ? `2:${part}` : String(stage);
+    setListened((previous) => [...new Set([...previous, key])]);
+  }
+
+  async function completeStage() {
+    const next = [...new Set([...completed, stage])];
+    setSaving(true);
+    setNotice("");
+    try {
+      if (next.length === shadowingStages.length) await markShadowingComplete(reference.lesson);
+      setCompleted(next);
+      if (next.length === shadowingStages.length) setNotice("Đã hoàn thành và lưu đủ ba nấc shadowing.");
+      else if (stage < shadowingStages.length) setStage(stage + 1);
+    } catch {
+      setNotice("Chưa lưu được tiến độ. Hãy thử lại.");
+    } finally {
+      setSaving(false);
+    }
+  }
 
   return (
     <div className="p2-shadowing-layout">
@@ -180,7 +215,7 @@ function ShadowingPanel({ reference, lessonSentences, showFurigana }) {
               role="tab"
               type="button"
             >
-              <span>{item.id}</span><b>{item.title}</b>
+              <span>{completed.includes(item.id) ? "✓" : item.id}</span><b>{item.title}</b>
             </button>
           ))}
         </div>
@@ -188,17 +223,34 @@ function ShadowingPanel({ reference, lessonSentences, showFurigana }) {
           <p>{currentStage.instruction}</p>
           <div className="p2-model-line">
             <span className="p2-kicker">CÂU MẪU · DRAFT</span>
-            <p className="p2-japanese-sentence"><JapaneseRuby ja={practiceText.ja} kana={practiceText.kana} showFurigana={showFurigana} /></p>
+            <p className="p2-japanese-sentence">
+              {stage === 2 && clips[part] ? <span lang="ja">{clips[part].text}</span>
+                : reference.script.map((line, index) => (
+                  <React.Fragment key={index}>
+                    {index > 0 && <br />}
+                    <JapaneseRuby ja={line.ja} kana={line.kana} showFurigana={showFurigana} />
+                  </React.Fragment>
+                ))}
+            </p>
             <span>{supportingSentence.situation_ja}</span>
           </div>
         </div>
-        <div className="p2-audio-block" role="status">
-          <strong>Chưa có audio tham chiếu VOICEVOX</strong>
-          <p>
-            Bước nghe mẫu đang chờ tệp audio được tạo và cấp credit. Không phát giọng
-            thay thế hoặc gọi nội dung này là giọng người bản xứ.
-          </p>
-          <button className="p2-audio-pending large" disabled type="button">Nghe mẫu · chưa khả dụng</button>
+        <div className="p2-audio-block">
+          {clips.length > 0 ? <>
+            <ModelAudio key={`${stage}:${part}`} label={stage === 2 ? "Nghe cụm này" : "Nghe toàn đoạn"}
+              urls={stage === 2 ? [clips[part].url] : urls} speed={stage === 2 ? 0.85 : 1}
+              onFinished={markListened} />
+            <VoiceCredit />
+            {stage === 2 && <div className="controls">
+              <button className="p3-secondary-button" disabled={part === 0} type="button" onClick={() => setPart(part - 1)}>Cụm trước</button>
+              <span>{part + 1}/{clips.length}</span>
+              <button className="p3-secondary-button" disabled={part + 1 === clips.length} type="button" onClick={() => setPart(part + 1)}>Cụm tiếp</button>
+            </div>}
+            <button className="p3-primary-button" type="button" disabled={!stageReady || saving || completed.includes(stage)} onClick={completeStage}>
+              {completed.includes(stage) ? "Đã hoàn thành nấc" : "Hoàn thành nấc này"}
+            </button>
+          </> : <p role="status">Chưa có audio mẫu cho bài này.</p>}
+          {notice && <p role="status">{notice}</p>}
         </div>
       </section>
       <div className="p2-warmup-and-record">
@@ -213,10 +265,43 @@ function ShadowingPanel({ reference, lessonSentences, showFurigana }) {
   );
 }
 
-export default function CourseScreen({ lessonNumber, onLessonChange }) {
+function OfflineAudio({ reference, sentences }) {
+  const [status, setStatus] = useState("");
+  const [busy, setBusy] = useState(false);
+  const urls = [...getReferenceAudio(reference).map(({ url }) => url), ...sentences.map(getSentenceAudio).filter(Boolean)];
+
+  async function download() {
+    setBusy(true);
+    try {
+      const cache = await caches.open("nihongo-study-audio-v1");
+      for (const url of urls) {
+        if (await cache.match(url)) continue;
+        const response = await fetch(url);
+        if (!response.ok || !response.headers.get("content-type")?.startsWith("audio/")) throw Error();
+        await cache.put(url, response);
+      }
+      setStatus("Đã lưu audio bài này trên thiết bị.");
+    } catch {
+      setStatus("Chưa tải đủ audio. Hãy kiểm tra kết nối rồi bấm lại.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return urls.length > 0 && import.meta.env.PROD && "serviceWorker" in navigator && "caches" in window && (
+    <div>
+      <button className="p3-secondary-button" type="button" disabled={busy} onClick={download}>
+        {busy ? "Đang tải audio…" : "Tải audio cho bài này để nghe offline"}
+      </button>
+      {status && <p role="status">{status}</p>}
+    </div>
+  );
+}
+
+export default function CourseScreen({ lessonNumber, onLessonChange, initialTab = "sentences" }) {
   const [localSelectedLesson, setLocalSelectedLesson] = useState(1);
   const selectedLesson = lessonNumber ?? localSelectedLesson;
-  const [activeTab, setActiveTab] = useState("sentences");
+  const [activeTab, setActiveTab] = useState(initialTab);
   const [furigana, setFurigana] = useState(null);
   const showFurigana = furigana?.lesson === selectedLesson ? furigana.show : selectedLesson <= 25;
   const lesson = lessonCatalog.find((item) => item.lesson === selectedLesson) ?? lessonCatalog[0];
@@ -261,23 +346,19 @@ export default function CourseScreen({ lessonNumber, onLessonChange }) {
             onClick={() => setFurigana({ lesson: selectedLesson, show: !showFurigana })}>
             Furigana {showFurigana ? "bật" : "tắt"}
           </button>
-          <div className="p2-audio-notice" role="status">
-            <strong>Thiếu audio VOICEVOX trong dự án.</strong>
-            <span>
-              Văn bản, kana, Reference và thu âm của bạn dùng được cục bộ; phần nghe mẫu
-              chưa thể hoàn thành cho đến khi có tệp audio được tạo và ghi credit.
-            </span>
-          </div>
+          <OfflineAudio key={selectedLesson} reference={reference} sentences={lessonSentences} />
           <div className="p2-tabs" role="tablist" aria-label={`Nội dung bài ${selectedLesson}`}>
             <button aria-selected={activeTab === "sentences"} className={activeTab === "sentences" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("sentences")} role="tab" type="button">Câu giao tiếp ({lessonSentences.length})</button>
             <button aria-selected={activeTab === "reference"} className={activeTab === "reference" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("reference")} role="tab" type="button">Reference & Guide</button>
             <button aria-selected={activeTab === "shadowing"} className={activeTab === "shadowing" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("shadowing")} role="tab" type="button">Shadowing 3 nấc</button>
+            <button aria-selected={activeTab === "substitution"} className={activeTab === "substitution" ? "p2-tab active" : "p2-tab"} onClick={() => setActiveTab("substitution")} role="tab" type="button">Thay thế mẫu</button>
           </div>
           {activeTab === "sentences" && <SentencesPanel lessonSentences={lessonSentences} showFurigana={showFurigana} />}
           {activeTab === "reference" && <ReferencePanel reference={reference} showFurigana={showFurigana} />}
           {activeTab === "shadowing" && (
             <ShadowingPanel key={selectedLesson} lessonSentences={lessonSentences} reference={reference} showFurigana={showFurigana} />
           )}
+          {activeTab === "substitution" && <SubstitutionPanel key={selectedLesson} lesson={selectedLesson} sentences={lessonSentences} />}
         </>
       )}
     </div>

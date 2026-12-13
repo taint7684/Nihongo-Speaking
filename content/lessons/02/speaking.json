@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S20",
+    "prompt": "これはなんですか。",
+    "easy": "ペンです。",
+    "natural": "これはマイさんのペンです。あれもマイさんのです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Chỉ vật ở gần người nói"
+    ],
+    "vi": "Hỏi đồ dùng thuộc về ai",
+    "review_status": "draft"
+  },
+  {
+    "id": "S21",
+    "prompt": "それはなんですか。",
+    "easy": "ペンです。",
+    "natural": "それはマイさんのペンです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Đặt trước danh từ gần mình"
+    ],
+    "vi": "Bút",
+    "review_status": "draft"
+  },
+  {
+    "id": "S22",
+    "prompt": "あれはかばんですか。",
+    "easy": "はい、かばんです。",
+    "natural": "はい、あれはわたしのかばんです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Đưa hai lựa chọn"
+    ],
+    "vi": "Vâng, cái túi",
+    "review_status": "draft"
+  },
+  {
+    "id": "S23",
+    "prompt": "このかばんはだれのですか。",
+    "easy": "わたしのです。",
+    "natural": "あ、それ、わたしのです。",
+    "vi": "Cặp này của ai?",
+    "why": [
+      "あ diễn tả vừa nhận ra đồ của mình.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "S24",
+    "prompt": "これもペンですか。",
+    "easy": "はい、ペンです。",
+    "natural": "はい、それもペンです。",
+    "vi": "Cái này cũng là bút à?",
+    "why": [
+      "も nối với đồ vật vừa nhắc.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  }
+]

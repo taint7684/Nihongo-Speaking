@@ -1,4 +1,4 @@
-import Dexie from "dexie";
+import {studyDb} from "../lib/store.js";
 import { createEmptyCard, fsrs, Rating } from "ts-fsrs";
 import { studySentences as sentences, studySentenceIds } from "./curriculum.js";
 
@@ -7,20 +7,7 @@ const PASS_SCORE = 8;
 const MASTERY_REVIEW_DAYS = 7;
 const scheduler = fsrs({ enable_fuzz: false });
 
-export const studyDb = new Dexie("nihongo-speaking");
-
-studyDb.version(1).stores({
-  cards: "sentenceId, lesson, due",
-  sessions: "++id, mode, lesson, status, startedAt, completedAt",
-  lessons: "lesson, status, masteryDueAt",
-});
-
-studyDb.version(2).stores({
-  cards: "sentenceId, lesson, due",
-  sessions: "++id, mode, lesson, status, startedAt, completedAt",
-  lessons: "lesson, status, masteryDueAt",
-  syncMeta: "key",
-});
+export { studyDb };
 
 export async function initializeStudyData(now = new Date()) {
   await studyDb.transaction("rw", studyDb.cards, studyDb.lessons, async () => {

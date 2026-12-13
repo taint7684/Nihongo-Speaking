@@ -1,0 +1,60 @@
+.ns .settings output {
+  display: block;
+  font: 14px/1.6 monospace;
+  word-break: break-all;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  background: var(--wash);
+  color: var(--jade);
+}
+.ns .settings fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+.ns .settings input[type="file"] {
+  font-size: 14px;
+  padding: 8px;
+}
+.ns .settings input::file-selector-button {
+  font: inherit;
+  background: var(--wash);
+  color: var(--jade);
+  border: none;
+  min-height: 44px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.ns .settings audio {
+  width: 100%;
+  margin-block: 8px;
+}
+.ns .settings .box {
+  overflow-wrap: anywhere;
+}
+.ns .settings .box + .box {
+  margin-top: 18px;
+}
+.ns .settings h3 {
+  margin-top: 22px;
+}
+.ns .settings fieldset:disabled {
+  opacity: 0.7;
+}
+.ns .settings [role="status"]:not(.pill):not(:empty) {
+  margin: 12px 0;
+  color: var(--jade);
+}
+.ns .settings label {
+  margin-top: 18px;
+}
+
+@media (max-width: 370px) {
+  .ns .bar .avatar {
+    display: inline-flex;
+  }
+  .ns .bar .mock {
+    display: none;
+  }
+}

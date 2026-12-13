@@ -320,7 +320,7 @@
     "level": "N5",
     "ja": "明日は雨が降るでしょう？",
     "kana": "あしたはあめがふるでしょう？",
-    "vi": "ngày mai trời mưa phải không?",
+    "vi": "Ngày mai trời mưa phải không?",
     "situation_ja": "試合の話",
     "register": "polite",
     "grammar": [
@@ -341,7 +341,7 @@
     "level": "N5",
     "ja": "電車が遅れるでしょう？",
     "kana": "でんしゃがおくれるでしょう？",
-    "vi": "tàu đến muộn phải không?",
+    "vi": "Tàu đến muộn phải không?",
     "situation_ja": "試合の話",
     "register": "polite",
     "grammar": [
@@ -362,7 +362,7 @@
     "level": "N5",
     "ja": "試合は午後に始まるでしょう？",
     "kana": "しあいはごごにはじまるでしょう？",
-    "vi": "trận đấu bắt đầu buổi chiều phải không?",
+    "vi": "Trận đấu bắt đầu buổi chiều phải không?",
     "situation_ja": "試合の話",
     "register": "polite",
     "grammar": [
@@ -383,7 +383,7 @@
     "level": "N5",
     "ja": "店は九時に開くでしょう？",
     "kana": "みせはくじにあくでしょう？",
-    "vi": "cửa hàng mở lúc chín giờ phải không?",
+    "vi": "Cửa hàng mở lúc chín giờ phải không?",
     "situation_ja": "試合の話",
     "register": "polite",
     "grammar": [
@@ -404,7 +404,7 @@
     "level": "N5",
     "ja": "受付に人がいるでしょう？",
     "kana": "うけつけにひとがいるでしょう？",
-    "vi": "có người ở quầy lễ tân phải không?",
+    "vi": "Có người ở quầy lễ tân phải không?",
     "situation_ja": "試合の話",
     "register": "polite",
     "grammar": [
@@ -643,7 +643,7 @@
     "level": "N5",
     "ja": "姉が借りた部屋はどこですか。",
     "kana": "あねがかりたへやはどこですか。",
-    "vi": "căn phòng mà chị gái đã thuê ở đâu?",
+    "vi": "Căn phòng mà chị gái đã thuê ở đâu?",
     "situation_ja": "部屋を探します",
     "register": "polite",
     "grammar": [
@@ -665,7 +665,7 @@
     "level": "N5",
     "ja": "兄が見た家はどこですか。",
     "kana": "あにがみたいえはどこですか。",
-    "vi": "ngôi nhà mà anh trai đã xem ở đâu?",
+    "vi": "Ngôi nhà mà anh trai đã xem ở đâu?",
     "situation_ja": "部屋を探します",
     "register": "polite",
     "grammar": [
@@ -687,7 +687,7 @@
     "level": "N5",
     "ja": "私が借りたアパートはどこですか。",
     "kana": "わたしがかりたあぱーとはどこですか。",
-    "vi": "căn hộ mà tôi đã thuê ở đâu?",
+    "vi": "Căn hộ mà tôi đã thuê ở đâu?",
     "situation_ja": "部屋を探します",
     "register": "polite",
     "grammar": [
@@ -709,7 +709,7 @@
     "level": "N5",
     "ja": "同僚が見た建物はどこですか。",
     "kana": "どうりょうがみたたてものはどこですか。",
-    "vi": "tòa nhà mà đồng nghiệp đã xem ở đâu?",
+    "vi": "Tòa nhà mà đồng nghiệp đã xem ở đâu?",
     "situation_ja": "部屋を探します",
     "register": "polite",
     "grammar": [
@@ -731,7 +731,7 @@
     "level": "N5",
     "ja": "弟が選んだ寮はどこですか。",
     "kana": "おとうとがえらんだりょうはどこですか。",
-    "vi": "ký túc xá mà em trai đã chọn ở đâu?",
+    "vi": "Ký túc xá mà em trai đã chọn ở đâu?",
     "situation_ja": "部屋を探します",
     "register": "polite",
     "grammar": [
@@ -1296,7 +1296,7 @@
     "level": "N5",
     "ja": "兄が本を箱に入れてくれました。",
     "kana": "あにがほんをはこにいれてくれました。",
-    "vi": "anh trai đã xếp sách vào hộp giúp tôi.",
+    "vi": "Anh trai đã xếp sách vào hộp giúp tôi.",
     "situation_ja": "引っ越しの手伝い",
     "register": "polite",
     "grammar": [
@@ -1317,7 +1317,7 @@
     "level": "N5",
     "ja": "姉が机を運んでくれました。",
     "kana": "あねがつくえをはこんでくれました。",
-    "vi": "chị gái đã chuyển bàn giúp tôi.",
+    "vi": "Chị gái đã chuyển bàn giúp tôi.",
     "situation_ja": "引っ越しの手伝い",
     "register": "polite",
     "grammar": [
@@ -1338,7 +1338,7 @@
     "level": "N5",
     "ja": "父が窓を拭いてくれました。",
     "kana": "ちちがまどをふいてくれました。",
-    "vi": "bố đã lau cửa sổ giúp tôi.",
+    "vi": "Bố đã lau cửa sổ giúp tôi.",
     "situation_ja": "引っ越しの手伝い",
     "register": "polite",
     "grammar": [
@@ -1359,7 +1359,7 @@
     "level": "N5",
     "ja": "母が部屋を掃除してくれました。",
     "kana": "ははがへやをそうじしてくれました。",
-    "vi": "mẹ đã dọn phòng giúp tôi.",
+    "vi": "Mẹ đã dọn phòng giúp tôi.",
     "situation_ja": "引っ越しの手伝い",
     "register": "polite",
     "grammar": [

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import AiPractice from "../p6/AiPractice.jsx";
+import { getScenePhoto } from "./scenePhotos.js";
 import { getP5Reference, p5References } from "./referenceSource.js";
 import {
   getAllLessonWorkflows,
@@ -54,19 +55,19 @@ function FuriganaToggle({ showFurigana, onChange }) {
   );
 }
 
-function WorkflowSteps({ roleplayComplete, completedLevels, onNavigate }) {
+function WorkflowSteps({ workflow, onNavigate }) {
   const steps = [
     {
       number: 1,
       title: "Shadowing 3 nấc",
-      screen: "lesson",
-      status: "Mở Bài học",
+      screen: "shadowing",
+      status: workflow.shadowingCompletedAt ? "Hoàn tất" : "Mở shadowing",
     },
     {
       number: 2,
       title: "Thay thế mẫu",
-      screen: "lesson",
-      status: "Mở Bài học",
+      screen: "substitution",
+      status: workflow.substitutionCompletedAt ? "Hoàn tất" : "Luyện 10 câu",
     },
     {
       number: 3,
@@ -78,13 +79,13 @@ function WorkflowSteps({ roleplayComplete, completedLevels, onNavigate }) {
       number: 4,
       title: "Nhập vai không gợi ý",
       screen: "conversation",
-      status: roleplayComplete ? "Hoàn tất" : "Cần luyện",
+      status: isStepFourComplete(workflow) ? "Hoàn tất" : "Cần luyện",
     },
     {
       number: 5,
       title: "Nói tự do · 4 level",
       screen: "speaking",
-      status: `${completedLevels.length}/4 level`,
+      status: `${workflow.completedSpeakingLevels.length}/4 level`,
     },
   ];
 
@@ -115,6 +116,7 @@ export function SelfTalkScreen({ lesson, onLessonChange, onNavigate, consent, on
   const [errorMessage, setErrorMessage] = useState("");
   const reference = getP5Reference(lesson);
   const currentLevel = reference.freeTalk.levels[level - 1];
+  const scenePhoto = getScenePhoto(lesson);
   const completedLevels = workflow.completedSpeakingLevels;
 
   useEffect(() => {
@@ -183,33 +185,17 @@ export function SelfTalkScreen({ lesson, onLessonChange, onNavigate, consent, on
       </section>
 
       <WorkflowSteps
-        completedLevels={completedLevels}
         onNavigate={onNavigate}
-        roleplayComplete={isStepFourComplete(workflow)}
+        workflow={workflow}
       />
 
       <AiPractice key={`${lesson}-${level}`} {...{ reference, level, consent, onConsent }} />
       <div className="content-grid speaking-grid p5-speaking-grid">
-        <section
-          aria-label={`Minh họa tạm [MOCK]. Tình huống Reference: ${reference.freeTalk.sceneDescription}`}
-          className="scene-card p5-scene-card"
-          role="img"
-        >
-          <svg aria-hidden="true" className="p5-scene-illustration" viewBox="0 0 260 150">
-            <rect fill="#f3f5f2" height="120" rx="14" width="224" x="18" y="15" />
-            <circle cx="69" cy="61" fill="#e6c19a" r="17" />
-            <path d="M36 119c3-24 15-38 33-38s30 14 33 38" fill="#78a28a" />
-            <circle cx="190" cy="68" fill="#d9b48d" r="16" />
-            <path d="M159 119c3-21 14-34 31-34s28 13 31 34" fill="#8b9db1" />
-            <path d="M112 32h82a10 10 0 0 1 10 10v19a10 10 0 0 1-10 10h-34l-12 11V71h-36a10 10 0 0 1-10-10V42a10 10 0 0 1 10-10Z" fill="#fffefa" />
-            <circle cx="139" cy="51" fill="#92aa91" r="4" />
-            <circle cx="154" cy="51" fill="#92aa91" r="4" />
-            <circle cx="169" cy="51" fill="#92aa91" r="4" />
-          </svg>
-          <b>{reference.displayTitle}</b>
-          <p>{reference.freeTalk.sceneDescription}</p>
-          <span className="scene-caption">[MOCK] Minh họa khung cảnh · dữ liệu Reference thật</span>
-        </section>
+        <figure className="scene-card p5-scene-card">
+          <div role="img" aria-label={scenePhoto.description} className="p5-scene-photo"
+            style={scenePhoto.style} />
+          <figcaption>{reference.displayTitle}</figcaption>
+        </figure>
 
         <section className="surface-card level-card p5-level-card">
           <p className="screen-kicker">BỐN CÁCH KỂ · REFERENCE THẬT</p>
@@ -393,9 +379,8 @@ export function RoleplayScreen({ lesson, onLessonChange, onNavigate, consent, on
       </section>
 
       <WorkflowSteps
-        completedLevels={workflow.completedSpeakingLevels}
         onNavigate={onNavigate}
-        roleplayComplete={isStepFourComplete(workflow)}
+        workflow={workflow}
       />
 
       <AiPractice key={lesson} mission {...{ reference, consent, onConsent }} />
@@ -591,7 +576,7 @@ export function P5ProgressPanel() {
           );
         })}
       </div>
-      <p className="p5-progress-disclaimer">Tiến độ lưu cục bộ; hoàn thành là tự xác nhận, chưa phải kết quả đánh giá nói. Hình minh họa khung cảnh còn là [MOCK].</p>
+      <p className="p5-progress-disclaimer">Tiến độ lưu cục bộ. Hoàn thành là tự xác nhận.</p>
     </section>
   );
 }

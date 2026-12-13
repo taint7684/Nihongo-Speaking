@@ -1,0 +1,103 @@
+[
+  {
+    "id": "V3-0",
+    "ja": "レジ",
+    "kana": "れじ",
+    "vi": "quầy thu ngân",
+    "intent": "Gọi tên",
+    "tokens": [
+      "レジ"
+    ],
+    "audio": "ja-JP",
+    "example": "レジはなんかいですか。"
+  },
+  {
+    "id": "V3-1",
+    "ja": "くつ",
+    "kana": "くつ",
+    "vi": "giày",
+    "intent": "Gọi tên",
+    "tokens": [
+      "くつ"
+    ],
+    "audio": "ja-JP",
+    "example": "くつはにかいです。"
+  },
+  {
+    "id": "V3-2",
+    "ja": "トイレ",
+    "kana": "といれ",
+    "vi": "nhà vệ sinh",
+    "intent": "Gọi tên",
+    "tokens": [
+      "トイレ"
+    ],
+    "audio": "ja-JP",
+    "example": "トイレです。"
+  },
+  {
+    "id": "V3-3",
+    "ja": "あちら",
+    "kana": "あちら",
+    "vi": "phía kia",
+    "intent": "Gọi tên",
+    "tokens": [
+      "あちら"
+    ],
+    "audio": "ja-JP",
+    "example": "あちらです。"
+  },
+  {
+    "id": "V3-4",
+    "ja": "うりば",
+    "kana": "うりば",
+    "vi": "quầy hàng",
+    "intent": "Gọi tên",
+    "tokens": [
+      "うり",
+      "ば"
+    ],
+    "audio": "ja-JP",
+    "example": "うりばはあちらです。"
+  },
+  {
+    "id": "V3-5",
+    "ja": "いりぐち",
+    "kana": "いりぐち",
+    "vi": "lối vào",
+    "intent": "Gọi tên",
+    "tokens": [
+      "い",
+      "り",
+      "ぐち"
+    ],
+    "audio": "ja-JP",
+    "example": "いりぐちです。"
+  },
+  {
+    "id": "V3-6",
+    "ja": "でぐち",
+    "kana": "でぐち",
+    "vi": "lối ra",
+    "intent": "Gọi tên",
+    "tokens": [
+      "で",
+      "ぐち"
+    ],
+    "audio": "ja-JP",
+    "example": "でぐちはどこですか。"
+  },
+  {
+    "id": "V3-7",
+    "ja": "にかい",
+    "kana": "にかい",
+    "vi": "tầng hai",
+    "intent": "Gọi tên",
+    "tokens": [
+      "に",
+      "かい"
+    ],
+    "audio": "ja-JP",
+    "example": "にかいです。"
+  }
+]

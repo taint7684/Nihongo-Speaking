@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S10",
+    "prompt": "おなまえは？",
+    "easy": "リンです。",
+    "natural": "はじめまして。ハノイだいがくのリンです。どうぞよろしく。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Khẳng định danh tính"
+    ],
+    "vi": "Tự giới thiệu khi gặp lần đầu",
+    "review_status": "draft"
+  },
+  {
+    "id": "S11",
+    "prompt": "がくせいですか。",
+    "easy": "はい、がくせいです。",
+    "natural": "はい、ハノイだいがくのがくせいです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Liên kết nơi học hoặc chủ sở hữu"
+    ],
+    "vi": "Vâng, sinh viên",
+    "review_status": "draft"
+  },
+  {
+    "id": "S12",
+    "prompt": "かいしゃいんですか。",
+    "easy": "いいえ、がくせいです。",
+    "natural": "いいえ、ハノイだいがくのがくせいです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Thêm người cùng đặc điểm"
+    ],
+    "vi": "Không, tôi là sinh viên",
+    "review_status": "draft"
+  },
+  {
+    "id": "S13",
+    "prompt": "ごしゅっしんは？",
+    "easy": "ベトナムです。",
+    "natural": "ベトナムのハノイです。",
+    "vi": "Quê ở đâu?",
+    "why": [
+      "Thêm tên thành phố để người nghe dễ hình dung.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "S14",
+    "prompt": "リンさんもせんせいですか。",
+    "easy": "いいえ、がくせいです。",
+    "natural": "いえ、わたしはがくせいです。",
+    "vi": "Linh cũng là giáo viên à?",
+    "why": [
+      "は làm rõ điểm khác biệt với người trước.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  }
+]

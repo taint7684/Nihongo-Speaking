@@ -14,6 +14,7 @@ export function getSupabaseClient() {
   if (!supabase) {
     supabase = createClient(supabaseUrl, supabaseAnonKey, {
       auth: {
+        flowType: "pkce",
         autoRefreshToken: true,
         detectSessionInUrl: true,
         persistSession: true,

@@ -1357,7 +1357,7 @@
     "level": "N4",
     "ja": "母のメモのとおりにお茶を作ります。",
     "kana": "ははのめものとおりにおちゃをつくります。",
-    "vi": "Tôi làm trà theo ghi chú của mẹ.",
+    "vi": "Tôi pha trà theo ghi chú của mẹ.",
     "situation_ja": "晩ごはんの準備",
     "register": "polite",
     "grammar": [
@@ -1462,7 +1462,7 @@
     "level": "N4",
     "ja": "お湯を沸かしたあとで、お茶を作ります。",
     "kana": "おゆをわかしたあとで、おちゃをつくります。",
-    "vi": "Sau khi đun nước, tôi làm trà.",
+    "vi": "Sau khi đun nước, tôi pha trà.",
     "situation_ja": "晩ごはんの準備",
     "register": "polite",
     "grammar": [
@@ -1567,7 +1567,7 @@
     "level": "N4",
     "ja": "牛乳を入れないでお茶を作ります。",
     "kana": "ぎゅうにゅうをいれないでおちゃをつくります。",
-    "vi": "Tôi làm trà mà không cho sữa.",
+    "vi": "Tôi pha trà mà không cho sữa.",
     "situation_ja": "晩ごはんの準備",
     "register": "polite",
     "grammar": [
@@ -1672,7 +1672,7 @@
     "level": "N4",
     "ja": "牛乳を入れないでお茶を作ってください。",
     "kana": "ぎゅうにゅうをいれないでおちゃをつくってください。",
-    "vi": "Vui lòng làm trà mà không cho sữa.",
+    "vi": "Vui lòng pha trà mà không cho sữa.",
     "situation_ja": "晩ごはんの準備",
     "register": "polite",
     "grammar": [

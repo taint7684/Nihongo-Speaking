@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S30",
+    "prompt": "くつはなんかいですか。",
+    "easy": "にかいです。",
+    "natural": "くつはにかいです。レジもにかいです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Hỏi tầng"
+    ],
+    "vi": "Hỏi vị trí quầy hàng",
+    "review_status": "draft"
+  },
+  {
+    "id": "S31",
+    "prompt": "トイレはどこですか。",
+    "easy": "あちらです。",
+    "natural": "トイレはあちらです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Chỉ phía xa"
+    ],
+    "vi": "Đằng kia",
+    "review_status": "draft"
+  },
+  {
+    "id": "S32",
+    "prompt": "これはいくらですか。",
+    "easy": "ごひゃくえんです。",
+    "natural": "これはごひゃくえんです。",
+    "why": [
+      "Bổ sung ngữ cảnh cho người nghe.",
+      "Hỏi giá"
+    ],
+    "vi": "Năm trăm yên",
+    "review_status": "draft"
+  },
+  {
+    "id": "S33",
+    "prompt": "ほんのうりばはなんかいですか。",
+    "easy": "さんがいです。",
+    "natural": "ほんですか。さんがいです。",
+    "vi": "Quầy sách ở tầng mấy?",
+    "why": [
+      "Nhắc lại món hàng để xác nhận.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "S34",
+    "prompt": "すみません、うけつけはどこですか。",
+    "easy": "あちらです。",
+    "natural": "はい、うけつけはあちらです。",
+    "vi": "Quầy tiếp tân ở đâu?",
+    "why": [
+      "はい đáp lại lời gọi trước khi chỉ đường.",
+      "Dừng nhẹ ở cuối câu để nhường lượt nói."
+    ],
+    "review_status": "draft"
+  }
+]

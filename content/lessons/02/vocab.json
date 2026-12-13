@@ -1,0 +1,99 @@
+[
+  {
+    "id": "V2-0",
+    "ja": "ほん",
+    "kana": "ほん",
+    "vi": "sách",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ほん"
+    ],
+    "audio": "ja-JP",
+    "example": "ほんです。"
+  },
+  {
+    "id": "V2-1",
+    "ja": "ペン",
+    "kana": "ぺん",
+    "vi": "bút",
+    "intent": "Gọi tên",
+    "tokens": [
+      "ペン"
+    ],
+    "audio": "ja-JP",
+    "example": "ペンです。"
+  },
+  {
+    "id": "V2-2",
+    "ja": "てちょう",
+    "kana": "てちょう",
+    "vi": "sổ tay",
+    "intent": "Gọi tên",
+    "tokens": [
+      "て",
+      "ちょう"
+    ],
+    "audio": "ja-JP",
+    "example": "てちょうです。"
+  },
+  {
+    "id": "V2-3",
+    "ja": "かさ",
+    "kana": "かさ",
+    "vi": "ô",
+    "intent": "Gọi tên",
+    "tokens": [
+      "かさ"
+    ],
+    "audio": "ja-JP",
+    "example": "このかさはだれのですか。"
+  },
+  {
+    "id": "V2-4",
+    "ja": "かぎ",
+    "kana": "かぎ",
+    "vi": "chìa khóa",
+    "intent": "Gọi tên",
+    "tokens": [
+      "かぎ"
+    ],
+    "audio": "ja-JP",
+    "example": "それはかぎですか。"
+  },
+  {
+    "id": "V2-5",
+    "ja": "かばん",
+    "kana": "かばん",
+    "vi": "túi",
+    "intent": "Gọi tên",
+    "tokens": [
+      "かばん"
+    ],
+    "audio": "ja-JP",
+    "example": "はい、かばんです。"
+  },
+  {
+    "id": "V2-6",
+    "ja": "これ",
+    "kana": "これ",
+    "vi": "cái này",
+    "intent": "Gọi tên",
+    "tokens": [
+      "これ"
+    ],
+    "audio": "ja-JP",
+    "example": "これもペンです。"
+  },
+  {
+    "id": "V2-7",
+    "ja": "だれ",
+    "kana": "だれ",
+    "vi": "ai",
+    "intent": "Gọi tên",
+    "tokens": [
+      "だれ"
+    ],
+    "audio": "ja-JP",
+    "example": "このかさはだれのですか。"
+  }
+]
