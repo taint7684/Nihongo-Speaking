@@ -10,11 +10,11 @@ const routes = [
   "free-talk",
   "shadowing",
   "speaking",
-  "grammar",
-  "vocab",
+  "stage",
+  "progress",
   "lessons",
 ];
-const folder = "audit/p1";
+const folder = "audit/v3/p1";
 mkdirSync(folder, { recursive: true });
 const server = await preview({
   preview: { host: "127.0.0.1", port: 4191, strictPort: true },
@@ -24,6 +24,16 @@ const report = [];
 const errors = [];
 try {
   const page = await browser.newPage();
+  for (const old of ["grammar", "vocab", "reading", "jlpt"]) {
+    await page.goto("http://127.0.0.1:4191/" + old);
+    await page.locator('main[data-screen="lessons"]').waitFor();
+    if (
+      /Bài ngữ pháp|Bản đồ ngữ pháp|Tự kiểm JLPT|Bài đọc|Tìm từ, cách đọc/.test(
+        await page.locator("main").innerText(),
+      )
+    )
+      errors.push({ old });
+  }
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("request", (r) => {
     if (new URL(r.url()).pathname.startsWith("/api/"))
@@ -51,6 +61,14 @@ try {
       )
         errors.push("theme");
       await page.addScriptTag({ path: axe });
+      if (key === "stage")
+        await page.getByText("Tầng 3 · Tự do", { exact: true }).waitFor();
+      if (
+        /Ngữ pháp|Từ vựng|JLPT|Bản đồ ngữ pháp/.test(
+          await page.locator("body").innerText(),
+        )
+      )
+        errors.push({ key, reason: "Màn ngoài phạm vi" });
       for (const [width, height] of [
         [390, 844],
         [768, 1024],

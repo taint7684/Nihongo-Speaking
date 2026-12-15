@@ -1065,8 +1065,20 @@ body:has(dialog[open]) {
   color: var(--on-jade);
 }
 .ns .player {
-  max-width: 780px;
+  max-width: 1120px;
   margin: auto;
+}
+.ns .lesson-prompts {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+  max-height: clamp(220px, 36dvh, 480px);
+  overflow-y: auto;
+  padding: 5px;
+}
+.ns .lesson-practice .studio {
+  min-width: 0;
+  align-self: start;
 }
 .ns .model-text {
   line-height: 1.6;

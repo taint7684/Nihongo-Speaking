@@ -67,3 +67,24 @@ Các hạn mức có thể đổi. Kiểm tra lại tài khoản trước khi b�
 - [JLPT 2026](https://www.jlpt.jp/reference/pdf/guide_2026.pdf#page=2) và [quy tắc điểm](https://www.jlpt.jp/sp/e/guideline/results.html), nguồn chính thức. N4 tổng 90/180, N5 tổng 80/180. Mỗi cấp cần ngôn ngữ và đọc 38/120, nghe 19/60. Không quy đổi câu đúng.
 - src/app/scene.jsx là 5 minh họa SVG tự viết trong dự án, không lấy ảnh bên thứ ba. public/icon-192.png và icon-512.png kết xuất từ public/icon.svg của dự án. JPG ngoài luồng chính chưa xác minh quyền.
 - [Vercel Git](https://vercel.com/docs/git), [Vite](https://vercel.com/docs/frameworks/frontend/vite), [biến môi trường](https://vercel.com/docs/environment-variables/managing-environment-variables) dùng cho docs/VERCEL.md.
+
+## Đối chiếu FINAL v3 · 14/12/2026
+
+Ngày trên áp dụng cho từng dòng. Cao là công bố gốc, vừa là phân loại cộng đồng hoặc chỉ mục trong khi bảo trì. Bảng này được ưu tiên so với ghi chú cũ.
+
+| Mục | Kết luận và nguồn | Tin cậy |
+|---|---|---|
+| Năng lực | [JF](https://www.irodori.jpf.go.jp/en/about.html) và [CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale) mô tả A2 qua trao đổi ngắn về sinh hoạt quen thuộc. Ngưỡng thời gian riêng của app không cấp chứng nhận. | Cao |
+| Thứ tự | [Starter](https://www.irodori.jpf.go.jp/en/starter/pdf.html), [3A](https://www.3anet.co.jp/pdf/2026catalogue.pdf#page=12), [N5](https://jlptsensei.com/jlpt-n5-grammar-list/), [N4](https://jlptsensei.com/jlpt-n4-grammar-list/), [たら](https://jlptsensei.com/jlpt-n4-particles-list/), [ながら](https://jlptsensei.com/learn-japanese-grammar/ながら-nagara-meaning/). Chỉ tham khảo, chưa xác minh quyền phân phối lại. Xem ADR-008. | Cao về mục lục, vừa về cấp |
+| JLPT N4 | [Thời lượng](https://pop.jlpt.jp/e/guideline/testsections.html) 25, 55 và 35 phút. [Điểm](https://www.jlpt.jp/e/guideline/results.html) tổng 90, ngôn ngữ và đọc 38, nghe 19. Dùng chỉ mục chính thức vì cả bản web và di động chuyển đến trang bảo trì. | Vừa |
+| Tần suất | [NINJAL CEJC](https://www2.ninjal.ac.jp/conversation/cejc-monitor/data/0_CEJC%E8%AA%9E%E5%BD%99%E8%A1%A8%E3%81%A8%E8%AA%9E%E6%95%B0%E8%A1%A8%E3%81%AE%E8%A7%A3%E8%AA%AC_ver202201.pdf#page=6) cho phép tra cứu bảng từ phục vụ giáo dục và nghiên cứu. Chưa xác minh quyền phân phối lại hoặc xếp hạng tần suất câu. | Cao về phạm vi tra |
+| MP3 | [VOICEVOX](https://voicevox.hiroshiba.jp/term/) và [điều khoản giọng](https://zunko.jp/con_ongen_kiyaku.html). Ghi VOICEVOX:四国めたん khi phát và tại Cài đặt. Get-ChildItem public/audio/speaking -File kết hợp Measure-Object Length -Sum đo 74 tệp, 755.136 byte. | Cao |
+| Whisper | [Encoder](https://huggingface.co/Xenova/whisper-tiny/blob/main/onnx/encoder_model_quantized.onnx) 10,1 MB và [decoder merged quantized](https://huggingface.co/Xenova/whisper-tiny/tree/main/onnx) 30,7 MB trên main. Tổng tải revision ghim, tốc độ và RAM điện thoại CHƯA xác minh lại. | Cao cho main |
+| Web Speech | [MDN](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices) giọng phụ thuộc máy. Brave, Edge và Safari iOS với ja-JP CHƯA xác nhận trên thiết bị thật. | Cao về API |
+| Tài nguyên | [Noto Sans JP](https://github.com/google/fonts/blob/main/ofl/notosansjp/OFL.txt) OFL, [kuroshiro](https://github.com/hexenq/kuroshiro) MIT, tên riêng cần duyệt. [OJAD](https://gavo.t.u-tokyo.ac.jp/ojad/) chưa rõ quyền phân phối, không nhập. Ảnh nội bộ src/app/scene.jsx, [Smithsonian](https://www.si.edu/openaccess) chưa truy cập được. | Cao về font và mã |
+| Lưu trữ | [Vercel](https://vercel.com/docs/limits) Hobby nêu 100 MB tải tệp tĩnh. [Supabase](https://supabase.com/pricing) Free nêu 500 MB DB, 5 GB egress và 5 GB cached egress. | Cao |
+| AI | [Groq](https://console.groq.com/docs/rate-limits) Whisper large v3 turbo Free 20 lượt/phút, 2.000/ngày, audio 7.200 giây/giờ và 28.800 giây/ngày. [Gemini](https://ai.google.dev/gemini-api/docs/rate-limits) theo dự án, CHƯA xác minh mức thực. [OpenRouter](https://openrouter.ai/collections/free-models/) miễn phí 20/phút, 50/ngày khi chưa mua tín dụng. | Cao về công bố |
+| Công cụ | [shadcn Vite](https://ui.shadcn.com/docs/installation/vite), [Next App Router](https://nextjs.org/docs/app), [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs). Giữ Vite, kiểm hợp đồng hiện có qua tsc và test. | Vừa |
+
+Ngày 14/12/2026 · tin cậy cao cho mục lục ấn bản 2 của 3A [phần I](https://www.3anet.co.jp/np/books/2352/) và [phần II](https://www.3anet.co.jp/np/books/2452/). Đối chiếu thêm [tổng hợp giáo viên](https://japanese-bank.com/nihongo-how-to-teach/nihongo-bunpou-japanese-grammar/) với độ tin cậy vừa. Không tái bản nội dung.
+14/12/2026 · 25 cảnh SVG tự vẽ trong src/app/scene.jsx, picture-sets.js, picture-board.jsx. Nguồn nội bộ, không dùng ảnh bên thứ ba. Xác minh qua mã và audit/v3/scenes.png.

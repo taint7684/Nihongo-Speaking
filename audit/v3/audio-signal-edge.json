@@ -1,0 +1,23 @@
+{
+  "engine": "edge",
+  "version": "159.0.4402.55",
+  "report": [
+    {
+      "url": "/audio/speaking/b587db2f4e98369a.mp3",
+      "peak": 0.4093138575553894,
+      "ended": true
+    },
+    {
+      "url": "/audio/speaking/5c1dea1748aa9510.mp3",
+      "peak": 0.31010210514068604,
+      "ended": true
+    },
+    {
+      "url": "/audio/speaking/bd2dcffba7d58c5d.mp3",
+      "peak": 0.3177257180213928,
+      "ended": true
+    }
+  ],
+  "probe": 1.008,
+  "roleplay": "390x844 simulated touch, tier 3 self-confirmation"
+}

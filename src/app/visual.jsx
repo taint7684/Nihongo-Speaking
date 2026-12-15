@@ -1,7 +1,10 @@
 import { useState, useEffect, useRef } from "react";
 import { Maximize2 } from "lucide-react";
 import { Scene, descriptions } from "./scene";
+import {pictureSets} from "./picture-sets";
 import { Modes, Listen } from "./kit";
+import {legacyStudy} from "../lib/features";
+import {pictureModes} from "../lib/evidence";
 import { Studio, lot, HintText } from "./studio";
 import curriculum from "../../config/curriculum.json";
 function Timer() {
@@ -42,12 +45,13 @@ function Timer() {
   );
 }
 export function Pictures({ lesson, account }) {
-  const [n, pick] = useState(lesson <= descriptions.length ? lesson : 1),
+  const count=legacyStudy?5:descriptions.length;
+  const [n, pick] = useState(legacyStudy?(lesson<=5?lesson:1):lesson<=5?lesson:Math.max(6,Math.ceil(lesson/2))),
     [level, set] = useState(0),
     ref = useRef(null);
   const [hint, showHint] = useState("");
   const scene = { description: descriptions[n - 1] },
-    data = lot[n - 1];
+    data = lot[n - 1], extra=pictureSets[n-6];
   const picture = <Scene lesson={n} />;
   const prompt = [
     "だれがいますか。どこですか。",
@@ -63,13 +67,13 @@ export function Pictures({ lesson, account }) {
           value={n}
           onChange={(e) => pick(+e.target.value)}
         >
-          {curriculum.slice(0, descriptions.length).map((c) => (
+          {curriculum.slice(0, count).map((c) => (
             <option key={c.lesson} value={c.lesson}>
-              {c.lesson} · {c.goal}
+              {c.lesson} · {pictureSets[c.lesson-6]?.[0]??c.goal}
             </option>
           ))}
         </select>
-        <button onClick={() => pick((n % descriptions.length) + 1)}>
+        <button onClick={() => pick((n % count) + 1)}>
           Ảnh tiếp →
         </button>
       </div>
@@ -87,9 +91,9 @@ export function Pictures({ lesson, account }) {
           </button>
         </dialog>
         <section className="box" key={n}>
-          <h2 lang="ja">{curriculum[n - 1].situation_ja}</h2>
+          <h2 lang="ja">{extra?.[0]??curriculum[n - 1].situation_ja}</h2>
           <Modes
-            items={["Tả", "Kể", "Ý kiến", "Dạy lại"]}
+            items={pictureModes(legacyStudy?50:lesson)}
             index={level}
             change={set}
           />
@@ -110,7 +114,7 @@ export function Pictures({ lesson, account }) {
             task="picture"
             onStart={() => showHint("")}
             onSilence={() => showHint(n + "-" + level)}
-            lesson={n}
+            lesson={lesson}
             account={account}
           />
           <Timer />
@@ -127,7 +131,7 @@ export function Pictures({ lesson, account }) {
           )}
           {data && hint === n + "-" + level && (
             <div className="row">
-              {data.vocab.slice(0, 4).map((w) => (
+              {(extra?extra[2].split(" ").map(ja=>({id:ja,ja})):data.vocab.slice(0, 4)).map((w) => (
                 <Listen key={w.id} line={w.ja}>
                   {w.ja}
                 </Listen>

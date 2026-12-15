@@ -1,5 +1,14 @@
 import { z } from "zod";
 import { toHiragana } from "wanakana";
+export const skills = ["aizuchi","numbers","register","circumlocution","substitution"];
+export function nextSkill(history) {
+  const latest = new Map();
+  for (const e of history) if(e.type==="skill_gym_attempt" && skills.includes(e.payload.kind)){
+    latest.delete(e.payload.kind);
+    latest.set(e.payload.kind,e.payload.retry);
+  }
+  return [...latest].find(([,retry])=>retry)?.[0] ?? skills.find(k=>!latest.has(k)) ?? latest.keys().next().value;
+}
 export function milestones(log) {
   const known = new Set(),
     checked = new Set(),
@@ -39,12 +48,15 @@ export function milestones(log) {
     big = [...known].filter((id) => !large.has(id));
   const kind =
     active?.kind || (big.length >= 50 ? 50 : small.length >= 10 ? 10 : 0);
+  const noticeId = kind + ":" + Math.floor(known.size / (kind || 1));
   return {
+    noticeId,
     known,
     checked,
     kind,
     notify:
       !!kind &&
+      !log.some(p=>p.notified===noticeId) &&
       !active &&
       !later.has(kind + ":" + Math.floor(known.size / kind)),
     ids: active?.ids || (kind === 50 ? big : small).slice(0, kind),
@@ -215,4 +227,18 @@ export function parseFeedback(raw) {
   } catch {
     return null;
   }
+}
+export function integratedTurns(lessons,end,studied,seed){
+ const allowed=new Set(studied);
+ let state=seed>>>0;
+ const result=[];
+ for(const item of lessons.slice(end-10,end)){
+   if(!allowed.has(item.lesson))continue;
+   const turns=item.roleplays[2].nodes.filter(t=>t.target==="L"+item.lesson);
+   if(!turns.length)continue;
+   state=(Math.imul(1664525,state)+1013904223)>>>0;
+   const start=state%turns.length;
+   result.push(...turns.slice(start).concat(turns.slice(0,start)).slice(0,3));
+ }
+ return result;
 }

@@ -13,3 +13,8 @@ Bộ kiểm chung P3–P8 trên Windows gồm npm test (38 đạt), npx playwrig
 Cần kiểm giọng thật, ngưỡng im lặng trong môi trường ồn và nguồn quyền sử dụng ảnh JPG trong public/scenes. Nhãn SVG trong dữ liệu cũ không chứng minh quyền ảnh thực tế.
 
 Xem [mục 16](../docs/MUC-16.md) và [các vấn đề cần xác nhận](QUESTIONS.md). Chủ dự án đã xác nhận Google local và chạy SQL. Chưa kiểm HTTPS production, Brave, Edge, Safari, thiết bị vật lý hoặc đồng bộ hai máy. Chờ duyệt P7.
+
+## Rà soát FINAL v3 · 14/12/2026
+6 cổng trên build. CHỜ người nghe bài 25 và 50. Hai bài kiểm tra nói đi đến phần tự đánh giá bằng tự xác nhận.
+62 Vitest và 63 Playwright tương thích qua, lint 75 cảnh báo, tsc/build/backup/validate qua. Sau chỉnh nhãn lưu âm thanh và kiểm ô chọn bản ghi, build và smoke qua. Đã xem audit/v3/p7-review.png.
+Tả tranh mở mức tại 1/19/21/31. Có 5 SVG gốc trong scene.jsx, thiếu 20 bộ. Chưa thử mic thật. Chuyển phần độc lập P8.

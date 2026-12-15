@@ -41,3 +41,17 @@ Chuẩn hóa riêng âm thanh gửi STT về WAV mono 16 kHz PCM16, giới hạn
 
 ## 13/12/2026 · Cổng nội dung và PWA
 Dùng module Vite chỉ đọc, cho phép Lô 1 ở chế độ duyệt. Các lô sau cần mã và biên bản khớp cả bộ. Phát hiện tệp lặp lại sau phiên khác, tách chương trình ghi đè để bảo toàn dữ liệu. Hồ sơ và phiếu dựa trên sự kiện con người. So ngưỡng JLPT chỉ dùng điểm chuẩn hóa. Không cache API hoặc callback OAuth. Xem audit/REVIEW-P0-P11.md.
+
+## ADR-008 · FINAL v3 · 14/12/2026
+
+Bản gốc ở Nihongo-Speaking-Master-Prompt-FINAL.md, không có docs/MASTER_PROMPT.md. Dùng thứ tự kỹ năng mục 7. Đã tra hai mục lục 3A và Starter của JF trong SOURCES.md. Starter tách chào, báo chưa hiểu và tự giới thiệu ở ba bài đầu. V3 gộp cả ba trong lần gặp đầu, nên câu hỏi lại là cụm học nguyên khối. Mục lục 3A đi từ lượng từ bài 11 qua thể thường bài 20 tới điều kiện bài 25. Danh sách cộng đồng xếp たら ở N4. Giữ nó ở bài 25 làm cầu nối, tránh coi là điều kiện thi N5. Bài 28 luyện ながら. Bài 33 chỉ nhận biết lệnh và cấm, không luyện ra lệnh cho cấp trên. Bài 37 và 48–50 chỉ yêu cầu dùng cơ bản, mặc định 丁寧. Bài 40 ưu tiên xác nhận thông tin dù mục lục còn ôn lượng từ. Không suy diễn thứ tự này là danh mục JLPT chính thức.
+
+Bản đang chạy dùng sinh viên Linh ở bài 1 và mục tiêu chung. Nội dung mới phải mở phiên bản riêng về nhân viên mới, giữ nguyên SHA nháp và dữ liệu ôn của người học. Vite hiện hữu khác yêu cầu Next App Router, giữ môi trường hoạt động đến khi có kiểm chứng di chuyển Auth, PWA và API. Đây là sai khác còn mở.
+
+Giọng mẫu mặc định ưu tiên MP3 khớp nguyên câu. Câu khác chờ tải giọng Nhật rồi báo thiếu. Không gửi văn bản sang dịch vụ TTS do dự án vận hành.
+
+## ADR-009 · 15/12/2026 · Vòng đời học liệu v3
+
+Nguồn đặc tả chuẩn là docs/MASTER_PROMPT.md, cùng nội dung FINAL ở gốc lúc kiểm. Giữ kho cũ và dữ liệu ôn cũ để tương thích. Bản chạy lấy lô v3, không đưa các trang học cũ trở lại giao diện sản phẩm. Tách gói duyệt khỏi dữ liệu trình duyệt để tránh đóng gói lặp token. Đo kích thước JS chính trước nén từ khoảng 5,5 MB xuống khoảng 3,2 MB, vẫn cần theo dõi trên điện thoại.
+
+Chủ dự án cho phép soạn lô tiếp theo khi chờ người duyệt. 10 lô hiện là bản nháp đã kiểm cấu trúc, không thay thế biên bản duyệt và khóa phát hành. Không dùng SHA của bản cũ để ký lô v3. Nếu được duyệt, cần lưu biên bản và bổ sung quy trình kiểm đúng phiên bản. Validator hiện dùng cho bản nháp, từ chối tự đặt approved.

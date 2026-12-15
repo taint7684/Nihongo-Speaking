@@ -1,8 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { Mic, Square } from "lucide-react";
 import { speak } from "./kit";
-import lot from "virtual:nihongo-course";
-export { lot };
+import { stopSample } from "../lib/sample-audio";
+import { measureClip } from "../lib/voice";
+import prior from "virtual:nihongo-course";
+const batches=import.meta.glob("../../content/v3/lot-*.json",{eager:true,import:"default"});
+const pilot=Object.keys(batches).sort().flatMap(k=>batches[k]);
+import { legacyStudy } from "../lib/features";
+export const lot = legacyStudy
+  ? prior
+  : pilot.map((lesson, i) => ({
+      ...lesson,
+      vocab: prior[i]?.vocab??[],
+      grammar: [],
+    }));
 export const historyOf = (a) => a.info.study?.history || [];
 export function HintText({ account, text, id }) {
   const [open, set] = useState(false);
@@ -14,7 +25,7 @@ export function HintText({ account, text, id }) {
         set(!open);
       }}
     >
-      {open ? text : "Xem nghĩa"}
+      {open ? text : legacyStudy?"Xem nghĩa":"Gợi ý"}
     </button>
   );
 }
@@ -23,6 +34,7 @@ export function Studio({
   account,
   lesson = 1,
   task = "practice",
+  canDoId,
   onText,
   onClip,
   onStart,
@@ -46,13 +58,34 @@ export function Studio({
     set(false);
   }
   async function start() {
+    stopSample();
     if (active) return stop();
     const v = r.current;
     if (v.busy) return;
     v.busy = true;
     try {
       show("Đang mở mic…");
-      v.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      let expired = false,
+        timeout;
+      const request = navigator.mediaDevices
+        .getUserMedia({ audio: true })
+        .then((stream) => {
+          if (expired) stream.getTracks().forEach((t) => t.stop());
+          return stream;
+        });
+      try {
+        v.stream = await Promise.race([
+          request,
+          new Promise((_, reject) => {
+            timeout = setTimeout(() => {
+              expired = true;
+              reject(Error("timeout"));
+            }, 12000);
+          }),
+        ]);
+      } finally {
+        clearTimeout(timeout);
+      }
       if (v.gone || document.hidden || !v.stream.active || v.cancelPending)
         return stop(true);
       const rec = (v.rec = new MediaRecorder(v.stream)),
@@ -74,19 +107,31 @@ export function Studio({
         if (v.url) URL.revokeObjectURL(v.url);
         url((v.url = URL.createObjectURL(blob)));
         show("Đã thu · nghe lại để so nhịp và độ dài âm.");
-        onClip?.(blob, Date.now() - at);
-        account.save("speaking_attempt", {
-          taskType: task,
-          topic: line || task,
-          lesson,
-          durationMs: Date.now() - at,
-          onsetMs: null,
-          pauses3s: 0,
-          morasPerMin: null,
-          engine: "recorder",
-          criterion: "fluency",
-          pausesMeasured: false,
-        });
+        const durationMs = Date.now() - at;
+        const measured = measureClip(blob);
+        onClip?.(blob, durationMs, measured);
+        measured
+          .then((metrics) =>
+            account.saveClip(blob, {
+              taskType: task,
+              ...(canDoId ? {canDoId,courseVersion:3} : {}),
+              topic: line || task,
+              lesson,
+              durationMs,
+              onsetMs: metrics?.onsetMs ?? null,
+              pauses3s: metrics?.pauses3s ?? 0,
+              morasPerMin: null,
+              engine: "recorder",
+              criterion: "fluency",
+              pausesMeasured: !!metrics,
+            }),
+          )
+          .then((saved) => {
+            if (!saved && !v.gone && v.blob === blob)
+              show(
+                "Bản ghi chỉ còn ở màn này. Kiểm tra dung lượng thiết bị trước khi rời trang.",
+              );
+          });
       };
       rec.start();
       if (onSilence) {
@@ -158,7 +203,7 @@ export function Studio({
         v.cancelPending = !!v.busy;
         stop();
         audio.current?.pause();
-        window.speechSynthesis?.cancel();
+        stopSample();
       }
     };
     document.addEventListener("visibilitychange", hide);
@@ -167,7 +212,7 @@ export function Studio({
       stop(true);
       v.worker?.terminate();
       if (v.url) URL.revokeObjectURL(v.url);
-      window.speechSynthesis?.cancel();
+      stopSample();
       document.removeEventListener("visibilitychange", hide);
     };
   }, []);
@@ -194,11 +239,12 @@ export function Studio({
         start();
       }
       if (e.key === "Escape") {
+        stopSample();
         stop(true);
         show("Đã hủy");
       }
       if (e.key.toLowerCase() === "r" && line && task !== "reading")
-        speak(line);
+        speak(line, 1, undefined, show);
     }
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
@@ -208,7 +254,8 @@ export function Studio({
       <div className="row">
         <button
           onKeyDown={(e) => {
-            if (e.key.toLowerCase() === "r" && line) speak(line);
+            if (e.key.toLowerCase() === "r" && line)
+              speak(line, 1, undefined, show);
           }}
           className="mic"
           aria-label={active ? "Dừng ghi" : "Bật mic"}
@@ -225,10 +272,14 @@ export function Studio({
             {line && (
               <button
                 onClick={() =>
-                  speak(line, 1, () =>
-                    audio.current
-                      ?.play()
-                      .catch(() => show("Bấm phát để nghe bản ghi.")),
+                  speak(
+                    line,
+                    1,
+                    () =>
+                      audio.current
+                        ?.play()
+                        .catch(() => show("Bấm phát để nghe bản ghi.")),
+                    show,
                   )
                 }
               >

@@ -1,4 +1,7 @@
 import { lot } from "./studio";
+import {CanDo} from "./can-do";
+import frames from "../../config/v3/curriculum.json";
+import { legacyStudy } from "../lib/features";
 import { LessonStep } from "./dialogues";
 import { useState } from "react";
 import {
@@ -415,8 +418,14 @@ export function Lessons({ lesson, pick, go, account }) {
             >
               <span className="number">{String(n).padStart(2, "0")}</span>
               <span>
-                <strong>{goals[n - 1]}</strong>
-                <small lang="ja">{title}</small>
+                <strong>
+                  {legacyStudy ? goals[n - 1] : frames[n - 1].goal}
+                </strong>
+                {legacyStudy ? (
+                  <small lang="ja">{title}</small>
+                ) : (
+                  <small>{frames[n - 1].canDo[0].action}</small>
+                )}
               </span>
               <span>
                 <small>
@@ -486,11 +495,27 @@ export function LessonPlayer({ lesson, go, account }) {
   return (
     <section className="player">
       <p>
-        Bài {lesson} · {goals[lesson - 1]}
+        Bài {lesson} ·{" "}
+        {legacyStudy ? goals[lesson - 1] : frames[lesson - 1].goal}
       </p>
       <Stepper step={index + 1} total={5} />
+      <CanDo lesson={lesson} account={account}/>
+      {!legacyStudy && (
+        <details className="box">
+          <summary>Xong bài này, tôi nói được gì?</summary>
+          <ul>
+            {frames[lesson - 1].canDo.map((c) => (
+              <li key={c.id}>{c.action}</li>
+            ))}
+          </ul>
+          <p>Chưa duyệt bản xứ · {frames[lesson - 1].scope}</p>
+        </details>
+      )}
       <div className="box">
         <h2>{names[index]}</h2>
+        {index === 3 && lesson <= lot.length && (
+          <button onClick={() => go("stage")}>Mở sân khấu nhập vai</button>
+        )}
         <p>
           {
             [

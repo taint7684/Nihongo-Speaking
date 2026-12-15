@@ -1,8 +1,6 @@
 # Technical debt
 
-- P5: DONE
-- Ảnh minh họa đang dùng MOCK SVG, chờ chủ dự án cấp ảnh thật sau.
-- Sync Supabase chờ test thực tế.
-- Supabase thật + 2 thiết bị: CHỜ CHỦ DỰ ÁN KIỂM
-- Offline 30 phút + mobile HTTPS: CHỜ CHỦ DỰ ÁN KIỂM
-- Enum humble: ĐÃ CÓ trong schema, chưa có data thật dùng humble
+- 50 cảnh mô tả được minh họa bằng ảnh tạo theo chủ đề từng bài.
+- Bảng đồng bộ đã được tạo trên Supabase, có RLS. Chờ xác nhận một lượt đồng bộ từ hai thiết bị đăng nhập thật.
+- Chờ phiên luyện offline 30 phút do người học thực hiện và thử micro trên điện thoại thật qua HTTPS.
+- Nội dung vẫn ở trạng thái draft để rà soát bản dịch, cách đọc và sắc thái hội thoại.

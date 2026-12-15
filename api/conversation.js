@@ -109,7 +109,7 @@ export default async function handler(req, res) {
     if (!user || user.is_anonymous || user.id !== env.NIHONGO_AI_USER_ID)
       return fail(403);
     const mime = req.headers["content-type"]?.split(";")[0];
-    const audio = mime === "audio/wav";
+    const audio = mime === "audio/wav" || mime === "application/octet-stream";
     const data = audio ? null : schema.safeParse(req.body);
     if (
       audio
@@ -138,8 +138,8 @@ export default async function handler(req, res) {
       form.set("language", "ja");
       form.set(
         "file",
-        new Blob([req.body], { type: mime }),
-        "speech." + mime.split("/")[1],
+        new Blob([req.body], { type: "audio/wav" }),
+        "speech.wav",
       );
       const r = await fetch(
         "https://api.groq.com/openai/v1/audio/transcriptions",
@@ -151,7 +151,9 @@ export default async function handler(req, res) {
         },
       );
       if (!r.ok) return fail(r.status === 429 ? 429 : 503);
-      return res.status(200).json({ text: (await r.json()).text });
+      const { text } = await r.json();
+      if(typeof text!=="string" || !text.trim()) return fail(503);
+      return res.status(200).json({ text: text.trim() });
     }
     const reply = await complete(data.data, signal);
     return reply ? res.status(200).json({ reply }) : fail(503);

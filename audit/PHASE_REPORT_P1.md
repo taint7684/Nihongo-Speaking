@@ -54,3 +54,12 @@ Danh sách P1 ghi 9 tên dù tiêu đề ghi 8. Dựng đủ cả 9.
 - Chưa commit, push hoặc deploy.
 
 Dừng chờ duyệt để sang P2.
+
+## FINAL v3 · 14/12/2026
+
+1. Cờ legacyStudy trong src/lib/features.js chỉ cho phép mở lại màn cũ ở dev khi bật rõ. Bản build đưa liên kết cũ về lộ trình. Đã sửa prototype, evidence, foundation, dialogues, thêm /stage hai cột, bỏ luyện thi khỏi hồ sơ hiển thị. Giữ nguyên lịch sử.
+2. Đạt kiểm giao diện ban đầu qua npm.cmd run audit:p1. Đã xem audit/v3/p1-sheet.png. 54 ảnh của 9 trang, 3 kích thước và 2 nền. Không phát hiện lỗi serious/critical, tràn ngang 360 hoặc nút nhỏ trong vùng script kiểm. Chưa kiểm mọi trạng thái mở rộng, zoom trình duyệt thật và độ dài chữ. CHỜ chủ dự án duyệt điện thoại.
+3. Laptop · lint 0 lỗi 75 cảnh báo, tsc qua, Vitest 50 qua, build qua, validate:content qua trong phạm vi cũ, test:backup qua. Playwright lần đầu 60 qua 1 lỗi do đo sự kiện âm thanh cũ. Chuyển sang đợi đúng URL, sửa cách đọc JSON trong Node, 6 lượt liên tiếp qua, hồi quy 61 qua 1 bỏ qua ma trận lặp. Máy chủ Playwright bật VITE_LEGACY_STUDY cho hồi quy các màn cũ. Ma trận và điều hướng đã kiểm trên build không có cờ.
+4. Chủ dự án kiểm màn hình thật ở Hôm nay, Nói theo chủ đề và bước Nhập vai. Thử bàn phím khi mở mic và quay dọc.
+5. CHƯA xác nhận điện thoại. Cổng tự nhiên chưa thay thế JLPT cho đến P7. Vẫn cần kiểm khi nội dung dài.
+6. Tiếp tục P2 theo chỉ thị chiến dịch.

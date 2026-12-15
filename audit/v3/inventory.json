@@ -1,0 +1,1054 @@
+{
+  "total": {
+    "frames": 50,
+    "approved": 0,
+    "lockedLots": 0,
+    "reviewPackets": 10,
+    "lessons": 50,
+    "reflex": 1000,
+    "split": 50,
+    "allFour": 31,
+    "allRequired": 50,
+    "roleplays": 50,
+    "patterns": 50,
+    "pairedModels": 50,
+    "topics": 250,
+    "shadow": 50,
+    "pictureTasks": 50,
+    "extraSvgScenes": 20,
+    "mp3": 2488
+  },
+  "details": [
+    {
+      "lesson": 1,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 4,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 2,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 3,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 4,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 5,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 6,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 7,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 8,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 9,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 10,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 11,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 12,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 13,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 14,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 15,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 16,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 17,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 18,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 19,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 20,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 21,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 22,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 23,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 24,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 25,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 26,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 27,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 28,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 29,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 30,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 31,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 32,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 33,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 34,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 35,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 36,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 37,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 38,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 39,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 40,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 41,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 42,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 43,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 44,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 45,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 46,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 47,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 48,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 49,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    },
+    {
+      "lesson": 50,
+      "groups": [
+        9,
+        8,
+        3
+      ],
+      "dialogues": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "tiers": 3,
+      "patterns": 3,
+      "models": 5,
+      "shadow": 2,
+      "pictureTasks": 4,
+      "status": "auto_checked",
+      "mp3Prompts": 5
+    }
+  ]
+}

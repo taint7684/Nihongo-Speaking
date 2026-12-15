@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Mic, Square, Volume2, MicOff, SearchX } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { speak } from "../lib/sample-audio";
+export { speak };
 export function Action({ children, ...props }) {
   return (
     <Button size="lg" className="action" {...props}>
@@ -57,26 +59,40 @@ export function Denied({ resume }) {
     </div>
   );
 }
-export function speak(line, rate = 1, onEnd) {
-  const synth = window.speechSynthesis;
-  if (!synth) return onEnd?.();
-  synth.cancel();
-  const voice = new SpeechSynthesisUtterance(line);
-  voice.lang = "ja-JP";
-  voice.rate = rate;
-  voice.onend = voice.onerror = () => onEnd?.();
-  synth.speak(voice);
-}
 export function Listen({ line, children = "Nghe mẫu", auto = false }) {
+  const [message, report] = useState("");
+  const cancel = useRef(null);
   useEffect(() => {
-    if (auto) speak(line);
-    return () => window.speechSynthesis?.cancel();
+    if (auto) cancel.current = speak(line, 1, undefined, report);
+    const hide = () => {
+      if (document.hidden) cancel.current?.();
+    };
+    document.addEventListener("visibilitychange", hide);
+    return () => {
+      document.removeEventListener("visibilitychange", hide);
+      cancel.current?.();
+    };
   }, [line, auto]);
   return (
-    <button onClick={() => speak(line)}>
-      <Volume2 />
-      {children}
-    </button>
+    <>
+      <button
+        type="button"
+        onClick={() => {
+          cancel.current = speak(line, 1, undefined, report);
+        }}
+      >
+        <Volume2 />
+        {children}
+      </button>
+      {message && (
+        <small
+          role="status"
+          style={{ display: "block", overflowWrap: "anywhere" }}
+        >
+          {message}
+        </small>
+      )}
+    </>
   );
 }
 export function MicButton({ done, initialDenied = false, replay }) {

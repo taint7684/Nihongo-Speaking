@@ -77,7 +77,10 @@ self.addEventListener("fetch", (event) => {
   )
     return;
 
-  if (url.pathname.startsWith("/audio/") && !request.headers.has("Range")) {
+  // A 206 response cannot be stored with Cache.put. Let the browser
+  // handle media ranges (including seeking) without touching the shell.
+  if (request.headers.has("Range")) return;
+  if (url.pathname.startsWith("/audio/")) {
     event.respondWith(
       (async () => {
         const cache = await caches.open(AUDIO_CACHE);
@@ -119,9 +122,13 @@ self.addEventListener("fetch", (event) => {
       if (cachedResponse) return cachedResponse;
 
       const response = await fetch(request);
-      if (response.ok && response.type === "basic") {
-        const cache = await caches.open(CACHE_NAME);
-        await cache.put(request, response.clone());
+      if (response.status === 200 && response.type === "basic") {
+        try {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(request, response.clone());
+        } catch {
+          // A cache quota failure must not discard a usable network response.
+        }
       }
       return response;
     })(),

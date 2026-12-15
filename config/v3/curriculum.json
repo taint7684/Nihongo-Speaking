@@ -1,0 +1,4186 @@
+[
+  {
+    "lesson": 1,
+    "unit": 1,
+    "goal": "Làm quen, tự giới thiệu",
+    "canDo": [
+      {
+        "id": "L1-1",
+        "action": "Chào và tự giới thiệu",
+        "task": "Làm quen, tự giới thiệu · Chào và tự giới thiệu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-2",
+        "action": "Hỏi và trả lời tên",
+        "task": "Làm quen, tự giới thiệu · Hỏi và trả lời tên",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-3",
+        "action": "Hỏi quê hoặc quốc tịch",
+        "task": "Làm quen, tự giới thiệu · Hỏi quê hoặc quốc tịch",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-4",
+        "action": "Hỏi tuổi khi phù hợp",
+        "task": "Làm quen, tự giới thiệu · Hỏi tuổi khi phù hợp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-5",
+        "action": "Hỏi nghề",
+        "task": "Làm quen, tự giới thiệu · Hỏi nghề",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-6",
+        "action": "Nói mình cũng làm nghề ấy",
+        "task": "Làm quen, tự giới thiệu · Nói mình cũng làm nghề ấy",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-7",
+        "action": "Giới thiệu người thứ ba",
+        "task": "Làm quen, tự giới thiệu · Giới thiệu người thứ ba",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L1-8",
+        "action": "Xin nhắc lại hoặc nói chậm",
+        "task": "Làm quen, tự giới thiệu · Xin nhắc lại hoặc nói chậm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "はじめまして。〇〇です。ベトナム人です。どうぞよろしくお願いします。",
+      "こちらこそ。",
+      "お名前は？",
+      "〇〇です。",
+      "〇〇さんは学生ですか。",
+      "いいえ、学生じゃありません。会社員です。",
+      "お仕事は？",
+      "ITの会社員です。",
+      "おいくつですか。",
+      "〇〇歳です。",
+      "私も〇〇です。",
+      "こちらは〇〇さんです。"
+    ],
+    "requires": [],
+    "introduces": [
+      "N は N です / じゃありません / か / も / の, さん."
+    ],
+    "recycles": [],
+    "unlocks": [
+      2
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Bài 0 · Nhịp và chào hỏi",
+    "bridgeOut": "được 田中さん chỉ chỗ ngồi và hỏi \"それは何ですか\"。",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L224 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 2,
+    "unit": 1,
+    "goal": "Đồ vật & quà",
+    "canDo": [
+      {
+        "id": "L2-1",
+        "action": "hỏi–đáp \"đây/đó/kia là cái gì\" và \"của ai\"",
+        "task": "Đồ vật & quà · hỏi–đáp \"đây/đó/kia là cái gì\" và \"của ai\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L2-2",
+        "action": "nhận–tặng quà lịch sự",
+        "task": "Đồ vật & quà · nhận–tặng quà lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L2-3",
+        "action": "nói \"đúng/không phải\"",
+        "task": "Đồ vật & quà · nói \"đúng/không phải\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L2-4",
+        "action": "hỏi từ bằng tiếng Nhật khi quên (nói vòng)",
+        "task": "Đồ vật & quà · hỏi từ bằng tiếng Nhật khi quên (nói vòng)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L2-5",
+        "action": "Chỉ đúng vật gần người nghe",
+        "task": "Đồ vật & quà · Chỉ đúng vật gần người nghe",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L2-6",
+        "action": "Xác nhận chủ của chiếc ô",
+        "task": "Đồ vật & quà · Xác nhận chủ của chiếc ô",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "これは何ですか。",
+      "それは〇〇です。",
+      "だれの傘ですか。",
+      "〇〇さんのです。",
+      "これ、どうぞ。",
+      "ありがとうございます。",
+      "あ、そうですか。",
+      "これは日本語で何ですか。",
+      "そのペンですか。",
+      "私のです。",
+      "この箱です。"
+    ],
+    "requires": [
+      1
+    ],
+    "introduces": [
+      "これ/それ/あれ, この/その/あの, N1のN2, そうです/ちがいます, 何, だれの."
+    ],
+    "recycles": [
+      "N は N です / じゃありません / か / も / の, さん."
+    ],
+    "unlocks": [
+      3
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Làm quen, tự giới thiệu",
+    "bridgeOut": "đi tìm nhà ăn/nhà vệ sinh.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L231 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 3,
+    "unit": 1,
+    "goal": "Nơi chốn & giá",
+    "canDo": [
+      {
+        "id": "L3-1",
+        "action": "hỏi/chỉ vị trí (nhà vệ sinh, thang máy, căng tin)",
+        "task": "Nơi chốn & giá · hỏi/chỉ vị trí (nhà vệ sinh, thang máy, căng tin)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L3-2",
+        "action": "hỏi và nói giá",
+        "task": "Nơi chốn & giá · hỏi và nói giá",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L3-3",
+        "action": "nói số đến hàng trăm–nghìn",
+        "task": "Nơi chốn & giá · nói số đến hàng trăm–nghìn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L3-4",
+        "action": "nói công ty/quốc gia của đồ vật",
+        "task": "Nơi chốn & giá · nói công ty/quốc gia của đồ vật",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L3-5",
+        "action": "Xác nhận lại giá nghe chưa rõ",
+        "task": "Nơi chốn & giá · Xác nhận lại giá nghe chưa rõ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L3-6",
+        "action": "Chỉ đường đến quầy lễ tân",
+        "task": "Nơi chốn & giá · Chỉ đường đến quầy lễ tân",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "お手洗いはどこですか。",
+      "あそこです。",
+      "エレベーターはそこです。",
+      "これはいくらですか。",
+      "〇〇円です。",
+      "〇〇の会社の〇〇です。",
+      "ちょっと見せてください。",
+      "受付はこちらです。",
+      "二百円ですね。",
+      "二階です。"
+    ],
+    "requires": [
+      2
+    ],
+    "introduces": [
+      "ここ/そこ/あそこ/どこ, こちら…, N は place です, いくら."
+    ],
+    "recycles": [
+      "これ/それ/あれ, この/その/あの, N1のN2, そうです/ちがいます, 何, だれの.",
+      "N は N です / じゃありません / か / も / の, さん."
+    ],
+    "unlocks": [
+      4
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Đồ vật & quà",
+    "bridgeOut": "hỏi giờ căng tin.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L237 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 4,
+    "unit": 1,
+    "goal": "Giờ giấc & lịch ngày",
+    "canDo": [
+      {
+        "id": "L4-1",
+        "action": "hỏi–nói giờ",
+        "task": "Giờ giấc & lịch ngày · hỏi–nói giờ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L4-2",
+        "action": "hỏi giờ mở–đóng cửa",
+        "task": "Giờ giấc & lịch ngày · hỏi giờ mở–đóng cửa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L4-3",
+        "action": "kể lịch một ngày (起きます, 働きます, 勉強します, 休みます)",
+        "task": "Giờ giấc & lịch ngày · kể lịch một ngày (起きます, 働きます, 勉強します, 休みます)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L4-4",
+        "action": "nói \"hôm qua đã/không…\"",
+        "task": "Giờ giấc & lịch ngày · nói \"hôm qua đã/không…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L4-5",
+        "action": "Xác nhận giờ họp khi nghe nhầm",
+        "task": "Giờ giấc & lịch ngày · Xác nhận giờ họp khi nghe nhầm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L4-6",
+        "action": "Phân biệt hôm qua với hôm nay",
+        "task": "Giờ giấc & lịch ngày · Phân biệt hôm qua với hôm nay",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "今、何時ですか。",
+      "〇時〇分です。",
+      "銀行は何時から何時までですか。",
+      "毎朝、六時に起きます。",
+      "九時から六時まで働きます。",
+      "昨日は勉強しませんでした。",
+      "七時ですね。",
+      "日曜日は休みです。",
+      "何時までですか。"
+    ],
+    "requires": [
+      3
+    ],
+    "introduces": [
+      "〜時〜分, Vます/ません/ました/ませんでした, に, から〜まで, N と N."
+    ],
+    "recycles": [
+      "ここ/そこ/あそこ/どこ, こちら…, N は place です, いくら.",
+      "これ/それ/あれ, この/その/あの, N1のN2, そうです/ちがいます, 何, だれの."
+    ],
+    "unlocks": [
+      5
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Nơi chốn & giá",
+    "bridgeOut": "hỏi \"đi làm bằng gì\".",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L243 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 5,
+    "unit": 1,
+    "goal": "Di chuyển & ngày tháng",
+    "canDo": [
+      {
+        "id": "L5-1",
+        "action": "nói đi đâu, bằng gì, với ai, khi nào",
+        "task": "Di chuyển & ngày tháng · nói đi đâu, bằng gì, với ai, khi nào",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L5-2",
+        "action": "hỏi–nói ngày tháng, sinh nhật",
+        "task": "Di chuyển & ngày tháng · hỏi–nói ngày tháng, sinh nhật",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L5-3",
+        "action": "rủ bắt đầu bằng câu hỏi kế hoạch",
+        "task": "Di chuyển & ngày tháng · rủ bắt đầu bằng câu hỏi kế hoạch",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L5-4",
+        "action": "Xác nhận tên ga khi nghe nhầm",
+        "task": "Di chuyển & ngày tháng · Xác nhận tên ga khi nghe nhầm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L5-5",
+        "action": "Đổi người đi cùng trong kế hoạch",
+        "task": "Di chuyển & ngày tháng · Đổi người đi cùng trong kế hoạch",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "週末、どこへ行きますか。",
+      "電車で行きます。",
+      "友達と行きます。",
+      "いつ日本へ来ましたか。",
+      "誕生日はいつですか。",
+      "〇月〇日です。",
+      "バスで帰ります。",
+      "一人で来ました。",
+      "駅へ行きます。"
+    ],
+    "requires": [
+      4
+    ],
+    "introduces": [
+      "へ行きます/来ます/帰ります, で (phương tiện), と, いつ, ngày tháng, 誕生日."
+    ],
+    "recycles": [
+      "〜時〜分, Vます/ません/ました/ませんでした, に, から〜まで, N と N.",
+      "ここ/そこ/あそこ/どこ, こちら…, N は place です, いくら."
+    ],
+    "unlocks": [
+      6
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Giờ giấc & lịch ngày",
+    "bridgeOut": "giờ ăn trưa, rủ đi ăn.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L249 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 6,
+    "unit": 1,
+    "goal": "Ăn uống & rủ rê",
+    "canDo": [
+      {
+        "id": "L6-1",
+        "action": "rủ ăn trưa",
+        "task": "Ăn uống & rủ rê · rủ ăn trưa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L6-2",
+        "action": "nhận lời/từ chối khéo",
+        "task": "Ăn uống & rủ rê · nhận lời/từ chối khéo",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L6-3",
+        "action": "gọi món cơ bản ở quán",
+        "task": "Ăn uống & rủ rê · gọi món cơ bản ở quán",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L6-4",
+        "action": "hỏi–nói ăn gì, ở đâu",
+        "task": "Ăn uống & rủ rê · hỏi–nói ăn gì, ở đâu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L6-5",
+        "action": "Đề nghị quán thay thế",
+        "task": "Ăn uống & rủ rê · Đề nghị quán thay thế",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L6-6",
+        "action": "Khép lời mời khi người kia bận",
+        "task": "Ăn uống & rủ rê · Khép lời mời khi người kia bận",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "いっしょに昼ご飯を食べませんか。",
+      "いいですね。食べましょう。",
+      "すみません、ちょっと…。",
+      "じゃ、また今度。",
+      "何を食べますか。",
+      "〇〇をお願いします。",
+      "いただきます。",
+      "ごちそうさまでした。",
+      "何を飲みますか。",
+      "駅で会いましょう。"
+    ],
+    "requires": [
+      5
+    ],
+    "introduces": [
+      "を, で (nơi làm), ませんか/ましょう, 何を."
+    ],
+    "recycles": [
+      "へ行きます/来ます/帰ります, で (phương tiện), と, いつ, ngày tháng, 誕生日.",
+      "〜時〜分, Vます/ません/ました/ませんでした, に, から〜まで, N と N."
+    ],
+    "unlocks": [
+      7
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Di chuyển & ngày tháng",
+    "bridgeOut": "sinh nhật đồng nghiệp.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L255 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 7,
+    "unit": 1,
+    "goal": "Cho–nhận & công cụ",
+    "canDo": [
+      {
+        "id": "L7-1",
+        "action": "nói làm bằng gì/ngôn ngữ nào",
+        "task": "Cho–nhận & công cụ · nói làm bằng gì/ngôn ngữ nào",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L7-2",
+        "action": "tặng–nhận quà, chúc mừng sinh nhật",
+        "task": "Cho–nhận & công cụ · tặng–nhận quà, chúc mừng sinh nhật",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L7-3",
+        "action": "hỏi–đáp \"đã… chưa\" (もう/まだ)",
+        "task": "Cho–nhận & công cụ · hỏi–đáp \"đã… chưa\" (もう/まだ)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L7-4",
+        "action": "Hỏi đã gửi quà chưa",
+        "task": "Cho–nhận & công cụ · Hỏi đã gửi quà chưa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L7-5",
+        "action": "Nói rõ người nhận và vật tặng",
+        "task": "Cho–nhận & công cụ · Nói rõ người nhận và vật tặng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "箸で食べます。",
+      "日本語で話します。",
+      "〇〇さんにプレゼントをあげました。",
+      "〇〇さんにもらいました。",
+      "お誕生日おめでとうございます。",
+      "もう昼ご飯を食べましたか。",
+      "いいえ、まだです。",
+      "もう送りましたか。",
+      "まだです。",
+      "母に花をあげました。"
+    ],
+    "requires": [
+      6
+    ],
+    "introduces": [
+      "で (công cụ/ngôn ngữ), あげます/もらいます, もう/まだ."
+    ],
+    "recycles": [
+      "を, で (nơi làm), ませんか/ましょう, 何を.",
+      "へ行きます/来ます/帰ります, で (phương tiện), と, いつ, ngày tháng, 誕生日."
+    ],
+    "unlocks": [
+      8
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Ăn uống & rủ rê",
+    "bridgeOut": "kể cảm nhận về Tokyo.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L261 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 8,
+    "unit": 1,
+    "goal": "Mô tả & cảm nhận",
+    "canDo": [
+      {
+        "id": "L8-1",
+        "action": "hỏi–nói cảm nhận về cuộc sống/nơi ở/món ăn/công ty",
+        "task": "Mô tả & cảm nhận · hỏi–nói cảm nhận về cuộc sống/nơi ở/món ăn/công ty",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L8-2",
+        "action": "khen–chê nhẹ nhàng, có \"nhưng\"",
+        "task": "Mô tả & cảm nhận · khen–chê nhẹ nhàng, có \"nhưng\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L8-3",
+        "action": "mô tả vật bằng 2 tính từ",
+        "task": "Mô tả & cảm nhận · mô tả vật bằng 2 tính từ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L8-4",
+        "action": "So sánh ấn tượng tốt và bất tiện",
+        "task": "Mô tả & cảm nhận · So sánh ấn tượng tốt và bất tiện",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L8-5",
+        "action": "Đáp khi đồng nghiệp hỏi về nhà mới",
+        "task": "Mô tả & cảm nhận · Đáp khi đồng nghiệp hỏi về nhà mới",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "日本の生活はどうですか。",
+      "楽しいですが、ちょっと大変です。",
+      "とてもきれいな町です。",
+      "あまり高くないです。",
+      "〇〇はどんな町ですか。",
+      "静かですが、少し不便です。",
+      "部屋は広いです。",
+      "あまり寒くないです。"
+    ],
+    "requires": [
+      7
+    ],
+    "introduces": [
+      "い/な-adj, とても/あまり, が (nhưng), どうですか, adj + N."
+    ],
+    "recycles": [
+      "で (công cụ/ngôn ngữ), あげます/もらいます, もう/まだ.",
+      "を, で (nơi làm), ませんか/ましょう, 何を."
+    ],
+    "unlocks": [
+      9
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Cho–nhận & công cụ",
+    "bridgeOut": "rủ đi nomikai.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L267 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 9,
+    "unit": 1,
+    "goal": "Sở thích & lý do",
+    "canDo": [
+      {
+        "id": "L9-1",
+        "action": "nói thích–ghét–giỏi–dở",
+        "task": "Sở thích & lý do · nói thích–ghét–giỏi–dở",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L9-2",
+        "action": "từ chối lịch sự có lý do",
+        "task": "Sở thích & lý do · từ chối lịch sự có lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L9-3",
+        "action": "hỏi–nói lý do",
+        "task": "Sở thích & lý do · hỏi–nói lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L9-4",
+        "action": "nói mức độ (\"hơi\", \"thường\", \"hoàn toàn không\")",
+        "task": "Sở thích & lý do · nói mức độ (\"hơi\", \"thường\", \"hoàn toàn không\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L9-5",
+        "action": "Giải thích vì sao không tham dự",
+        "task": "Sở thích & lý do · Giải thích vì sao không tham dự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L9-6",
+        "action": "Hỏi người kia có thời gian không",
+        "task": "Sở thích & lý do · Hỏi người kia có thời gian không",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "日本料理が好きですか。",
+      "はい、大好きです。",
+      "歌があまり上手じゃありません。",
+      "明日、仕事がありますから、すみません。",
+      "どうしてですか。",
+      "日本語が少しわかります。",
+      "時間がありますか。",
+      "魚が苦手です。",
+      "仕事がありますから。"
+    ],
+    "requires": [
+      8
+    ],
+    "introduces": [
+      "が好き/嫌い/上手/下手/わかります/あります, どんな, よく/全然/少し, から, どうして."
+    ],
+    "recycles": [
+      "い/な-adj, とても/あまり, が (nhưng), どうですか, adj + N.",
+      "で (công cụ/ngôn ngữ), あげます/もらいます, もう/まだ."
+    ],
+    "unlocks": [
+      10
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Mô tả & cảm nhận",
+    "bridgeOut": "tìm đồ để chuẩn bị đi.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L273 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 10,
+    "unit": 1,
+    "goal": "Vị trí & sự tồn tại",
+    "canDo": [
+      {
+        "id": "L10-1",
+        "action": "hỏi–chỉ vị trí đồ/người",
+        "task": "Vị trí & sự tồn tại · hỏi–chỉ vị trí đồ/người",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L10-2",
+        "action": "tả căn phòng/văn phòng",
+        "task": "Vị trí & sự tồn tại · tả căn phòng/văn phòng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L10-3",
+        "action": "tìm đồ thất lạc",
+        "task": "Vị trí & sự tồn tại · tìm đồ thất lạc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L10-4",
+        "action": "Hỏi ai đang ở phòng họp",
+        "task": "Vị trí & sự tồn tại · Hỏi ai đang ở phòng họp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L10-5",
+        "action": "Đính chính vật ở trên thay vì dưới bàn",
+        "task": "Vị trí & sự tồn tại · Đính chính vật ở trên thay vì dưới bàn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "かぎはどこにありますか。",
+      "机の上にあります。",
+      "トイレの隣にあります。",
+      "会議室にだれがいますか。",
+      "机の上に本やペンがあります。",
+      "机の上です。",
+      "中に何がありますか。"
+    ],
+    "requires": [
+      9
+    ],
+    "introduces": [
+      "あります/います, 上/下/中/前/後ろ/隣/近く, や, place に N があります."
+    ],
+    "recycles": [
+      "が好き/嫌い/上手/下手/わかります/あります, どんな, よく/全然/少し, から, どうして.",
+      "い/な-adj, とても/あまり, が (nhưng), どうですか, adj + N."
+    ],
+    "unlocks": [
+      11
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Sở thích & lý do",
+    "bridgeOut": "Số lượng, thời gian, tần suất",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L279 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 11,
+    "unit": 2,
+    "goal": "Số lượng, thời gian, tần suất",
+    "canDo": [
+      {
+        "id": "L11-1",
+        "action": "gọi món/mua vé đúng số lượng",
+        "task": "Số lượng, thời gian, tần suất · gọi món/mua vé đúng số lượng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L11-2",
+        "action": "hỏi–nói mất bao lâu",
+        "task": "Số lượng, thời gian, tần suất · hỏi–nói mất bao lâu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L11-3",
+        "action": "nói tần suất (\"tuần hai lần\")",
+        "task": "Số lượng, thời gian, tần suất · nói tần suất (\"tuần hai lần\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L11-4",
+        "action": "xác nhận số bằng 「〇〇ですね」",
+        "task": "Số lượng, thời gian, tần suất · xác nhận số bằng 「〇〇ですね」",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L11-5",
+        "action": "Xác nhận số người khi đặt chỗ",
+        "task": "Số lượng, thời gian, tần suất · Xác nhận số người khi đặt chỗ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L11-6",
+        "action": "Hỏi thời lượng một chuyến đi",
+        "task": "Số lượng, thời gian, tần suất · Hỏi thời lượng một chuyến đi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "コーヒーを二つお願いします。",
+      "大人二枚ください。",
+      "ここから駅まで何分ぐらいかかりますか。",
+      "週に二回ジムに行きます。",
+      "〇〇だけです。",
+      "三人です。",
+      "一時間です。",
+      "二枚お願いします。"
+    ],
+    "requires": [
+      10
+    ],
+    "introduces": [
+      "đếm (〜つ/〜人/〜枚/〜台/〜本), 〜時間, 〜ぐらい, 〜回, だけ."
+    ],
+    "recycles": [
+      "あります/います, 上/下/中/前/後ろ/隣/近く, や, place に N があります.",
+      "が好き/嫌い/上手/下手/わかります/あります, どんな, よく/全然/少し, から, どうして."
+    ],
+    "unlocks": [
+      12
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Vị trí & sự tồn tại",
+    "bridgeOut": "chọn quà/quán.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L289 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 12,
+    "unit": 2,
+    "goal": "So sánh & quá khứ tính từ",
+    "canDo": [
+      {
+        "id": "L12-1",
+        "action": "so sánh hai thứ (tàu–bus, quán A–B)",
+        "task": "So sánh & quá khứ tính từ · so sánh hai thứ (tàu–bus, quán A–B)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L12-2",
+        "action": "nói \"nhất\"",
+        "task": "So sánh & quá khứ tính từ · nói \"nhất\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L12-3",
+        "action": "kể chuyến đi/ngày qua (\"vui\", \"mệt\")",
+        "task": "So sánh & quá khứ tính từ · kể chuyến đi/ngày qua (\"vui\", \"mệt\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L12-4",
+        "action": "chọn và nêu lý do",
+        "task": "So sánh & quá khứ tính từ · chọn và nêu lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L12-5",
+        "action": "Đổi lựa chọn khi quán đầu đóng cửa",
+        "task": "So sánh & quá khứ tính từ · Đổi lựa chọn khi quán đầu đóng cửa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L12-6",
+        "action": "Hỏi cảm nhận sau bữa ăn",
+        "task": "So sánh & quá khứ tính từ · Hỏi cảm nhận sau bữa ăn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "電車とバスと、どちらが速いですか。",
+      "電車のほうが速いです。",
+      "日本料理の中で何がいちばん好きですか。",
+      "昨日は雨でしたが、楽しかったです。",
+      "昨日はどうでしたか。",
+      "こちらのほうが安いです。",
+      "魚が一番好きです。"
+    ],
+    "requires": [
+      11
+    ],
+    "introduces": [
+      "より, のほうが, どちらが, 〜で一番, 〜かったです, 〜でした."
+    ],
+    "recycles": [
+      "đếm (〜つ/〜人/〜枚/〜台/〜本), 〜時間, 〜ぐらい, 〜回, だけ.",
+      "あります/います, 上/下/中/前/後ろ/隣/近く, や, place に N があります."
+    ],
+    "unlocks": [
+      13
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Số lượng, thời gian, tần suất",
+    "bridgeOut": "nói điều muốn làm.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L295 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 13,
+    "unit": 2,
+    "goal": "Mong muốn & mục đích",
+    "canDo": [
+      {
+        "id": "L13-1",
+        "action": "nói muốn gì/muốn làm gì",
+        "task": "Mong muốn & mục đích · nói muốn gì/muốn làm gì",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L13-2",
+        "action": "rủ đi với mục đích",
+        "task": "Mong muốn & mục đích · rủ đi với mục đích",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L13-3",
+        "action": "từ chối mong muốn lịch sự",
+        "task": "Mong muốn & mục đích · từ chối mong muốn lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L13-4",
+        "action": "nói món/nơi muốn chọn",
+        "task": "Mong muốn & mục đích · nói món/nơi muốn chọn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L13-5",
+        "action": "Phân biệt muốn mua và đi mua",
+        "task": "Mong muốn & mục đích · Phân biệt muốn mua và đi mua",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L13-6",
+        "action": "Hỏi bạn muốn ăn ở đâu",
+        "task": "Mong muốn & mục đích · Hỏi bạn muốn ăn ở đâu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "新しいパソコンがほしいです。",
+      "温泉に行きたいです。",
+      "映画を見に行きませんか。",
+      "何が食べたいですか。",
+      "〇〇がいいです。",
+      "何が欲しいですか。",
+      "靴を買いに行きます。",
+      "何を食べたいですか。"
+    ],
+    "requires": [
+      12
+    ],
+    "introduces": [
+      "がほしいです, たいです, に行きます (mục đích)."
+    ],
+    "recycles": [
+      "より, のほうが, どちらが, 〜で一番, 〜かったです, 〜でした.",
+      "đếm (〜つ/〜人/〜枚/〜台/〜本), 〜時間, 〜ぐらい, 〜回, だけ."
+    ],
+    "unlocks": [
+      14
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "So sánh & quá khứ tính từ",
+    "bridgeOut": "nhờ vả khi đi lại.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L301 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 14,
+    "unit": 2,
+    "goal": "Nhờ vả & chỉ đường",
+    "canDo": [
+      {
+        "id": "L14-1",
+        "action": "nhờ lịch sự (\"xin chờ\", \"nói chậm lại\")",
+        "task": "Nhờ vả & chỉ đường · nhờ lịch sự (\"xin chờ\", \"nói chậm lại\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L14-2",
+        "action": "đề nghị giúp",
+        "task": "Nhờ vả & chỉ đường · đề nghị giúp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L14-3",
+        "action": "hỏi/chỉ đường ngắn",
+        "task": "Nhờ vả & chỉ đường · hỏi/chỉ đường ngắn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L14-4",
+        "action": "nói \"đang làm gì\"",
+        "task": "Nhờ vả & chỉ đường · nói \"đang làm gì\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L14-5",
+        "action": "Hướng dẫn tài xế dừng đúng chỗ",
+        "task": "Nhờ vả & chỉ đường · Hướng dẫn tài xế dừng đúng chỗ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L14-6",
+        "action": "Đề nghị chờ khi đang bận",
+        "task": "Nhờ vả & chỉ đường · Đề nghị chờ khi đang bận",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "ちょっと待ってください。",
+      "もう少しゆっくり話してください。",
+      "手伝いましょうか。",
+      "まっすぐ行って、右に曲がってください。",
+      "〇〇駅までお願いします。",
+      "今、何をしていますか。",
+      "ここで止めてください。",
+      "少し待ってください。",
+      "今、電話しています。"
+    ],
+    "requires": [
+      13
+    ],
+    "introduces": [
+      "Vて form, てください, ています (đang), ましょうか; đường (まっすぐ/右/左/曲がります)."
+    ],
+    "recycles": [
+      "がほしいです, たいです, に行きます (mục đích).",
+      "より, のほうが, どちらが, 〜で一番, 〜かったです, 〜でした."
+    ],
+    "unlocks": [
+      15
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Mong muốn & mục đích",
+    "bridgeOut": "xin phép ở nơi công cộng.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L307 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 15,
+    "unit": 2,
+    "goal": "Xin phép, cấm đoán, trạng thái",
+    "canDo": [
+      {
+        "id": "L15-1",
+        "action": "xin phép",
+        "task": "Xin phép, cấm đoán, trạng thái · xin phép",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L15-2",
+        "action": "nói/hiểu quy tắc–điều cấm",
+        "task": "Xin phép, cấm đoán, trạng thái · nói/hiểu quy tắc–điều cấm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L15-3",
+        "action": "nói nơi ở, nơi làm, gia đình",
+        "task": "Xin phép, cấm đoán, trạng thái · nói nơi ở, nơi làm, gia đình",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L15-4",
+        "action": "nhận lời/từ chối khi bị xin phép",
+        "task": "Xin phép, cấm đoán, trạng thái · nhận lời/từ chối khi bị xin phép",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L15-5",
+        "action": "Hỏi liệu có thể ngồi cạnh cửa",
+        "task": "Xin phép, cấm đoán, trạng thái · Hỏi liệu có thể ngồi cạnh cửa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L15-6",
+        "action": "Giải thích nơi không được hút thuốc",
+        "task": "Xin phép, cấm đoán, trạng thái · Giải thích nơi không được hút thuốc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "ここで写真を撮ってもいいですか。",
+      "すみません、ここは撮ってはいけません。",
+      "どこに住んでいますか。",
+      "〇〇に住んでいます。",
+      "ITの会社で働いています。",
+      "ここに座ってもいいですか。",
+      "ここでは吸ってはいけません。",
+      "大阪に住んでいます。"
+    ],
+    "requires": [
+      14
+    ],
+    "introduces": [
+      "てもいいです, てはいけません, ています (住んでいます/知っています/働いています)."
+    ],
+    "recycles": [
+      "Vて form, てください, ています (đang), ましょうか; đường (まっすぐ/右/左/曲がります).",
+      "がほしいです, たいです, に行きます (mục đích)."
+    ],
+    "unlocks": [
+      16
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Nhờ vả & chỉ đường",
+    "bridgeOut": "học cách dùng máy.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L313 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 16,
+    "unit": 2,
+    "goal": "Hướng dẫn từng bước, mô tả người",
+    "canDo": [
+      {
+        "id": "L16-1",
+        "action": "hướng dẫn/hỏi cách dùng máy (vé, ATM)",
+        "task": "Hướng dẫn từng bước, mô tả người · hướng dẫn/hỏi cách dùng máy (vé, ATM)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L16-2",
+        "action": "nói trình tự",
+        "task": "Hướng dẫn từng bước, mô tả người · nói trình tự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L16-3",
+        "action": "tả người (ngoại hình, tính cách)",
+        "task": "Hướng dẫn từng bước, mô tả người · tả người (ngoại hình, tính cách)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L16-4",
+        "action": "Sửa thứ tự thao tác bị đảo",
+        "task": "Hướng dẫn từng bước, mô tả người · Sửa thứ tự thao tác bị đảo",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L16-5",
+        "action": "Mô tả hai đặc điểm của một nơi",
+        "task": "Hướng dẫn từng bước, mô tả người · Mô tả hai đặc điểm của một nơi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "まずお金を入れて、ボタンを押します。",
+      "切符を買ってから、改札を通ります。",
+      "背が高くて、親切な人です。",
+      "この機械はどうやって使いますか。",
+      "番号を押してください。",
+      "食べてから行きます。",
+      "広くて明るいです。"
+    ],
+    "requires": [
+      15
+    ],
+    "introduces": [
+      "Vて Vます, てから, adj くて, N は N が adj, どうやって."
+    ],
+    "recycles": [
+      "てもいいです, てはいけません, ています (住んでいます/知っています/働いています).",
+      "Vて form, てください, ています (đang), ましょうか; đường (まっすぐ/右/左/曲がります)."
+    ],
+    "unlocks": [
+      17
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Xin phép, cấm đoán, trạng thái",
+    "bridgeOut": "dặn dò ở bệnh viện.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L319 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 17,
+    "unit": 2,
+    "goal": "Dặn dò & quy định",
+    "canDo": [
+      {
+        "id": "L17-1",
+        "action": "dặn \"đừng…\"",
+        "task": "Dặn dò & quy định · dặn \"đừng…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L17-2",
+        "action": "nói việc phải làm (nội quy, bệnh viện)",
+        "task": "Dặn dò & quy định · nói việc phải làm (nội quy, bệnh viện)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L17-3",
+        "action": "nói \"không cần cũng được\"",
+        "task": "Dặn dò & quy định · nói \"không cần cũng được\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L17-4",
+        "action": "xác nhận lời dặn",
+        "task": "Dặn dò & quy định · xác nhận lời dặn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L17-5",
+        "action": "Dặn điều cần tránh sau khi uống thuốc",
+        "task": "Dặn dò & quy định · Dặn điều cần tránh sau khi uống thuốc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L17-6",
+        "action": "Giải thích giấy tờ không cần nộp",
+        "task": "Dặn dò & quy định · Giải thích giấy tờ không cần nộp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "ここで写真を撮らないでください。",
+      "薬を飲まなければなりません。",
+      "今日は来なくてもいいです。",
+      "明日までに出さなければなりませんか。",
+      "無理をしないでください。",
+      "保険証を忘れないでください。"
+    ],
+    "requires": [
+      16
+    ],
+    "introduces": [
+      "ないでください, なければなりません, なくてもいいです."
+    ],
+    "recycles": [
+      "Vて Vます, てから, adj くて, N は N が adj, どうやって.",
+      "てもいいです, てはいけません, ています (住んでいます/知っています/働いています)."
+    ],
+    "unlocks": [
+      18
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Hướng dẫn từng bước, mô tả người",
+    "bridgeOut": "nói mình làm được gì.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L325 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 18,
+    "unit": 2,
+    "goal": "Khả năng & sở thích",
+    "canDo": [
+      {
+        "id": "L18-1",
+        "action": "nói mình làm được gì (kỹ năng, công việc)",
+        "task": "Khả năng & sở thích · nói mình làm được gì (kỹ năng, công việc)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L18-2",
+        "action": "nói sở thích",
+        "task": "Khả năng & sở thích · nói sở thích",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L18-3",
+        "action": "nói thứ tự \"trước khi…\"",
+        "task": "Khả năng & sở thích · nói thứ tự \"trước khi…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L18-4",
+        "action": "Nói thói quen trước giờ ngủ",
+        "task": "Khả năng & sở thích · Nói thói quen trước giờ ngủ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L18-5",
+        "action": "Xác nhận kỹ năng chưa biết",
+        "task": "Khả năng & sở thích · Xác nhận kỹ năng chưa biết",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "ITのシステムを作ることができます。",
+      "趣味は料理を作ることです。",
+      "寝る前に、日本語を勉強します。",
+      "日本語を話すことができますか。",
+      "泳ぐことができます。",
+      "寝る前に読みます。",
+      "趣味は写真を撮ることです。"
+    ],
+    "requires": [
+      17
+    ],
+    "introduces": [
+      "thể từ điển, ことができます, 趣味は〜ことです, 前に."
+    ],
+    "recycles": [
+      "ないでください, なければなりません, なくてもいいです.",
+      "Vて Vます, てから, adj くて, N は N が adj, どうやって."
+    ],
+    "unlocks": [
+      19
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Dặn dò & quy định",
+    "bridgeOut": "kể trải nghiệm.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L331 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 19,
+    "unit": 2,
+    "goal": "Kinh nghiệm & liệt kê",
+    "canDo": [
+      {
+        "id": "L19-1",
+        "action": "kể trải nghiệm",
+        "task": "Kinh nghiệm & liệt kê · kể trải nghiệm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L19-2",
+        "action": "liệt kê việc hay làm",
+        "task": "Kinh nghiệm & liệt kê · liệt kê việc hay làm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L19-3",
+        "action": "nói sự thay đổi",
+        "task": "Kinh nghiệm & liệt kê · nói sự thay đổi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L19-4",
+        "action": "Nói về thay đổi gần đây",
+        "task": "Kinh nghiệm & liệt kê · Nói về thay đổi gần đây",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L19-5",
+        "action": "Kể hai hoạt động vào ngày nghỉ",
+        "task": "Kinh nghiệm & liệt kê · Kể hai hoạt động vào ngày nghỉ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "京都へ行ったことがあります。",
+      "週末は掃除をしたり、映画を見たりします。",
+      "だんだん寒くなりました。",
+      "日本語が上手になりました。",
+      "少し暖かくなりました。",
+      "一度もありません。",
+      "掃除したりします。"
+    ],
+    "requires": [
+      18
+    ],
+    "introduces": [
+      "たことがあります, たり〜たりします, なります."
+    ],
+    "recycles": [
+      "thể từ điển, ことができます, 趣味は〜ことです, 前に.",
+      "ないでください, なければなりません, なくてもいいです."
+    ],
+    "unlocks": [
+      20
+    ],
+    "register": "丁寧",
+    "scope": "luyện nói",
+    "bridgeIn": "Khả năng & sở thích",
+    "bridgeOut": "nói chuyện với bạn thân.",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L337 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 20,
+    "unit": 2,
+    "goal": "Văn thân mật (普通体)",
+    "canDo": [
+      {
+        "id": "L20-1",
+        "action": "nói chuyện thân với bạn cùng tuổi",
+        "task": "Văn thân mật (普通体) · nói chuyện thân với bạn cùng tuổi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L20-2",
+        "action": "chuyển 丁寧⇄普通 đúng người",
+        "task": "Văn thân mật (普通体) · chuyển 丁寧⇄普通 đúng người",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L20-3",
+        "action": "nhận ra 〜よ/〜ね/〜の？",
+        "task": "Văn thân mật (普通体) · nhận ra 〜よ/〜ね/〜の？",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L20-4",
+        "action": "dùng うん/ううん",
+        "task": "Văn thân mật (普通体) · dùng うん/ううん",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L20-5",
+        "action": "Chuyển lời rủ sang cách nói với bạn",
+        "task": "Văn thân mật (普通体) · Chuyển lời rủ sang cách nói với bạn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L20-6",
+        "action": "Đáp ngắn khi bạn đổi kế hoạch",
+        "task": "Văn thân mật (普通体) · Đáp ngắn khi bạn đổi kế hoạch",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "昼ご飯、食べた？",
+      "うん、食べた。",
+      "ううん、まだ。",
+      "行かない？",
+      "いいね。",
+      "ごめん、今日はちょっと…。",
+      "明日、暇？",
+      "今日はちょっと。",
+      "じゃ、またね。"
+    ],
+    "requires": [
+      19
+    ],
+    "introduces": [
+      "thể thường trong hội thoại."
+    ],
+    "recycles": [
+      "たことがあります, たり〜たりします, なります.",
+      "thể từ điển, ことができます, 趣味は〜ことです, 前に."
+    ],
+    "unlocks": [
+      21
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Kinh nghiệm & liệt kê",
+    "bridgeOut": "Nêu ý kiến, trích lời",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L343 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 21,
+    "unit": 3,
+    "goal": "Nêu ý kiến, trích lời",
+    "canDo": [
+      {
+        "id": "L21-1",
+        "action": "nêu ý kiến + lý do",
+        "task": "Nêu ý kiến, trích lời · nêu ý kiến + lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L21-2",
+        "action": "kể lại lời người khác",
+        "task": "Nêu ý kiến, trích lời · kể lại lời người khác",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L21-3",
+        "action": "hỏi xác nhận \"đúng không?\"",
+        "task": "Nêu ý kiến, trích lời · hỏi xác nhận \"đúng không?\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L21-4",
+        "action": "đồng ý/phản đối nhẹ trong họp nhóm nhỏ",
+        "task": "Nêu ý kiến, trích lời · đồng ý/phản đối nhẹ trong họp nhóm nhỏ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L21-5",
+        "action": "Dẫn lại lời quản lý",
+        "task": "Nêu ý kiến, trích lời · Dẫn lại lời quản lý",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L21-6",
+        "action": "Hỏi xem người kia có cùng ý kiến",
+        "task": "Nêu ý kiến, trích lời · Hỏi xem người kia có cùng ý kiến",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "私はいい考えだと思います。",
+      "田中さんは明日来ないと言いました。",
+      "彼は来るでしょう？",
+      "ええ、たぶん来るでしょう。",
+      "私は〜と思いますが、〇〇さんはどうですか。",
+      "私もそう思います。",
+      "田中さんは何と言いましたか。",
+      "お茶でもどうですか。"
+    ],
+    "requires": [
+      20
+    ],
+    "introduces": [
+      "と思います, と言いました, でしょう, N でも."
+    ],
+    "recycles": [
+      "thể thường trong hội thoại.",
+      "たことがあります, たり〜たりします, なります."
+    ],
+    "unlocks": [
+      22
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Văn thân mật (普通体)",
+    "bridgeOut": "Mô tả bằng mệnh đề",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L353 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 22,
+    "unit": 3,
+    "goal": "Mô tả bằng mệnh đề",
+    "canDo": [
+      {
+        "id": "L22-1",
+        "action": "mô tả \"người/đồ mà…\"",
+        "task": "Mô tả bằng mệnh đề · mô tả \"người/đồ mà…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L22-2",
+        "action": "tìm đồ bằng đặc điểm",
+        "task": "Mô tả bằng mệnh đề · tìm đồ bằng đặc điểm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L22-3",
+        "action": "hỏi \"どんな〜？\"",
+        "task": "Mô tả bằng mệnh đề · hỏi \"どんな〜？\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L22-4",
+        "action": "Nhận ra đồ theo đặc điểm",
+        "task": "Mô tả bằng mệnh đề · Nhận ra đồ theo đặc điểm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L22-5",
+        "action": "Hỏi người đã để đồ ở quầy",
+        "task": "Mô tả bằng mệnh đề · Hỏi người đã để đồ ở quầy",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "昨日買った本はこれです。",
+      "黒くて小さい鞄を探しています。",
+      "田中さんが住んでいる町は静かです。",
+      "あそこで電話をかけている人です。",
+      "赤いかばんを持っている人です。",
+      "これは母が作った袋です。",
+      "なくしたのはこれです。"
+    ],
+    "requires": [
+      21
+    ],
+    "introduces": [
+      "mệnh đề bổ nghĩa danh từ."
+    ],
+    "recycles": [
+      "と思います, と言いました, でしょう, N でも.",
+      "thể thường trong hội thoại."
+    ],
+    "unlocks": [
+      23
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Nêu ý kiến, trích lời",
+    "bridgeOut": "\"Khi…\", \"hễ…thì\"",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L359 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 23,
+    "unit": 3,
+    "goal": "\"Khi…\", \"hễ…thì\"",
+    "canDo": [
+      {
+        "id": "L23-1",
+        "action": "giải thích cách dùng/quy trình (\"bấm nút thì ra vé\")",
+        "task": "\"Khi…\", \"hễ…thì\" · giải thích cách dùng/quy trình (\"bấm nút thì ra vé\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L23-2",
+        "action": "nói \"khi gặp rắc rối thì…\"",
+        "task": "\"Khi…\", \"hễ…thì\" · nói \"khi gặp rắc rối thì…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L23-3",
+        "action": "chỉ đường chi tiết",
+        "task": "\"Khi…\", \"hễ…thì\" · chỉ đường chi tiết",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L23-4",
+        "action": "Nói điều xảy ra khi nhấn nút",
+        "task": "\"Khi…\", \"hễ…thì\" · Nói điều xảy ra khi nhấn nút",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L23-5",
+        "action": "Nhắc lúc cần liên hệ nhân viên",
+        "task": "\"Khi…\", \"hễ…thì\" · Nhắc lúc cần liên hệ nhân viên",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "ボタンを押すと、切符が出ます。",
+      "困ったとき、駅員に聞きます。",
+      "道がわからないとき、どうしますか。",
+      "ここを左に曲がると、駅があります。",
+      "押すと開きます。",
+      "困ったときに使います。",
+      "右に曲がると駅があります。"
+    ],
+    "requires": [
+      22
+    ],
+    "introduces": [
+      "とき, と."
+    ],
+    "recycles": [
+      "mệnh đề bổ nghĩa danh từ.",
+      "と思います, と言いました, でしょう, N でも."
+    ],
+    "unlocks": [
+      24
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Mô tả bằng mệnh đề",
+    "bridgeOut": "Giúp đỡ & cảm ơn cụ thể",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L365 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 24,
+    "unit": 3,
+    "goal": "Giúp đỡ & cảm ơn cụ thể",
+    "canDo": [
+      {
+        "id": "L24-1",
+        "action": "cảm ơn cụ thể (\"anh ấy đã giúp tôi…\")",
+        "task": "Giúp đỡ & cảm ơn cụ thể · cảm ơn cụ thể (\"anh ấy đã giúp tôi…\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L24-2",
+        "action": "đề nghị giúp đúng mức (với cấp trên dùng 〜ましょうか, tránh 〜てあげましょうか vì nghe trịch thượng)",
+        "task": "Giúp đỡ & cảm ơn cụ thể · đề nghị giúp đúng mức (với cấp trên dùng 〜ましょうか, tránh 〜てあげましょうか vì nghe trịch thượng)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L24-3",
+        "action": "kể ai đã làm gì cho mình",
+        "task": "Giúp đỡ & cảm ơn cụ thể · kể ai đã làm gì cho mình",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L24-4",
+        "action": "Nêu ai đã giúp đóng gói",
+        "task": "Giúp đỡ & cảm ơn cụ thể · Nêu ai đã giúp đóng gói",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L24-5",
+        "action": "Cảm ơn người đã hướng dẫn đường",
+        "task": "Giúp đỡ & cảm ơn cụ thể · Cảm ơn người đã hướng dẫn đường",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "田中さんが空港まで送ってくれました。",
+      "先生に漢字を教えてもらいました。",
+      "手伝いましょうか。",
+      "友達に日本語を教えてあげました。",
+      "道を教えてくれました。",
+      "兄に手伝ってもらいました。",
+      "助かりました。"
+    ],
+    "requires": [
+      23
+    ],
+    "introduces": [
+      "くれます, てあげます/てくれます/てもらいます."
+    ],
+    "recycles": [
+      "とき, と.",
+      "mệnh đề bổ nghĩa danh từ."
+    ],
+    "unlocks": [
+      25
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "\"Khi…\", \"hễ…thì\"",
+    "bridgeOut": "Điều kiện",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L371 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 25,
+    "unit": 3,
+    "goal": "Điều kiện",
+    "canDo": [
+      {
+        "id": "L25-1",
+        "action": "nói kế hoạch có điều kiện",
+        "task": "Điều kiện · nói kế hoạch có điều kiện",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L25-2",
+        "action": "nói \"dù… vẫn…\"",
+        "task": "Điều kiện · nói \"dù… vẫn…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L25-3",
+        "action": "hỏi \"nếu… thì bạn làm gì?\"",
+        "task": "Điều kiện · hỏi \"nếu… thì bạn làm gì?\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L25-4",
+        "action": "Chốt nơi gặp khi trời mưa",
+        "task": "Điều kiện · Chốt nơi gặp khi trời mưa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L25-5",
+        "action": "Nêu điều vẫn làm dù bận",
+        "task": "Điều kiện · Nêu điều vẫn làm dù bận",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "時間があったら、遊びに来てください。",
+      "雨が降っても、行きます。",
+      "もし日本へ行ったら、何をしたいですか。",
+      "安くても、買いません。",
+      "雨でも行きます。",
+      "着いたら電話します。",
+      "時間がなかったら、また明日。"
+    ],
+    "requires": [
+      24
+    ],
+    "introduces": [
+      "たら, ても."
+    ],
+    "recycles": [
+      "くれます, てあげます/てくれます/てもらいます.",
+      "とき, と."
+    ],
+    "unlocks": [
+      26
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Giúp đỡ & cảm ơn cụ thể",
+    "bridgeOut": "Hỏi lý do & mở lời nhờ",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L377 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 26,
+    "unit": 3,
+    "goal": "Hỏi lý do & mở lời nhờ",
+    "canDo": [
+      {
+        "id": "L26-1",
+        "action": "hỏi lý do tự nhiên (\"どうしたんですか\")",
+        "task": "Hỏi lý do & mở lời nhờ · hỏi lý do tự nhiên (\"どうしたんですか\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L26-2",
+        "action": "giải thích tình trạng (\"頭が痛いんです\")",
+        "task": "Hỏi lý do & mở lời nhờ · giải thích tình trạng (\"頭が痛いんです\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L26-3",
+        "action": "mở lời nhờ khéo",
+        "task": "Hỏi lý do & mở lời nhờ · mở lời nhờ khéo",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L26-4",
+        "action": "nhận lời/từ chối",
+        "task": "Hỏi lý do & mở lời nhờ · nhận lời/từ chối",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L26-5",
+        "action": "Mở lời khi có việc khó nói",
+        "task": "Hỏi lý do & mở lời nhờ · Mở lời khi có việc khó nói",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L26-6",
+        "action": "Hỏi cách khắc phục khi quên vé",
+        "task": "Hỏi lý do & mở lời nhờ · Hỏi cách khắc phục khi quên vé",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "どうしたんですか。",
+      "頭が痛いんです。",
+      "すみません、ちょっとお願いがあるんですが…。",
+      "どうして遅れたんですか。",
+      "〜んですが、教えていただけませんか。",
+      "切符をなくしたんです。",
+      "どうしたらいいですか。",
+      "少しお願いがあるんですが。"
+    ],
+    "requires": [
+      25
+    ],
+    "introduces": [
+      "んです/のですか; chunk 〜んですが、〜ていただけませんか."
+    ],
+    "recycles": [
+      "たら, ても.",
+      "くれます, てあげます/てくれます/てもらいます."
+    ],
+    "unlocks": [
+      27
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Điều kiện",
+    "bridgeOut": "Khả năng thực tế",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L383 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 27,
+    "unit": 3,
+    "goal": "Khả năng thực tế",
+    "canDo": [
+      {
+        "id": "L27-1",
+        "action": "nói \"có thể/không thể…\"",
+        "task": "Khả năng thực tế · nói \"có thể/không thể…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L27-2",
+        "action": "hỏi \"ở đây dùng X được không?\"",
+        "task": "Khả năng thực tế · hỏi \"ở đây dùng X được không?\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L27-3",
+        "action": "nói \"nghe/thấy được/không\"",
+        "task": "Khả năng thực tế · nói \"nghe/thấy được/không\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L27-4",
+        "action": "Nói rõ nơi nghe thấy thông báo",
+        "task": "Khả năng thực tế · Nói rõ nơi nghe thấy thông báo",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L27-5",
+        "action": "Hỏi khả năng đổi ngày hẹn",
+        "task": "Khả năng thực tế · Hỏi khả năng đổi ngày hẹn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "日本語が少し話せます。",
+      "漢字は読めません。",
+      "ここからスカイツリーが見えます。",
+      "ここでスマホが使えますか。",
+      "声が聞こえません。",
+      "声が聞こえますか。",
+      "海が見えます。",
+      "明日なら来られます。"
+    ],
+    "requires": [
+      26
+    ],
+    "introduces": [
+      "thể khả năng, 見えます/聞こえます, しか, は (đối chiếu)."
+    ],
+    "recycles": [
+      "んです/のですか; chunk 〜んですが、〜ていただけませんか.",
+      "たら, ても."
+    ],
+    "unlocks": [
+      28
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Hỏi lý do & mở lời nhờ",
+    "bridgeOut": "Đồng thời, nhiều lý do, thói quen",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L389 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 28,
+    "unit": 3,
+    "goal": "Đồng thời, nhiều lý do, thói quen",
+    "canDo": [
+      {
+        "id": "L28-1",
+        "action": "nói làm hai việc cùng lúc",
+        "task": "Đồng thời, nhiều lý do, thói quen · nói làm hai việc cùng lúc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L28-2",
+        "action": "nêu nhiều lý do",
+        "task": "Đồng thời, nhiều lý do, thói quen · nêu nhiều lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L28-3",
+        "action": "mô tả thói quen",
+        "task": "Đồng thời, nhiều lý do, thói quen · mô tả thói quen",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L28-4",
+        "action": "Kết hợp hai việc trong lúc di chuyển",
+        "task": "Đồng thời, nhiều lý do, thói quen · Kết hợp hai việc trong lúc di chuyển",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L28-5",
+        "action": "Nêu hai lý do chọn cửa hàng",
+        "task": "Đồng thời, nhiều lý do, thói quen · Nêu hai lý do chọn cửa hàng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "音楽を聞きながら、歩きます。",
+      "安いし、おいしいし、いい店です。",
+      "毎朝ジョギングしています。",
+      "ここは便利だし、静かです。",
+      "歩きながら話します。",
+      "安いし、近いです。",
+      "毎朝走っています。"
+    ],
+    "requires": [
+      27
+    ],
+    "introduces": [
+      "ながら, し〜し, ています (thói quen)."
+    ],
+    "recycles": [
+      "thể khả năng, 見えます/聞こえます, しか, は (đối chiếu).",
+      "んです/のですか; chunk 〜んですが、〜ていただけませんか."
+    ],
+    "unlocks": [
+      29
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Khả năng thực tế",
+    "bridgeOut": "Báo sự cố & trạng thái",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L395 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 29,
+    "unit": 3,
+    "goal": "Báo sự cố & trạng thái",
+    "canDo": [
+      {
+        "id": "L29-1",
+        "action": "báo quên/làm mất/làm hỏng + xin lỗi ngắn",
+        "task": "Báo sự cố & trạng thái · báo quên/làm mất/làm hỏng + xin lỗi ngắn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L29-2",
+        "action": "tả trạng thái sự việc (\"cửa đang mở\")",
+        "task": "Báo sự cố & trạng thái · tả trạng thái sự việc (\"cửa đang mở\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L29-3",
+        "action": "hỏi–báo đồ thất lạc",
+        "task": "Báo sự cố & trạng thái · hỏi–báo đồ thất lạc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L29-4",
+        "action": "Mô tả cửa đang mở khi phát hiện",
+        "task": "Báo sự cố & trạng thái · Mô tả cửa đang mở khi phát hiện",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L29-5",
+        "action": "Nhận lỗi bỏ quên đồ trên tàu",
+        "task": "Báo sự cố & trạng thái · Nhận lỗi bỏ quên đồ trên tàu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "すみません、財布を忘れてしまいました。",
+      "パソコンが壊れてしまいました。",
+      "パスワードを間違えてしまいました。",
+      "ドアが開いています。",
+      "電気がついています。",
+      "窓が割れています。",
+      "電車に忘れてしまいました。"
+    ],
+    "requires": [
+      28
+    ],
+    "introduces": [
+      "てしまいました, trạng thái (ドアが開いています/電気がついています)."
+    ],
+    "recycles": [
+      "ながら, し〜し, ています (thói quen).",
+      "thể khả năng, 見えます/聞こえます, しか, は (đối chiếu)."
+    ],
+    "unlocks": [
+      30
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Đồng thời, nhiều lý do, thói quen",
+    "bridgeOut": "Chuẩn bị trước",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L401 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 30,
+    "unit": 3,
+    "goal": "Chuẩn bị trước",
+    "canDo": [
+      {
+        "id": "L30-1",
+        "action": "nói đã chuẩn bị gì",
+        "task": "Chuẩn bị trước · nói đã chuẩn bị gì",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L30-2",
+        "action": "tả trạng thái đã được chuẩn bị",
+        "task": "Chuẩn bị trước · tả trạng thái đã được chuẩn bị",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L30-3",
+        "action": "nói \"chưa quyết định\"",
+        "task": "Chuẩn bị trước · nói \"chưa quyết định\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L30-4",
+        "action": "Phân công chuẩn bị bản sao",
+        "task": "Chuẩn bị trước · Phân công chuẩn bị bản sao",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L30-5",
+        "action": "Báo việc đang làm dở",
+        "task": "Chuẩn bị trước · Báo việc đang làm dở",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "予約しておきました。",
+      "資料は机に置いてあります。",
+      "まだ決まっていません。",
+      "旅行の準備はできていますか。",
+      "紙を用意しておきます。",
+      "地図が貼ってあります。",
+      "まだ調べています。"
+    ],
+    "requires": [
+      29
+    ],
+    "introduces": [
+      "てあります, ておきます, まだ〜ています."
+    ],
+    "recycles": [
+      "てしまいました, trạng thái (ドアが開いています/電気がついています).",
+      "ながら, し〜し, ています (thói quen)."
+    ],
+    "unlocks": [
+      31
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Báo sự cố & trạng thái",
+    "bridgeOut": "Ý định, kế hoạch",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L407 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 31,
+    "unit": 4,
+    "goal": "Ý định, kế hoạch",
+    "canDo": [
+      {
+        "id": "L31-1",
+        "action": "nói dự định/lịch",
+        "task": "Ý định, kế hoạch · nói dự định/lịch",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L31-2",
+        "action": "rủ thân mật bằng 「〜よう」",
+        "task": "Ý định, kế hoạch · rủ thân mật bằng 「〜よう」",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L31-3",
+        "action": "nói chưa làm",
+        "task": "Ý định, kế hoạch · nói chưa làm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L31-4",
+        "action": "Nêu dự định chưa chốt",
+        "task": "Ý định, kế hoạch · Nêu dự định chưa chốt",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L31-5",
+        "action": "Hỏi kế hoạch kỳ nghỉ của nhóm",
+        "task": "Ý định, kế hoạch · Hỏi kế hoạch kỳ nghỉ của nhóm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "来月、日本を旅行しようと思っています。",
+      "行こう！",
+      "週末は家にいるつもりです。",
+      "来週は出張の予定です。",
+      "まだ予約していません。",
+      "参加するつもりです。",
+      "まだ決めていません。",
+      "午後は出かける予定です。"
+    ],
+    "requires": [
+      30
+    ],
+    "introduces": [
+      "thể ý chí, つもりです, 予定, ようと思っています."
+    ],
+    "recycles": [
+      "てあります, ておきます, まだ〜ています.",
+      "てしまいました, trạng thái (ドアが開いています/電気がついています)."
+    ],
+    "unlocks": [
+      32
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Chuẩn bị trước",
+    "bridgeOut": "Lời khuyên & phỏng đoán",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L417 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 32,
+    "unit": 4,
+    "goal": "Lời khuyên & phỏng đoán",
+    "canDo": [
+      {
+        "id": "L32-1",
+        "action": "khuyên và xin lời khuyên",
+        "task": "Lời khuyên & phỏng đoán · khuyên và xin lời khuyên",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L32-2",
+        "action": "dự đoán",
+        "task": "Lời khuyên & phỏng đoán · dự đoán",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L32-3",
+        "action": "nói không chắc",
+        "task": "Lời khuyên & phỏng đoán · nói không chắc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L32-4",
+        "action": "Đưa lời khuyên tránh làm quá sức",
+        "task": "Lời khuyên & phỏng đoán · Đưa lời khuyên tránh làm quá sức",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L32-5",
+        "action": "Nói khả năng thời tiết xấu",
+        "task": "Lời khuyên & phỏng đoán · Nói khả năng thời tiết xấu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "早く寝たほうがいいですよ。",
+      "風邪かもしれません。",
+      "どうすればいいですか。",
+      "無理をしないほうがいいですよ。",
+      "少し休んだほうがいいですよ。",
+      "雨かもしれません。",
+      "明日は晴れるでしょう。"
+    ],
+    "requires": [
+      31
+    ],
+    "introduces": [
+      "たほうがいい, かもしれません, でしょう."
+    ],
+    "recycles": [
+      "thể ý chí, つもりです, 予定, ようと思っています.",
+      "てあります, ておきます, まだ〜ています."
+    ],
+    "unlocks": [
+      33
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Ý định, kế hoạch",
+    "bridgeOut": "Hiểu biển báo, hỏi nghĩa (nhận biết)",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L423 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 33,
+    "unit": 4,
+    "goal": "Hiểu biển báo, hỏi nghĩa (nhận biết)",
+    "canDo": [
+      {
+        "id": "L33-1",
+        "action": "hỏi \"cái này nghĩa là gì\"",
+        "task": "Hiểu biển báo, hỏi nghĩa (nhận biết) · hỏi \"cái này nghĩa là gì\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L33-2",
+        "action": "nói biển/giấy ghi gì",
+        "task": "Hiểu biển báo, hỏi nghĩa (nhận biết) · nói biển/giấy ghi gì",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L33-3",
+        "action": "nhận ra chỉ thị khẩn (止まれ/入るな)",
+        "task": "Hiểu biển báo, hỏi nghĩa (nhận biết) · nhận ra chỉ thị khẩn (止まれ/入るな)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L33-4",
+        "action": "Diễn giải biển cấm cho đồng nghiệp",
+        "task": "Hiểu biển báo, hỏi nghĩa (nhận biết) · Diễn giải biển cấm cho đồng nghiệp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L33-5",
+        "action": "Hỏi nghĩa của một ký hiệu",
+        "task": "Hiểu biển báo, hỏi nghĩa (nhận biết) · Hỏi nghĩa của một ký hiệu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "これはどういう意味ですか。",
+      "『立入禁止』と書いてあります。",
+      "ここに何と書いてありますか。",
+      "何と書いてありますか。",
+      "入ってはいけないという意味です。",
+      "危ないという意味です。"
+    ],
+    "requires": [
+      32
+    ],
+    "introduces": [
+      "意味, と書いてあります, という意味; mệnh lệnh/cấm (chỉ nhận biết, không dạy nói chủ động)."
+    ],
+    "recycles": [
+      "たほうがいい, かもしれません, でしょう.",
+      "thể ý chí, つもりです, 予定, ようと思っています."
+    ],
+    "unlocks": [
+      34
+    ],
+    "register": "丁寧・普通体",
+    "scope": "nhận biết",
+    "bridgeIn": "Lời khuyên & phỏng đoán",
+    "bridgeOut": "Làm theo, trình tự",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L429 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 34,
+    "unit": 4,
+    "goal": "Làm theo, trình tự",
+    "canDo": [
+      {
+        "id": "L34-1",
+        "action": "yêu cầu/làm theo hướng dẫn",
+        "task": "Làm theo, trình tự · yêu cầu/làm theo hướng dẫn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L34-2",
+        "action": "nói thứ tự \"sau khi…\"",
+        "task": "Làm theo, trình tự · nói thứ tự \"sau khi…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L34-3",
+        "action": "nói \"làm mà không…\"",
+        "task": "Làm theo, trình tự · nói \"làm mà không…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L34-4",
+        "action": "Nhắc bước sau khi kiểm tra",
+        "task": "Làm theo, trình tự · Nhắc bước sau khi kiểm tra",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L34-5",
+        "action": "Mô tả thao tác bỏ qua một bước",
+        "task": "Làm theo, trình tự · Mô tả thao tác bỏ qua một bước",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "私が言うとおりにしてください。",
+      "会議のあとで、連絡します。",
+      "砂糖を入れないで、飲みます。",
+      "説明書のとおりに作りました。",
+      "見本のとおりに書きます。",
+      "確認したあとで送ります。",
+      "何も書かないで出します。"
+    ],
+    "requires": [
+      33
+    ],
+    "introduces": [
+      "とおりに, あとで, ないで."
+    ],
+    "recycles": [
+      "意味, と書いてあります, という意味; mệnh lệnh/cấm (chỉ nhận biết, không dạy nói chủ động).",
+      "たほうがいい, かもしれません, でしょう."
+    ],
+    "unlocks": [
+      35
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Hiểu biển báo, hỏi nghĩa (nhận biết)",
+    "bridgeOut": "Điều kiện/gợi ý",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L435 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 35,
+    "unit": 4,
+    "goal": "Điều kiện/gợi ý",
+    "canDo": [
+      {
+        "id": "L35-1",
+        "action": "đưa gợi ý \"nếu là… thì…\"",
+        "task": "Điều kiện/gợi ý · đưa gợi ý \"nếu là… thì…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L35-2",
+        "action": "xin ý kiến \"làm thế nào thì được\"",
+        "task": "Điều kiện/gợi ý · xin ý kiến \"làm thế nào thì được\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L35-3",
+        "action": "chọn đồ/quán theo điều kiện",
+        "task": "Điều kiện/gợi ý · chọn đồ/quán theo điều kiện",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L35-4",
+        "action": "Đề nghị cách thay thế khi thiếu dụng cụ",
+        "task": "Điều kiện/gợi ý · Đề nghị cách thay thế khi thiếu dụng cụ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L35-5",
+        "action": "Hỏi điều kiện nhận ưu đãi",
+        "task": "Điều kiện/gợi ý · Hỏi điều kiện nhận ưu đãi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "どうすればいいですか。",
+      "日本料理なら、この店がおすすめです。",
+      "安ければ、買います。",
+      "雨が降れば、中止です。",
+      "駅なら近いです。",
+      "安ければ買います。",
+      "時間があれば行きます。"
+    ],
+    "requires": [
+      34
+    ],
+    "introduces": [
+      "ば, なら."
+    ],
+    "recycles": [
+      "とおりに, あとで, ないで.",
+      "意味, と書いてあります, という意味; mệnh lệnh/cấm (chỉ nhận biết, không dạy nói chủ động)."
+    ],
+    "unlocks": [
+      36
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Làm theo, trình tự",
+    "bridgeOut": "Mục tiêu & thói quen mới",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L441 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 36,
+    "unit": 4,
+    "goal": "Mục tiêu & thói quen mới",
+    "canDo": [
+      {
+        "id": "L36-1",
+        "action": "nói mục tiêu/thói quen đang tập",
+        "task": "Mục tiêu & thói quen mới · nói mục tiêu/thói quen đang tập",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L36-2",
+        "action": "nói \"đã làm được…\"",
+        "task": "Mục tiêu & thói quen mới · nói \"đã làm được…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L36-3",
+        "action": "nói \"để không…\"",
+        "task": "Mục tiêu & thói quen mới · nói \"để không…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L36-4",
+        "action": "Mô tả việc nay đã làm được",
+        "task": "Mục tiêu & thói quen mới · Mô tả việc nay đã làm được",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L36-5",
+        "action": "Nêu cách tránh quên hạn",
+        "task": "Mục tiêu & thói quen mới · Nêu cách tránh quên hạn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "毎日、日本語を話すようにしています。",
+      "少し話せるようになりました。",
+      "遅れないように、早く出ます。",
+      "毎朝走ることにしています。",
+      "忘れないように書きます。",
+      "漢字が読めるようになりました。",
+      "歩くようにしています。"
+    ],
+    "requires": [
+      35
+    ],
+    "introduces": [
+      "ように, ようになります, ようにしています, ことにしています."
+    ],
+    "recycles": [
+      "ば, なら.",
+      "とおりに, あとで, ないで."
+    ],
+    "unlocks": [
+      37
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Điều kiện/gợi ý",
+    "bridgeOut": "Bị động (dùng cơ bản)",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L447 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 37,
+    "unit": 4,
+    "goal": "Bị động (dùng cơ bản)",
+    "canDo": [
+      {
+        "id": "L37-1",
+        "action": "kể việc bị ảnh hưởng (\"bị phiền\", \"bị hỏi\")",
+        "task": "Bị động (dùng cơ bản) · kể việc bị ảnh hưởng (\"bị phiền\", \"bị hỏi\")",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L37-2",
+        "action": "kể được khen/được mời",
+        "task": "Bị động (dùng cơ bản) · kể được khen/được mời",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L37-3",
+        "action": "nghe hiểu chủ động/bị động",
+        "task": "Bị động (dùng cơ bản) · nghe hiểu chủ động/bị động",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L37-4",
+        "action": "Kể việc bị mượn đồ không hỏi",
+        "task": "Bị động (dùng cơ bản) · Kể việc bị mượn đồ không hỏi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L37-5",
+        "action": "Mô tả sự kiện tổ chức ở công ty",
+        "task": "Bị động (dùng cơ bản) · Mô tả sự kiện tổ chức ở công ty",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "先生に褒められました。",
+      "電車で足を踏まれました。",
+      "部長に呼ばれました。",
+      "雨に降られました。",
+      "弟に本を取られました。",
+      "駅で声をかけられました。",
+      "ここで開かれます。"
+    ],
+    "requires": [
+      36
+    ],
+    "introduces": [
+      "受身."
+    ],
+    "recycles": [
+      "ように, ようになります, ようにしています, ことにしています.",
+      "ば, なら."
+    ],
+    "unlocks": [
+      38
+    ],
+    "register": "丁寧・普通体",
+    "scope": "dùng cơ bản",
+    "bridgeIn": "Mục tiêu & thói quen mới",
+    "bridgeOut": "Danh hóa (の)",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L453 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 38,
+    "unit": 4,
+    "goal": "Danh hóa (の)",
+    "canDo": [
+      {
+        "id": "L38-1",
+        "action": "nói \"việc… thì…\"",
+        "task": "Danh hóa (の) · nói \"việc… thì…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L38-2",
+        "action": "nói \"thích/giỏi việc…\"",
+        "task": "Danh hóa (の) · nói \"thích/giỏi việc…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L38-3",
+        "action": "báo \"quên việc…\"",
+        "task": "Danh hóa (の) · báo \"quên việc…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L38-4",
+        "action": "Nhắc việc quên khóa cửa",
+        "task": "Danh hóa (の) · Nhắc việc quên khóa cửa",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L38-5",
+        "action": "Nói điều mình thấy khó thực hiện",
+        "task": "Danh hóa (の) · Nói điều mình thấy khó thực hiện",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "日本語を話すのは楽しいです。",
+      "歌うのが好きです。",
+      "資料を送るのを忘れました。",
+      "歩くのが好きです。",
+      "説明するのは難しいです。",
+      "連絡するのを忘れました。"
+    ],
+    "requires": [
+      37
+    ],
+    "introduces": [
+      "〜のは, 〜のが好き, 〜のを忘れました."
+    ],
+    "recycles": [
+      "受身.",
+      "ように, ようになります, ようにしています, ことにしています."
+    ],
+    "unlocks": [
+      39
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Bị động (dùng cơ bản)",
+    "bridgeOut": "Nguyên nhân & xin lỗi",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L459 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 39,
+    "unit": 4,
+    "goal": "Nguyên nhân & xin lỗi",
+    "canDo": [
+      {
+        "id": "L39-1",
+        "action": "giải thích nguyên nhân",
+        "task": "Nguyên nhân & xin lỗi · giải thích nguyên nhân",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L39-2",
+        "action": "xin lỗi vì đến muộn + lý do ngắn",
+        "task": "Nguyên nhân & xin lỗi · xin lỗi vì đến muộn + lý do ngắn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L39-3",
+        "action": "nói cảm xúc có nguyên nhân",
+        "task": "Nguyên nhân & xin lỗi · nói cảm xúc có nguyên nhân",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L39-4",
+        "action": "Giải thích lý do đến trễ ngắn gọn",
+        "task": "Nguyên nhân & xin lỗi · Giải thích lý do đến trễ ngắn gọn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L39-5",
+        "action": "Xin lỗi và đề nghị giờ đến mới",
+        "task": "Nguyên nhân & xin lỗi · Xin lỗi và đề nghị giờ đến mới",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "電車が遅れたので、遅くなりました。",
+      "遅くなって、すみません。",
+      "頭が痛いので、休みます。",
+      "疲れましたから、早く帰ります。",
+      "道が混んでいたので、遅れました。",
+      "遅くなってすみません。",
+      "会えてうれしいです。"
+    ],
+    "requires": [
+      38
+    ],
+    "introduces": [
+      "ので, て/adj くて (nguyên nhân), から."
+    ],
+    "recycles": [
+      "〜のは, 〜のが好き, 〜のを忘れました.",
+      "受身."
+    ],
+    "unlocks": [
+      40
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Danh hóa (の)",
+    "bridgeOut": "Xác nhận & thử",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L465 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 40,
+    "unit": 4,
+    "goal": "Xác nhận & thử",
+    "canDo": [
+      {
+        "id": "L40-1",
+        "action": "nói \"tôi sẽ xác nhận xem có… không\"",
+        "task": "Xác nhận & thử · nói \"tôi sẽ xác nhận xem có… không\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L40-2",
+        "action": "nói \"thử làm\"",
+        "task": "Xác nhận & thử · nói \"thử làm\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L40-3",
+        "action": "hỏi gián tiếp",
+        "task": "Xác nhận & thử · hỏi gián tiếp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L40-4",
+        "action": "Xác nhận liệu cần bản gốc",
+        "task": "Xác nhận & thử · Xác nhận liệu cần bản gốc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L40-5",
+        "action": "Thử thao tác rồi báo kết quả",
+        "task": "Xác nhận & thử · Thử thao tác rồi báo kết quả",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "いつ終わるか、わかりません。",
+      "確認してみます。",
+      "できるかどうか、聞いてみます。",
+      "間違いがないかどうか、見てください。",
+      "使えるかどうか確認します。",
+      "一度やってみます。",
+      "何時に始まるか知っていますか。"
+    ],
+    "requires": [
+      39
+    ],
+    "introduces": [
+      "かどうか, てみます, 疑問詞 + か."
+    ],
+    "recycles": [
+      "ので, て/adj くて (nguyên nhân), から.",
+      "〜のは, 〜のが好き, 〜のを忘れました."
+    ],
+    "unlocks": [
+      41
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Nguyên nhân & xin lỗi",
+    "bridgeOut": "Cho–nhận lịch sự công sở",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L471 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 41,
+    "unit": 5,
+    "goal": "Cho–nhận lịch sự công sở",
+    "canDo": [
+      {
+        "id": "L41-1",
+        "action": "cảm ơn cấp trên lịch sự",
+        "task": "Cho–nhận lịch sự công sở · cảm ơn cấp trên lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L41-2",
+        "action": "nhận/tặng quà công sở",
+        "task": "Cho–nhận lịch sự công sở · nhận/tặng quà công sở",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L41-3",
+        "action": "nhận lời khi được mời",
+        "task": "Cho–nhận lịch sự công sở · nhận lời khi được mời",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L41-4",
+        "action": "Nêu người đã dành thời gian hướng dẫn",
+        "task": "Cho–nhận lịch sự công sở · Nêu người đã dành thời gian hướng dẫn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L41-5",
+        "action": "Đáp lời khi được tặng đồ",
+        "task": "Cho–nhận lịch sự công sở · Đáp lời khi được tặng đồ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "部長に教えていただきました。",
+      "先生がくださいました。",
+      "ありがとうございます。いただきます。",
+      "お忙しいところ、ありがとうございます。",
+      "部長がくださいました。",
+      "先生にいただきました。",
+      "説明していただきました。"
+    ],
+    "requires": [
+      40
+    ],
+    "introduces": [
+      "いただきます/くださいます/やります."
+    ],
+    "recycles": [
+      "かどうか, てみます, 疑問詞 + か.",
+      "ので, て/adj くて (nguyên nhân), から."
+    ],
+    "unlocks": [
+      42
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Xác nhận & thử",
+    "bridgeOut": "Mục đích & công dụng",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L481 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 42,
+    "unit": 5,
+    "goal": "Mục đích & công dụng",
+    "canDo": [
+      {
+        "id": "L42-1",
+        "action": "nói mục đích",
+        "task": "Mục đích & công dụng · nói mục đích",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L42-2",
+        "action": "giải thích công dụng",
+        "task": "Mục đích & công dụng · giải thích công dụng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L42-3",
+        "action": "giới thiệu công cụ",
+        "task": "Mục đích & công dụng · giới thiệu công cụ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L42-4",
+        "action": "Nêu lý do học thêm kỹ năng",
+        "task": "Mục đích & công dụng · Nêu lý do học thêm kỹ năng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L42-5",
+        "action": "Mô tả dụng cụ dùng khi họp",
+        "task": "Mục đích & công dụng · Mô tả dụng cụ dùng khi họp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "会議のために、資料を作りました。",
+      "このアプリは日本語を勉強するのに便利です。",
+      "これは何に使いますか。",
+      "仕事のために学びます。",
+      "紙を切るのに使います。",
+      "旅行に便利です。"
+    ],
+    "requires": [
+      41
+    ],
+    "introduces": [
+      "ために, のに (dùng để), N に使います."
+    ],
+    "recycles": [
+      "いただきます/くださいます/やります.",
+      "かどうか, てみます, 疑問詞 + か."
+    ],
+    "unlocks": [
+      43
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Cho–nhận lịch sự công sở",
+    "bridgeOut": "Dáng vẻ & đi–về",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L487 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 43,
+    "unit": 5,
+    "goal": "Dáng vẻ & đi–về",
+    "canDo": [
+      {
+        "id": "L43-1",
+        "action": "dự đoán qua quan sát",
+        "task": "Dáng vẻ & đi–về · dự đoán qua quan sát",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L43-2",
+        "action": "nói \"đi làm gì rồi về\" (xin phép ra ngoài)",
+        "task": "Dáng vẻ & đi–về · nói \"đi làm gì rồi về\" (xin phép ra ngoài)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L43-3",
+        "action": "nhận xét món/đồ",
+        "task": "Dáng vẻ & đi–về · nhận xét món/đồ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L43-4",
+        "action": "Xin đi lấy tài liệu rồi quay lại",
+        "task": "Dáng vẻ & đi–về · Xin đi lấy tài liệu rồi quay lại",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L43-5",
+        "action": "Dự đoán sự cố qua dấu hiệu",
+        "task": "Dáng vẻ & đi–về · Dự đoán sự cố qua dấu hiệu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "雨が降りそうです。",
+      "おいしそうですね。",
+      "ちょっと飲み物を買ってきます。",
+      "資料を取ってきます。",
+      "壊れそうです。",
+      "忙しそうですね。"
+    ],
+    "requires": [
+      42
+    ],
+    "introduces": [
+      "そうです (vẻ như), てきます."
+    ],
+    "recycles": [
+      "ために, のに (dùng để), N に使います.",
+      "いただきます/くださいます/やります."
+    ],
+    "unlocks": [
+      44
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Mục đích & công dụng",
+    "bridgeOut": "Quá mức, dễ–khó, chỉnh sửa",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L493 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 44,
+    "unit": 5,
+    "goal": "Quá mức, dễ–khó, chỉnh sửa",
+    "canDo": [
+      {
+        "id": "L44-1",
+        "action": "nhận xét \"quá…\"",
+        "task": "Quá mức, dễ–khó, chỉnh sửa · nhận xét \"quá…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L44-2",
+        "action": "nói \"dễ/khó dùng\"",
+        "task": "Quá mức, dễ–khó, chỉnh sửa · nói \"dễ/khó dùng\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L44-3",
+        "action": "đề xuất chỉnh sửa lịch sự",
+        "task": "Quá mức, dễ–khó, chỉnh sửa · đề xuất chỉnh sửa lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L44-4",
+        "action": "Đề nghị chỉnh cỡ chữ",
+        "task": "Quá mức, dễ–khó, chỉnh sửa · Đề nghị chỉnh cỡ chữ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L44-5",
+        "action": "Chỉ ra chỗ khó đọc trong báo cáo",
+        "task": "Quá mức, dễ–khó, chỉnh sửa · Chỉ ra chỗ khó đọc trong báo cáo",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "この資料は字が小さすぎます。",
+      "このシステムは使いやすいです。",
+      "もう少し短くしてください。",
+      "声を大きくしてください。",
+      "字が小さすぎます。",
+      "こちらは読みやすいです。",
+      "少し大きくします。"
+    ],
+    "requires": [
+      43
+    ],
+    "introduces": [
+      "すぎます, やすい/にくい, くします."
+    ],
+    "recycles": [
+      "そうです (vẻ như), てきます.",
+      "ために, のに (dùng để), N に使います."
+    ],
+    "unlocks": [
+      45
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Dáng vẻ & đi–về",
+    "bridgeOut": "Trường hợp & trái kỳ vọng",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L499 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 45,
+    "unit": 5,
+    "goal": "Trường hợp & trái kỳ vọng",
+    "canDo": [
+      {
+        "id": "L45-1",
+        "action": "nói hướng xử lý \"trong trường hợp…\"",
+        "task": "Trường hợp & trái kỳ vọng · nói hướng xử lý \"trong trường hợp…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L45-2",
+        "action": "nói \"dù… mà vẫn…\" (trái kỳ vọng)",
+        "task": "Trường hợp & trái kỳ vọng · nói \"dù… mà vẫn…\" (trái kỳ vọng)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L45-3",
+        "action": "dặn quy trình sự cố",
+        "task": "Trường hợp & trái kỳ vọng · dặn quy trình sự cố",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L45-4",
+        "action": "Nêu cách xử lý nếu máy dừng",
+        "task": "Trường hợp & trái kỳ vọng · Nêu cách xử lý nếu máy dừng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L45-5",
+        "action": "Nói sự việc khác với dự kiến",
+        "task": "Trường hợp & trái kỳ vọng · Nói sự việc khác với dự kiến",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "遅れる場合は、連絡してください。",
+      "困った場合は、いつでも言ってください。",
+      "ちゃんと勉強したのに、わかりません。",
+      "故障の場合は連絡してください。",
+      "押したのに動きません。",
+      "間に合わない場合は電話します。"
+    ],
+    "requires": [
+      44
+    ],
+    "introduces": [
+      "場合は, のに."
+    ],
+    "recycles": [
+      "すぎます, やすい/にくい, くします.",
+      "そうです (vẻ như), てきます."
+    ],
+    "unlocks": [
+      46
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Quá mức, dễ–khó, chỉnh sửa",
+    "bridgeOut": "Báo tiến độ",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L505 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 46,
+    "unit": 5,
+    "goal": "Báo tiến độ",
+    "canDo": [
+      {
+        "id": "L46-1",
+        "action": "báo cáo tiến độ ngắn (đang/vừa/sắp)",
+        "task": "Báo tiến độ · báo cáo tiến độ ngắn (đang/vừa/sắp)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L46-2",
+        "action": "nói kỳ vọng \"chắc chắn là…\"",
+        "task": "Báo tiến độ · nói kỳ vọng \"chắc chắn là…\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L46-3",
+        "action": "báo kết luận trước, rồi lý do",
+        "task": "Báo tiến độ · báo kết luận trước, rồi lý do",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L46-4",
+        "action": "Phân biệt vừa xong với đang làm",
+        "task": "Báo tiến độ · Phân biệt vừa xong với đang làm",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L46-5",
+        "action": "Báo khi nào dự kiến có kết quả",
+        "task": "Báo tiến độ · Báo khi nào dự kiến có kết quả",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "今、資料を作っているところです。",
+      "さっき終わったところです。",
+      "今から始めるところです。",
+      "もうすぐ終わるはずです。",
+      "届いたばかりです。",
+      "今日中に終わるはずです。"
+    ],
+    "requires": [
+      45
+    ],
+    "introduces": [
+      "ところです, ばかり, はず."
+    ],
+    "recycles": [
+      "場合は, のに.",
+      "すぎます, やすい/にくい, くします."
+    ],
+    "unlocks": [
+      47
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Trường hợp & trái kỳ vọng",
+    "bridgeOut": "Truyền đạt lại",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L511 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 47,
+    "unit": 5,
+    "goal": "Truyền đạt lại",
+    "canDo": [
+      {
+        "id": "L47-1",
+        "action": "truyền đạt thông tin nghe được",
+        "task": "Truyền đạt lại · truyền đạt thông tin nghe được",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L47-2",
+        "action": "suy đoán từ dấu hiệu",
+        "task": "Truyền đạt lại · suy đoán từ dấu hiệu",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L47-3",
+        "action": "nêu nguồn",
+        "task": "Truyền đạt lại · nêu nguồn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L47-4",
+        "action": "Nêu nguồn tin về lịch họp",
+        "task": "Truyền đạt lại · Nêu nguồn tin về lịch họp",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L47-5",
+        "action": "Tách điều quan sát với điều nghe kể",
+        "task": "Truyền đạt lại · Tách điều quan sát với điều nghe kể",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "田中さんは今日休むそうです。",
+      "天気予報によると、明日は雪だそうです。",
+      "だれもいないようです。",
+      "会議は延期だそうです。",
+      "田中さんから聞きました。",
+      "電車が止まっているようです。"
+    ],
+    "requires": [
+      46
+    ],
+    "introduces": [
+      "そうです (nghe nói), ようです."
+    ],
+    "recycles": [
+      "ところです, ばかり, はず.",
+      "場合は, のに."
+    ],
+    "unlocks": [
+      48
+    ],
+    "register": "丁寧・普通体",
+    "scope": "luyện nói",
+    "bridgeIn": "Báo tiến độ",
+    "bridgeOut": "Xin phép làm / nhờ cho làm (dùng cơ bản)",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L517 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 48,
+    "unit": 5,
+    "goal": "Xin phép làm / nhờ cho làm (dùng cơ bản)",
+    "canDo": [
+      {
+        "id": "L48-1",
+        "action": "xin phép làm gì lịch sự",
+        "task": "Xin phép làm / nhờ cho làm (dùng cơ bản) · xin phép làm gì lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L48-2",
+        "action": "xin nghỉ",
+        "task": "Xin phép làm / nhờ cho làm (dùng cơ bản) · xin nghỉ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L48-3",
+        "action": "nhận chỉ thị \"〜させます\"",
+        "task": "Xin phép làm / nhờ cho làm (dùng cơ bản) · nhận chỉ thị \"〜させます\"",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L48-4",
+        "action": "Xin đảm nhận một phần việc",
+        "task": "Xin phép làm / nhờ cho làm (dùng cơ bản) · Xin đảm nhận một phần việc",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L48-5",
+        "action": "Xác nhận người được giao nhiệm vụ",
+        "task": "Xin phép làm / nhờ cho làm (dùng cơ bản) · Xác nhận người được giao nhiệm vụ",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "私に説明させてください。",
+      "少し休ませていただけませんか。",
+      "部長は私に資料を作らせました。",
+      "私にやらせてください。",
+      "担当させていただけませんか。",
+      "部下に説明させました。"
+    ],
+    "requires": [
+      47
+    ],
+    "introduces": [
+      "使役, させてください; chunk 〜させていただけませんか."
+    ],
+    "recycles": [
+      "そうです (nghe nói), ようです.",
+      "ところです, ばかり, はず."
+    ],
+    "unlocks": [
+      49
+    ],
+    "register": "丁寧・普通体",
+    "scope": "dùng cơ bản",
+    "bridgeIn": "Truyền đạt lại",
+    "bridgeOut": "Kính ngữ 1 (tôn kính)",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L523 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 49,
+    "unit": 5,
+    "goal": "Kính ngữ 1 (tôn kính)",
+    "canDo": [
+      {
+        "id": "L49-1",
+        "action": "đón khách, mời ngồi",
+        "task": "Kính ngữ 1 (tôn kính) · đón khách, mời ngồi",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L49-2",
+        "action": "hỏi người trực điện thoại",
+        "task": "Kính ngữ 1 (tôn kính) · hỏi người trực điện thoại",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L49-3",
+        "action": "nhận biết お〜になります, いらっしゃる, ご覧になる",
+        "task": "Kính ngữ 1 (tôn kính) · nhận biết お〜になります, いらっしゃる, ご覧になる",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L49-4",
+        "action": "Hỏi tên khách một cách lịch sự",
+        "task": "Kính ngữ 1 (tôn kính) · Hỏi tên khách một cách lịch sự",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L49-5",
+        "action": "Mời khách chờ khi chuyển máy",
+        "task": "Kính ngữ 1 (tôn kính) · Mời khách chờ khi chuyển máy",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "少々お待ちください。",
+      "どうぞお座りください。",
+      "部長はいらっしゃいますか。",
+      "何をお飲みになりますか。",
+      "お電話ありがとうございます。",
+      "どちら様でしょうか。",
+      "こちらへどうぞ。",
+      "もうお帰りになりました。"
+    ],
+    "requires": [
+      48
+    ],
+    "introduces": [
+      "尊敬語 cơ bản; điện thoại/tiếp khách."
+    ],
+    "recycles": [
+      "使役, させてください; chunk 〜させていただけませんか.",
+      "そうです (nghe nói), ようです."
+    ],
+    "unlocks": [
+      50
+    ],
+    "register": "丁寧・敬語",
+    "scope": "dùng cơ bản",
+    "bridgeIn": "Xin phép làm / nhờ cho làm (dùng cơ bản)",
+    "bridgeOut": "Kính ngữ 2 (khiêm nhường) + tổng hợp",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L529 · ADR-008",
+    "review_status": "draft"
+  },
+  {
+    "lesson": 50,
+    "unit": 5,
+    "goal": "Kính ngữ 2 (khiêm nhường) + tổng hợp",
+    "canDo": [
+      {
+        "id": "L50-1",
+        "action": "tự giới thiệu công ty–tên",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · tự giới thiệu công ty–tên",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L50-2",
+        "action": "báo–xin–xác nhận ở họp ngắn",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · báo–xin–xác nhận ở họp ngắn",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L50-3",
+        "action": "5 tác vụ công sở (cổng 3)",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · 5 tác vụ công sở (cổng 3)",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L50-4",
+        "action": "kết thúc bằng lời chào công sở đúng",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · kết thúc bằng lời chào công sở đúng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L50-5",
+        "action": "Xin phép đến thăm khách hàng",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · Xin phép đến thăm khách hàng",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      },
+      {
+        "id": "L50-6",
+        "action": "Xác nhận đã xem tài liệu nhận được",
+        "task": "Kính ngữ 2 (khiêm nhường) + tổng hợp · Xác nhận đã xem tài liệu nhận được",
+        "evidence": [
+          "roleplay",
+          "speaking"
+        ]
+      }
+    ],
+    "keySentences": [
+      "〇〇社の〇〇と申します。",
+      "どうぞよろしくお願いいたします。",
+      "資料をお送りします。",
+      "拝見します。",
+      "お待たせいたしました。",
+      "申し訳ございません。",
+      "明日伺います。",
+      "私がご案内いたします。",
+      "先ほど拝見しました。"
+    ],
+    "requires": [
+      49
+    ],
+    "introduces": [
+      "謙譲語 cơ bản."
+    ],
+    "recycles": [
+      "尊敬語 cơ bản; điện thoại/tiếp khách.",
+      "使役, させてください; chunk 〜させていただけませんか."
+    ],
+    "unlocks": [],
+    "register": "丁寧・敬語",
+    "scope": "dùng cơ bản",
+    "bridgeIn": "Kính ngữ 1 (tôn kính)",
+    "bridgeOut": "Nhiệm vụ tổng hợp",
+    "source": "Nihongo-Speaking-Master-Prompt-FINAL.md L535 · ADR-008",
+    "review_status": "draft"
+  }
+]

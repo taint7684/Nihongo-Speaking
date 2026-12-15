@@ -1,5 +1,5 @@
 import { zipSync, unzipSync, strToU8, strFromU8 } from "fflate";
-import { digest, guest, replay, views, canonical } from "./events.js";
+import { digest, guest, replay, views, v3Views, canonical } from "./events.js";
 import { readEvents, insertEvents, scoped, legacyTables } from "./store.js";
 
 export async function dump(db, profileId) {
@@ -22,7 +22,7 @@ export async function dump(db, profileId) {
   for (const [name, value] of Object.entries(parts))
     hashes[name] = await digest(value);
   const manifest = {
-    schemaVersion: 3,
+    schemaVersion: 4,
     profileId,
     createdAt: new Date().toISOString(),
     eventCount: parts.events.length,
@@ -48,19 +48,20 @@ export async function restore(db, p, file, apply = false) {
   const { sha256, ...manifest } = file.manifest;
   const { parts } = file;
   if (
-    manifest.schemaVersion !== 3 ||
+    ![3, 4].includes(manifest.schemaVersion) ||
     manifest.profileId !== p ||
     manifest.eventCount !== parts.events.length ||
     sha256 !== (await digest({ manifest, parts }))
   )
     throw Error("Invalid manifest or account");
+  const sourceViews = manifest.schemaVersion === 3 ? v3Views : views;
   const keys = [
     "events",
     "outbox",
     "syncStates",
     "syncMeta",
     ...legacyTables,
-    ...views,
+    ...sourceViews,
   ].sort();
   if (canonical(keys) !== canonical(Object.keys(parts).sort()))
     throw Error("Invalid tables");
@@ -68,7 +69,7 @@ export async function restore(db, p, file, apply = false) {
     if (manifest.hashes[name] !== (await digest(parts[name])))
       throw Error("Invalid checksum");
   const state = replay(parts.events);
-  for (const table of views)
+  for (const table of sourceViews)
     if (canonical(state[table]) !== canonical(parts[table]))
       throw Error("Inconsistent backup");
   return db.transaction(apply ? "rw" : "r", db.tables, async () => {

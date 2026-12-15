@@ -1,10 +1,13 @@
 // Original illustrations for the first five lessons. No external assets.
+import {pictureSets} from "./picture-sets";
+import {Board} from "./picture-board";
 export const descriptions = [
   "Hai người đeo thẻ tên cúi chào nhau ở sảnh trường.",
   "Hai bạn đang xem sổ tay và bút trên bàn.",
   "Một người hỏi giá áo tại quầy hàng tầng hai.",
   "Một bạn hỏi giờ tại quầy thư viện có đồng hồ và giá sách.",
   "Hai người mang hành lý chờ tàu đi Kyoto.",
+  ...pictureSets.map(s=>s[1]),
 ];
 function Person({ right, color, bow }) {
   return (
@@ -56,6 +59,7 @@ function Person({ right, color, bow }) {
   );
 }
 export function Scene({ lesson: n }) {
+  if(n>5)return <Board index={n-6} Person={Person}/>;
   return (
     <svg
       role="img"

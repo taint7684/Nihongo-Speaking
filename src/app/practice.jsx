@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { Action, Stepper, Modes, Listen, MicButton, Hint, speak } from "./kit";
 import { videoId } from "../lib/youtube";
+import { VideoClip } from "./video-clip";
 
 const questions = [
   [
@@ -492,25 +493,35 @@ export function FreeTalk() {
     </>
   );
 }
+import clips from "../data/speaking-audio.json";
 export function Shadowing({ lesson, account }) {
+  return <ShadowSession key={lesson} lesson={lesson} account={account} />;
+}
+function ShadowSession({ lesson, account }) {
   const data = lot[lesson - 1];
-  const tracks = data.dialogues.D1.flatMap((t, j) =>
-    t.ja
-      .split("。")
-      .filter(Boolean)
-      .map((line, k) => ({
-        line: line + "。",
-        kana: t.kana.split("。")[k],
-        src:
-          "/audio/REF-L" +
-          String(lesson).padStart(2, "0") +
-          "-0" +
-          (j + 1) +
-          "-0" +
-          (k + 1) +
-          ".mp3",
-      })),
-  );
+  const tracks = data.shadowing
+    ? [...data.dialogues.D1, ...data.shadowing].map((t) => ({
+        line: t.ja,
+        kana: t.kana,
+        src: clips[t.ja],
+      }))
+    : data.dialogues.D1.flatMap((t, j) =>
+        t.ja
+          .split("。")
+          .filter(Boolean)
+          .map((line, k) => ({
+            line: line + "。",
+            kana: t.kana.split("。")[k],
+            src:
+              "/audio/REF-L" +
+              String(lesson).padStart(2, "0") +
+              "-0" +
+              (j + 1) +
+              "-0" +
+              (k + 1) +
+              ".mp3",
+          })),
+      );
   const [step, next] = useState(0),
     [i, pick] = useState(0),
     [rate, speed] = useState(1),
@@ -581,7 +592,7 @@ export function Shadowing({ lesson, account }) {
                   />
                 </div>
                 <div className="row">
-                  {[0.75, 1, 1.25].map((r) => (
+                  {[0.5, 0.75, 1, 1.25].map((r) => (
                     <button
                       key={r}
                       aria-pressed={r === rate}
@@ -630,11 +641,7 @@ export function Shadowing({ lesson, account }) {
                 </small>
               </>
             ) : video ? (
-              <iframe
-                title="Video YouTube"
-                allowFullScreen
-                src={"https://www.youtube-nocookie.com/embed/" + video}
-              />
+              <VideoClip key={video} id={video} account={account} />
             ) : (
               <div className="notice">Chưa nhận ra liên kết YouTube.</div>
             )}
@@ -725,8 +732,10 @@ export function Shadowing({ lesson, account }) {
                 onClick={() => listen(j)}
               >
                 <span lang="ja">
-                  {t.line}
-                  {ruby && <small> {t.kana}</small>}
+                  {step >= 2 ? "Đoạn " + (j + 1) : t.line}
+                  {step < 2 && ruby && t.kana !== t.line && (
+                    <small> {t.kana}</small>
+                  )}
                 </span>
               </button>
             ))

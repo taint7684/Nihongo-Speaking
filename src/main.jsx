@@ -1,4 +1,5 @@
 import React from "react";
+import { legacyStudy } from "./lib/features";
 import { createRoot } from "react-dom/client";
 import PreviousApp from "./App.jsx";
 import Prototype from "./app/prototype";
@@ -34,7 +35,7 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <ErrorBoundary fallback={<ErrorPage />}>
-      {location.pathname === "/mic-test" || location.search === "?legacy" ? (
+      {location.pathname === "/mic-test" || (legacyStudy && location.search === "?legacy") ? (
         <PreviousApp />
       ) : (
         <Prototype />

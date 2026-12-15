@@ -42,3 +42,12 @@ Mã trước P2 lưu thẻ, bài và phiên trong Dexie, dùng magic link và up
 4. Các màn P1 vẫn minh họa. Chỉ xác nhận bước tự luyện và thao tác tùy chọn tạo tiến độ hoặc cấu hình thật trên các màn đó. Lõi hỗ trợ FSRS và các loại sự kiện cho phase sau. Không triển khai bài tập P3. Không commit, push hoặc deploy.
 
 Dừng chờ duyệt để sang P3.
+
+## FINAL v3 · 14/12/2026
+
+1. src/lib/events.js, store.js, backup.js thêm Dexie v4, bảng myInfo và lessonGate, sự kiện theo mục 5. Nhận JSON v3, xuất v4 và tách ZIP như trước. Studio lưu bản ghi cùng sự kiện trong một giao dịch, dùng lại phép đo onset, dừng chờ mic sau 12 giây. Không chạy SQL từ xa.
+2. Đạt unit FSRS và replay, nâng cấp v2/v3 và nhập lại hai lần. CHỜ chủ dự án đối chiếu mã hai thiết bị.
+3. Laptop · lint 0 lỗi 75 cảnh báo, tsc qua, Vitest 51 qua, build qua, Playwright 63 qua 1 bỏ qua, validate:content qua 5 bài, test:backup qua. test:rls qua trên PGlite mô phỏng. Ma trận npm build và node scripts/phase-matrix.mjs p2 settings phát hiện một lỗi tương phản, đã bỏ chuyển màu nút đăng nhập và đo lại 0 lỗi. Đã xem audit/v3/p2-sheet.png. Kiểm lại lưu âm khi chạy hồi quy P3 sau khi dùng chung phép đo.
+4. Chủ dự án xuất JSON và ZIP trước khi đổi phiên bản. Dùng cùng bản mới trên hai máy, đăng nhập cùng Gmail, nhấn Đồng bộ ngay, đợi 0 chờ gửi rồi so Mã kiểm tra dữ liệu.
+5. CHƯA xác nhận thiết bị thật. Mã của v3 có thể khác v4 do bổ sung hai bảng. Không nhập v4 bằng ứng dụng cũ. Giới hạn ZIP hiện tại 128 MiB.
+6. Tiếp tục P3.

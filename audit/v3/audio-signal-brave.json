@@ -1,0 +1,23 @@
+{
+  "engine": "brave",
+  "version": "159.0.8154.59",
+  "report": [
+    {
+      "url": "/audio/speaking/b587db2f4e98369a.mp3",
+      "peak": 0.40918585658073425,
+      "ended": true
+    },
+    {
+      "url": "/audio/speaking/5c1dea1748aa9510.mp3",
+      "peak": 0.3100051283836365,
+      "ended": true
+    },
+    {
+      "url": "/audio/speaking/bd2dcffba7d58c5d.mp3",
+      "peak": 0.31762635707855225,
+      "ended": true
+    }
+  ],
+  "probe": 1.008,
+  "roleplay": "390x844 simulated touch, tier 3 self-confirmation"
+}

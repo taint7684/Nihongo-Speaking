@@ -13,3 +13,11 @@ Bộ kiểm chung P3–P8 trên Windows gồm npm test (38 đạt), npx playwrig
 Chưa đo tỷ lệ thời gian nói hoặc chạy đủ 30 phút thật. 900 câu cũ ngoài Lô 1 chưa chuẩn hóa nhóm A/B/C. Chưa khóa chính thức. Sau hai lượt duyệt mới tạo biên bản config/lot-1.approval.json với sha256 và hai mục teacher, owner có decision approved, date YYYY-MM-DD, evidence. Chạy node scripts/lock-sha.js một lần cho đúng phiên bản.
 
 Xem [mục 16](../docs/MUC-16.md) và [các vấn đề cần xác nhận](QUESTIONS.md). Chủ dự án đã xác nhận Google local và chạy SQL. Chưa kiểm HTTPS production, Brave, Edge, Safari, thiết bị vật lý hoặc đồng bộ hai máy. Chờ duyệt P4.
+
+## FINAL v3 · 14/12/2026
+1. Bổ sung partners-01, cầu nối, biến cố, 404 MP3 tổng cộng. Phiếu Can-do trong bài, xác nhận theo bản ghi phản xạ, kiểm tra mốc 7 ngày tại src/lib/lesson-gate.js.
+2. scripts/test-speaking-build.mjs chạy build thật chặn AI, tự xác nhận 8 lượt tầng 3 sau nhập sai. Validator qua ở Lô 1. D3 từ bài 20.
+3. lint 75 cảnh báo, 0 lỗi. tsc, build, validate:content, test:backup qua. 56 Vitest, 63 Playwright qua (chế độ tương thích). Đã xem audit/v3/p4-sheet.png, axe không serious/critical.
+4. CHỜ chủ dự án thử điện thoại, nói tầng 3, từ chối mic, nghe lại và xác nhận từng ý.
+5. Chưa xác nhận loa thật, chưa gắn tự động từng lượt nhập vai với từng ý. Chưa nghiệm thu nhiệm vụ tích hợp 10 bài.
+6. Tiếp tục phần độc lập P5.

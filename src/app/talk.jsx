@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { getSupabaseClient, syncConfigured } from "../data/supabaseClient";
 import { prepareSpeech } from "../lib/speech-pcm";
-import { measureClip, moraRate } from "../lib/voice";
+import { moraRate } from "../lib/voice";
 import { parseFeedback } from "../lib/course";
 import { Studio, lot, HintText } from "./studio";
 import { Action, Listen, Modes } from "./kit";
@@ -16,7 +16,7 @@ export function Speaking({ lesson, account, free = false }) {
     [mode, choose] = useState(0);
   const task = tasks[i % tasks.length];
   const prompt = (free && turns.at(-1)?.reply?.slice(0, 300)) || task.prompt;
-  if (!free && i === 5)
+  if (!free && i === tasks.length)
     return (
       <section className="box">
         <h2>Đã đi qua 5 câu</h2>
@@ -31,7 +31,7 @@ export function Speaking({ lesson, account, free = false }) {
             set(0);
           }}
         >
-          Luyện lại 5 câu
+          Luyện lại {tasks.length} câu
         </Action>
       </section>
     );
@@ -39,7 +39,7 @@ export function Speaking({ lesson, account, free = false }) {
     <div className="study">
       {!free && (
         <label>
-          Câu {i + 1}/5 <progress max={5} value={i + 1} />
+          Câu {i + 1}/{tasks.length} <progress max={tasks.length} value={i + 1} />
         </label>
       )}
       <Modes
@@ -173,7 +173,7 @@ function Attempt({
         method: "POST",
         body,
         headers: {
-          "Content-Type": audio ? "audio/wav" : "application/json",
+          "Content-Type": audio ? "application/octet-stream" : "application/json",
           Authorization: "Bearer " + data.session.access_token,
         },
         signal: abort.signal,
@@ -198,7 +198,11 @@ function Attempt({
           ? "403 · Chỉ dành cho chủ dự án."
           : e.message === "429"
             ? "Đã chạm hạn mức."
-            : "Dịch vụ chưa phản hồi hợp lệ.") +
+            : e.name==="AbortError" || e.name==="TimeoutError"
+              ? "Đã hết thời gian chờ."
+              : e.message==="400" && audio
+                ? "Máy chủ chưa đọc được định dạng bản ghi."
+                : "Dịch vụ chưa phản hồi hợp lệ.") +
           " Bản ghi và bản chép vẫn còn. Dùng Whisper trên máy hoặc tự đối chiếu.",
       );
     } finally {
@@ -209,7 +213,7 @@ function Attempt({
   return (
     <div className="split">
       <section className="box">
-        <small>{task.id} · Mẫu soạn sẵn đang chờ duyệt</small>
+        <small>Mẫu soạn sẵn · Chưa duyệt bản xứ</small>
         {ai === 1 && <p>AI chỉ góp ý theo bản chép, không đánh giá phát âm.</p>}
         <h2 className="jp" lang="ja">
           {prompt}
@@ -258,13 +262,13 @@ function Attempt({
           account={account}
           line={shown ? task.easy : null}
           onText={attachText}
-          onClip={(blob, duration) => {
+          onClip={(blob, duration, measured) => {
             controller.current?.abort();
             result(null);
             newest.current = blob;
             linkText(false);
             updateRecordings((rows) => [...rows.slice(-1), { blob, duration }]);
-            measureClip(blob).then((metrics) =>
+            measured.then((metrics) =>
               updateRecordings((rows) =>
                 rows.map((r) => (r.blob === blob ? { ...r, metrics } : r)),
               ),

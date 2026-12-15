@@ -25,3 +25,13 @@
 @media(max-width:1023px){.probe-grid{grid-template-columns:1fr}.probe section{padding:18px}.probe div[lang]{margin:12px 0}.probe header span{text-align:right}.probe a{flex:none}}
 
 .probe textarea::placeholder{color:#636960}
+.dark body:has(.probe){background:#10201e;color-scheme:dark}
+.dark .probe{color:#f3f6ee}
+.dark .probe :is(p,h2){color:#c4d6cd}
+.dark .probe :is(a,summary){color:#91e4c3}
+.dark .probe :is(section,header){background:#192e29;border-color:#425d55}
+.dark .probe :is(button:not(.probe-mic),textarea,select){color:#effaf5;background:#213d36;border-color:#77968b}
+.dark .probe button:not(.probe-mic):hover:enabled,.dark .probe aside{color:#c1f5e3;background:#265345}
+.dark .probe textarea::placeholder{color:#b0c6bc}
+.dark .probe .probe-mic{box-shadow:0 0 0 6px #31574d}
+.dark .probe :focus-visible{outline-color:#f4d28a}

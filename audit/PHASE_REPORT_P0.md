@@ -54,3 +54,12 @@ Kiểm chiều rộng 360, 390, 768, 1024, 1280, 1366, 1440 và 720 CSS px. Chư
 3. Xem [câu hỏi mở](QUESTIONS.md), đặc biệt quyết định kiến trúc trước P1. Chưa commit, push hoặc deploy.
 
 Dừng chờ duyệt để sang P1.
+
+## FINAL v3 · 14/12/2026
+
+1. scripts/audit-content.mjs, audit/GAP_ANALYSIS.md và ADR-008. Sửa src/lib/sample-audio.js, kit.jsx, studio.jsx, account.jsx. Thêm 74 MP3 VOICEVOX:四国めたん và scripts/speaking-audio.py. Bổ sung nền tối /mic-test.
+2. Đạt kiểm tra trang thử trên Chromium với mic mô phỏng, nguồn có bảng và đánh dấu phần chưa xác minh trong docs/SOURCES.md. CHỜ chủ dự án kiểm phần cứng. Vite còn khác stack mục 4.
+3. Laptop · lint 0 lỗi 75 cảnh báo. TSC lỗi tuple ở p0-matrix rồi exit 0 sau khi khai báo as const. Vitest 50 qua. Build qua. Playwright 61 qua, 1 bỏ qua do ma trận chạy một lần trong dự án Chromium. validate:content qua phạm vi 5 bài, test:backup qua. Đã xem audit/v3/p0-sheet.png của 390×844, 768×1024 và 1366×768 cả hai nền. Chưa thử loa vật lý.
+4. Chủ dự án mở /mic-test qua HTTPS, ghi một câu, nghe lại, bấm Chép bằng Whisper hai lần. Ghi giọng ja-JP, thời gian tải, thời gian suy luận và trình duyệt. Thử nghe đề và hai mẫu /speaking khi có bản mới.
+5. CHƯA xác nhận Brave, Edge, iOS, thiết bị thật, dịch vụ thật hoặc đồng bộ hai máy. MP3 chỉ phủ câu có trong chỉ mục. Xem QUESTIONS.md.
+6. Tiếp tục phần độc lập theo chỉ thị làm liên tục.

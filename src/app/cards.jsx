@@ -4,13 +4,15 @@ import { Studio, historyOf, lot, HintText } from "./studio";
 import { milestones } from "../lib/course";
 import { ordinal } from "../lib/lot";
 import { threshold } from "../lib/events";
+import { legacyStudy } from "../lib/features";
+import { stopSample } from "../lib/sample-audio";
 const files = import.meta.glob("../../data/sentences/L*.json", {
   eager: true,
   import: "default",
 });
 const cards = [
   ...lot.flatMap((l) => l.reflex),
-  ...Object.values(files)
+  ...(legacyStudy ? Object.values(files) : [])
     .flat()
     .filter((c) => c.lesson > lot.length)
     .sort((a, b) => a.id.localeCompare(b.id))
@@ -22,7 +24,7 @@ const cards = [
       intent: "Bản nháp · Nói theo tình huống",
     })),
 ];
-const words = lot.flatMap((l) => l.vocab);
+const words = lot.flatMap((l) => l.vocab ?? []);
 const byId = new Map(cards.map((c) => [c.id, c]));
 function shuffle(list, seed) {
   const copy = [...list];
@@ -40,9 +42,22 @@ function Check({ state, account, close }) {
   const id = ids[results.length],
     card = byId.get(id),
     [at, start] = useState(Date.now);
+  const timing = useRef(null);
   if (!card) return <button onClick={() => close(false)}>Quay lại thẻ</button>;
   async function answer(ok) {
-    const next = [...results, { id, ok, ms: Date.now() - at }],
+    const ms = Date.now() - at;
+    const sample = timing.current?.id === id ? timing.current : null;
+    const latencyMs = sample ? ((await sample.measured)?.onsetMs ?? ms) : ms;
+    const next = [
+        ...results,
+        {
+          id,
+          ok: ok && latencyMs <= threshold(card.lesson),
+          ms,
+          latencyMs,
+          selfConfirmed: ok,
+        },
+      ],
       end = next.length === kind;
     const saved = await account.save(end ? "reflex_check" : "review_progress", {
       kind,
@@ -86,6 +101,9 @@ function Check({ state, account, close }) {
             account={account}
             lesson={card.lesson}
             task="check"
+            onClip={(_blob, _duration, measured) => {
+              timing.current = { id, measured };
+            }}
           />
           {show ? (
             <>
@@ -103,6 +121,28 @@ function Check({ state, account, close }) {
       <button onClick={() => close(false)}>Dừng và lưu</button>
     </section>
   );
+}
+function Burst({batch,close}){
+  const [start]=useState(Date.now),[elapsed,tick]=useState(0);
+  const current=Math.floor(elapsed/10000);
+  const card=current<6?batch[current]:undefined;
+  const [times,save]=useState({});
+  useEffect(()=>{
+    if(!card)return;
+    const timer=setInterval(()=>tick(Date.now()-start),100);
+    speak(card.cue);
+    return ()=>{clearInterval(timer);stopSample()};
+  },[start,card]);
+  return <section className="box">
+    <h2>Phản xạ chớp</h2>
+    {card?<><p>{current+1}/6 · {Math.ceil((60000-elapsed)/1000)} giây còn lại</p>
+    <p lang="ja" className="jp">{card.cue}</p>
+    <button disabled={current in times} onClick={()=>save({...times,[current]:Date.now()-start-current*10000})}>Bấm khi bắt đầu đáp</button>
+    {elapsed%10000>=7000&&<p lang="ja">{card.ja}</p>}</>:<>
+    <p>Xong 60 giây. Thời gian ước tính từ lúc hiện câu đến lúc bạn bấm.</p>
+    {batch.slice(0,6).map((c,j)=><p key={c.id}>{c.ja} · {j in times?times[j]+" ms":"Chưa đo"} · mục tiêu {Math.round(threshold(c.lesson))} ms</p>)}</>}
+    <button onClick={close}>Về thẻ</button>
+  </section>
 }
 function Flash({ card, account, grade, known, auto }) {
   const [step, set] = useState(0),
@@ -124,7 +164,7 @@ function Flash({ card, account, grade, known, auto }) {
       return () => {
         clearTimeout(t);
         clearTimeout(second);
-        window.speechSynthesis?.cancel();
+        stopSample();
       };
     }
   }, [auto, card]);
@@ -150,19 +190,20 @@ function Flash({ card, account, grade, known, auto }) {
         </button>
       </div>
       <div className="row grades">
-        {[false, true].map((k) => (
+        {(legacyStudy?[false,true]:[false,"slow",true]).map((k) => (
           <button
             key={String(k)}
             aria-pressed={known === k}
             onClick={() =>
               grade(
-                k,
+                k===true,
                 ref.current.ms ?? Date.now() - ref.current.at,
                 !!ref.current.help,
+                k==="slow",
               )
             }
           >
-            {k ? "Đã biết" : "Chưa biết"}
+            {legacyStudy?(k?"Đã biết":"Chưa biết"):k==="slow"?"Còn chậm":k?"Bật ra":"Chưa nhớ"}
           </button>
         ))}
       </div>
@@ -184,7 +225,7 @@ function Flash({ card, account, grade, known, auto }) {
             "Đáp nhanh",
             "Thay một cụm",
             "Nói về bạn",
-            "Tự đánh giá bằng hai nút trên",
+            "Tự đánh giá bằng các nút trên",
           ][step]
         }
       </p>
@@ -230,6 +271,7 @@ export function Reflex({ lesson, account, session }) {
     [filter, group] = useState(""),
     [tab, view] = useState(0),
     [testing, test] = useState(false),
+    [burst,runBurst]=useState(false),
     [seed, random] = useState(7);
   useEffect(() => {
     try {
@@ -242,14 +284,27 @@ export function Reflex({ lesson, account, session }) {
     }
   }, [part, account.profile, lesson]);
   const log = historyOf(account)
+    .filter((e) => legacyStudy || e.payload.courseVersion === 3)
     .filter((x) =>
       ["reflex_attempt", "reflex_check", "review_progress"].includes(x.type),
     )
     .map((x) => x.payload);
   const state = milestones(log),
-    { known, checked, kind, notify } = state;
+    { known, checked, kind } = state;
+  const [shown,mark]=useState("");
+  const notified=useRef("");
+  const notify=state.notify||(!legacyStudy && shown===state.noticeId);
+  useEffect(()=>{
+    if(legacyStudy||!state.notify||notified.current===state.noticeId)return;
+    notified.current=state.noticeId;
+    mark(state.noticeId);
+    account.save("review_progress",{notified:state.noticeId});
+  },[account,state.notify,state.noticeId]);
   const due = cards.filter(
-    (c) => Date.parse(account.info.study?.sentences[c.id]?.due) <= Date.now(),
+    (c) =>
+      Date.parse(
+        account.info.study?.sentences[(legacyStudy ? "" : "v3:") + c.id]?.due,
+      ) <= Date.now(),
   );
   const batch = cards.slice(part * 10, part * 10 + 10);
   const deck =
@@ -271,6 +326,7 @@ export function Reflex({ lesson, account, session }) {
     if (notify) notice.current?.scrollIntoView({ block: "nearest" });
   }, [notify, kind]);
   function begin() {
+    mark("");
     if (!state.results.length)
       account.save("review_progress", {
         kind,
@@ -279,6 +335,7 @@ export function Reflex({ lesson, account, session }) {
       });
     test(true);
   }
+  if(burst)return <Burst batch={batch} close={()=>runBurst(false)}/>;
   if (testing && kind)
     return <Check account={account} state={state} close={() => test(false)} />;
   return (
@@ -286,12 +343,13 @@ export function Reflex({ lesson, account, session }) {
       <Modes
         items={[
           "Thẻ",
-          "Đã biết (" + known.size + ")",
+          (legacyStudy?"Đã biết":"Đã bật ra")+" (" + known.size + ")",
           "Đã kiểm (" + checked.size + ")",
         ]}
         index={tab}
         change={view}
       />
+      {!legacyStudy&&<button onClick={()=>runBurst(true)}>Phản xạ chớp · 60 giây</button>}
       {kind > 0 && (
         <aside
           ref={notice}
@@ -301,14 +359,14 @@ export function Reflex({ lesson, account, session }) {
           {notify
             ? kind === 50
               ? "Bạn đã tích lũy 50 câu. Ôn 5 vòng, mỗi vòng 10 câu."
-              : "Đã biết thêm 10 câu. Kiểm tra ngay nhé!"
+              : legacyStudy?"Đã biết thêm 10 câu. Kiểm tra ngay nhé!":"Bạn đã bật ra 10 câu rồi. Kiểm tra nhanh nhé?"
             : ""}
           <Action onClick={begin}>
             {state.results.length ? "Tiếp tục" : "Kiểm tra ngay"} · {kind} câu
           </Action>
           {notify && (
             <button
-              onClick={() => account.save("review_progress", { later: kind })}
+              onClick={() => {mark("");account.save("review_progress", { later: kind })}}
             >
               Để sau
             </button>
@@ -370,11 +428,14 @@ export function Reflex({ lesson, account, session }) {
                   pick(0);
                 }}
               >
-                {Array.from({ length: 100 }, (_, j) => (
-                  <option key={j} value={j}>
-                    Phần {j + 1} · {j * 10 + 1}–{j * 10 + 10}
-                  </option>
-                ))}
+                {Array.from(
+                  { length: Math.ceil(cards.length / 10) },
+                  (_, j) => (
+                    <option key={j} value={j}>
+                      Phần {j + 1} · {j * 10 + 1}–{j * 10 + 10}
+                    </option>
+                  ),
+                )}
               </select>
             )}
             {mode === 3 && (
@@ -388,7 +449,7 @@ export function Reflex({ lesson, account, session }) {
               />
             )}
             <span>
-              Đã biết {deck.filter((c) => known.has(c.id)).length}/{deck.length}
+              {legacyStudy?"Đã biết":"Đã bật ra"} {deck.filter((c) => known.has(c.id)).length}/{deck.length}
             </span>
           </div>
           {card ? (
@@ -399,7 +460,7 @@ export function Reflex({ lesson, account, session }) {
                 card={card}
                 auto={mode === 5 && !notify}
                 known={known.has(card.id)}
-                grade={(k, ms, help) => {
+                grade={(k, ms, help, slow) => {
                   if (k !== null)
                     account.save("reflex_attempt", {
                       lesson: card.lesson,
@@ -408,7 +469,8 @@ export function Reflex({ lesson, account, session }) {
                       known: k,
                       latencyMs: Math.max(0, ms),
                       fluent: k,
-                      forgot: !k,
+                      forgot: !k&&!slow,
+                      ...(slow?{selfSlow:true}:{}),
                       lifeline: help,
                     });
                   if (mode !== 4 || (session && !due.length))

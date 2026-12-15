@@ -20,6 +20,7 @@ export default defineConfig({
     },
   ],
   webServer: {
+    env: { VITE_LEGACY_STUDY: "true" },
     command: "npm run dev -- --mode e2e",
     url: "http://localhost:5173",
     reuseExistingServer: !process.env.CI,

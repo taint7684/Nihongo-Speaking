@@ -1,6 +1,19 @@
 # Nihongo Speaking
 
-## Bản thử hiện hành · 13/12/2026
+## Bản thử FINAL v3 · 15/12/2026
+
+Mở PowerShell trong thư mục dự án với Node 22. Nếu máy đã có thư viện, bỏ qua dòng cài mới.
+
+```powershell
+if (-not (Test-Path -LiteralPath '.\node_modules')) { npm.cmd ci }
+npm.cmd run dev -- --host localhost --port 3000 --strictPort
+```
+
+Mở [Hôm nay](http://localhost:3000/today). Có thể học khi AI tắt. Bài 1–50 vẫn là bản chờ duyệt. Tải dự phòng JSON và ZIP ở địa chỉ đang dùng trước khi đổi máy hoặc tên miền. [Kiểm thiết bị, câu mẫu và gói duyệt](audit/OWNER_CHECKS.md) · [Nghiệm thu](audit/FINAL_CONFORMANCE.md).
+
+Các ghi chú từ 13/12 trở về trước mô tả bản cũ. V3 đã ẩn trang Ngữ pháp, Từ vựng, Đọc và luyện thi. Nội dung hoạt động nằm trong content/v3. Với `validate:content`, đọc cả kết quả kho cũ và kết quả v3. Chạy `node scripts/audit-v3.mjs` để kiểm kê bản đang dùng.
+
+## Lịch sử bản thử · 13/12/2026
 
 Dùng Node 22, chạy `npm.cmd ci` khi cài mới rồi `npm.cmd run dev -- --host localhost --port 3000 --strictPort`. Mở [Hôm nay](http://localhost:3000/today), [Tiến bộ và JLPT](http://localhost:3000/progress) hoặc [Cài đặt](http://localhost:3000/settings). Khách học được khi AI tắt. Nếu đã có dữ liệu ở địa chỉ khác, sao lưu ở đúng địa chỉ trước.
 

@@ -12,6 +12,33 @@ const key = z
   .refine((x) => !["__proto__", "constructor", "prototype"].includes(x));
 const json = z.json();
 const schemas = {
+  my_info_changed: {
+    fields: z.strictObject({
+      name: z.string().max(80).optional(),
+      country: z.string().max(80).optional(),
+      hometown: z.string().max(80).optional(),
+      age: z.number().int().min(0).max(130).nullable().optional(),
+      job: z.string().max(80).optional(),
+      company: z.string().max(80).optional(),
+      hobbies: z.array(z.string().max(80)).max(12).optional(),
+    }),
+  },
+  can_do_confirmed: {
+    lessonId: lesson,
+    canDoId: key,
+    selfConfirmed: z.boolean(),
+    recordingId: z.uuid().optional(),
+    actor: z.literal("self").optional(),
+  },
+  skill_gym_attempt: {
+    kind: z.enum([
+      "aizuchi",
+      "numbers",
+      "register",
+      "circumlocution",
+      "substitution",
+    ]),
+  },
   lesson_step_done: { lesson, step: z.number().int().min(1).max(5) },
   reflex_attempt: {
     sentenceId: key,
@@ -57,6 +84,7 @@ const schemas = {
       "workplace",
       "fluency",
       "intelligibility",
+      "naturalness",
     ]),
   },
   roleplay_attempt: {
@@ -131,7 +159,7 @@ export function validate(event) {
     const { key: k, value: v } = out.payload;
     const valid = {
       theme: ["dark", "light"].includes(v),
-      dailyMinutes: [5, 10, 30, 60].includes(v),
+      dailyMinutes: [0, 5, 10, 30, 60].includes(v),
       currentLesson: lesson.safeParse(v).success,
       furigana: typeof v === "boolean",
       voice: typeof v === "string",
@@ -147,10 +175,11 @@ export function threshold(n) {
     ? firstMs + ((lesson25Ms - firstMs) * (n - 1)) / 24
     : lesson25Ms + ((lastMs - lesson25Ms) * (n - 25)) / 25;
 }
-export function grade({ lesson: n, latencyMs: ms, fluent, lifeline, forgot }) {
+export function grade({ lesson: n, latencyMs: ms, fluent, lifeline, forgot, selfSlow }) {
   const t = threshold(n);
   uint.parse(ms);
   if (lifeline || forgot || ms > 1.5 * t) return Rating.Again;
+  if (selfSlow) return Rating.Hard;
   if (ms <= t * 0.5 && fluent) return Rating.Easy;
   return ms <= t ? Rating.Good : Rating.Hard;
 }
@@ -185,7 +214,7 @@ export async function digest(value) {
     b.toString(16).padStart(2, "0"),
   ).join("");
 }
-export const views = [
+export const v3Views = [
   "preferences",
   "sentences",
   "vocabulary",
@@ -195,6 +224,7 @@ export const views = [
   "youtubeClips",
   "lessonProgress",
 ];
+export const views = [...v3Views, "myInfo", "lessonGate"];
 export function replay(input) {
   const state = Object.fromEntries(views.map((k) => [k, {}]));
   state.legacy = { cards: {}, sessions: {}, lessons: {}, workflows: {} };
@@ -212,6 +242,16 @@ export function replay(input) {
     seen.set(e.id, canonical(e));
     const p = e.payload;
     switch (e.type) {
+      case "my_info_changed":
+        Object.assign(state.myInfo, p.fields);
+        break;
+      case "can_do_confirmed":
+        state.lessonGate[p.lessonId + ":" + p.canDoId] = {
+          selfConfirmed: p.selfConfirmed,
+          recordingId: p.recordingId ?? null,
+          ts: e.ts,
+        };
+        break;
       case "lesson_step_done": {
         const steps = (state.lessonProgress[p.lesson] ??= []);
         if (!steps.includes(p.step)) steps.push(p.step);
@@ -225,7 +265,7 @@ export function replay(input) {
       case "reflex_attempt": {
         const cardKey =
           e.type === "reflex_attempt"
-            ? p.sentenceId
+            ? (p.courseVersion === 3 ? "v3:" : "") + p.sentenceId
             : e.type === "conjugation_drill"
               ? "form:" + p.form + p.group
               : "word:" + p.wordId;

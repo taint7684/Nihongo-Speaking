@@ -13,3 +13,9 @@ Bộ kiểm chung P3–P8 trên Windows gồm npm test (38 đạt), npx playwrig
 Chờ nói thật trên điện thoại. Tự xác nhận không đo được phát âm. Chưa có dữ liệu đã duyệt cho 50 bài, validator hiện xét biến cố đầu tiên cho tầng 3.
 
 Xem [mục 16](../docs/MUC-16.md) và [các vấn đề cần xác nhận](QUESTIONS.md). Chủ dự án đã xác nhận Google local và chạy SQL. Chưa kiểm HTTPS production, Brave, Edge, Safari, thiết bị vật lý hoặc đồng bộ hai máy. Chờ duyệt P6.
+
+## Rà soát FINAL v3 · 14/12/2026
+Đã kiểm bản build 25 đề × 2 chế độ, AI-off, khách 403 giữ chữ. CHỜ Groq/Gemini thật và ngân sách ở Supabase.
+Đổi truyền WAV sang octet-stream, vẫn nhận audio/wav. Kiểm byte và bản chép trống bằng mock. Không kết luận nguyên nhân trên Vercel.
+60 Vitest, 63 Playwright tương thích. Lint 75 cảnh báo. tsc/build/backup/validator qua. Đã xem audit/v3/p6-review.png.
+Thử ghi câu ngắn, chép Groq, nhận góp ý, tắt AI, thử mất mạng. Chưa xác nhận thiết bị, 429 và timeout thật. Chuyển P7.

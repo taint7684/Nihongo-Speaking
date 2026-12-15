@@ -28,13 +28,13 @@ try {
     assert.equal(buf.readUInt32BE(16), size);
     assert.equal(buf.readUInt32BE(20), size);
   }
-  const folder = "audit/release";
+  const folder = "audit/v3/release";
   mkdirSync(folder, { recursive: true });
   for (const theme of ["light", "dark"]) {
     await page.evaluate((t) => localStorage.setItem("nihongo.theme", t), theme);
-    for (const route of ["progress", "pictures", "reading", "dialogue"]) {
+    for (const route of ["progress", "pictures", "reading", "dialogue","skills","stage","today"]) {
       await page.goto("/" + route);
-      await page.locator("main .box").first().waitFor();
+      await page.locator(route==="reading"?"main .station":route==="today"?"main .hero":"main .box").first().waitFor();
       await page.addScriptTag({ path: "node_modules/axe-core/axe.min.js" });
       for (const [width, height] of [
         [360, 800],
@@ -73,7 +73,7 @@ try {
   await page.locator("main").waitFor({ timeout: 10000 });
   assert.deepEqual(errors, []);
   console.log(
-    "24 screenshots, axe, /settings online + offline and PNG icons OK",
+    "42 screenshots, axe, /settings online + offline and PNG icons OK",
   );
 } finally {
   await browser.close();

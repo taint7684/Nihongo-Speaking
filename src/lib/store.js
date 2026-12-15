@@ -2,6 +2,7 @@ import Dexie from "dexie";
 import {
   guest,
   views,
+  v3Views,
   validate,
   makeEvent,
   canonical,
@@ -23,7 +24,7 @@ export function openStore(name = "nihongo-speaking") {
       syncStates: "profileId",
       recordings: "[profileId+id], profileId",
       ...Object.fromEntries(
-        views.map((k) => [k, "[profileId+key], profileId"]),
+        v3Views.map((k) => [k, "[profileId+key], profileId"]),
       ),
     })
     .upgrade(async (tx) => {
@@ -57,6 +58,10 @@ export function openStore(name = "nihongo-speaking") {
             .bulkAdd(rows.map(({ profileId, id }) => ({ profileId, id })));
       }
     });
+  db.version(4).stores({
+    myInfo: "[profileId+key], profileId",
+    lessonGate: "[profileId+key], profileId",
+  });
   return db;
 }
 export const studyDb = openStore();
@@ -120,6 +125,20 @@ async function writeViews(db, profileId, state) {
 export async function append(db, p, type, payload) {
   const event = makeEvent(p, await deviceId(db), type, payload);
   await db.transaction("rw", db.tables, () => insertEvents(db, p, [event]));
+  return event;
+}
+export async function saveRecording(db, p, blob, payload) {
+  if (!blob.size || !blob.type.startsWith("audio/"))
+    throw Error("Invalid recording");
+  const id = crypto.randomUUID();
+  const event = makeEvent(p, await deviceId(db), "speaking_attempt", {
+    ...payload,
+    recordingId: id,
+  });
+  await db.transaction("rw", db.tables, async () => {
+    await db.recordings.add({ profileId: p, id, blob });
+    await insertEvents(db, p, [event]);
+  });
   return event;
 }
 export function mergeGuest(db, p, preview = false) {

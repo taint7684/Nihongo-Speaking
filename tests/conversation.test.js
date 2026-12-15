@@ -1,6 +1,7 @@
 // @vitest-environment node
 import { expect, test, afterEach, vi } from "vitest";
 import handler from "../api/conversation.js";
+import {encodeSpeech} from "../src/lib/speech-pcm.js";
 const { getUser, rpc } = vi.hoisted(() => ({ getUser: vi.fn(), rpc: vi.fn() }));
 vi.mock("@supabase/supabase-js", () => ({
   createClient: () => ({ auth: { getUser }, rpc }),
@@ -61,6 +62,20 @@ test("nonowner, malformed sound, exhausted budget never reach providers", async 
   expect(rpc).not.toHaveBeenCalled();
   expect((await call({ quota: false })).code).toBe(429);
   expect(provider).not.toHaveBeenCalled();
+});
+test("WAV giữ nguyên byte qua đường truyền nhị phân và không nhận bản chép rỗng", async () => {
+  const body=Buffer.from(encodeSpeech(new Float32Array([0.7,-0.9,0.12])));
+  const mime="application/octet-stream";
+  const provider=vi.fn().mockResolvedValueOnce(Response.json({text:" はい "}))
+    .mockResolvedValueOnce(Response.json({text:"   "}));
+  vi.stubGlobal("fetch",provider);
+  expect((await call({body,mime})).body).toEqual({text:"はい"});
+  const file=provider.mock.calls[0][1].body.get("file");
+  expect(file.type).toBe("audio/wav");
+  expect(Buffer.from(await file.arrayBuffer())).toEqual(body);
+  expect((await call({body,mime})).code).toBe(503);
+  expect((await call({body:Buffer.from("bad"),mime})).code).toBe(400);
+  expect(provider).toHaveBeenCalledTimes(2);
 });
 test("a single completion carries both answers", async () => {
   const provider = vi

@@ -4,6 +4,7 @@ import {
   bands,
   questions,
   listenerSheet,
+  naturalReviews,
   evidence,
   gates,
 } from "../lib/evidence";
@@ -13,6 +14,8 @@ import { Listen, Action, Modes } from "./kit";
 import { milestones, master } from "../lib/course";
 import { Scene } from "./scene";
 import { Jlpt } from "./jlpt";
+import {CanDo} from "./can-do";
+import { legacyStudy } from "../lib/features";
 
 function Ratings() {
   return rubric.map((r, i) => (
@@ -40,6 +43,8 @@ function download(level, record) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 function Listener({ level, account, record }) {
+  const target=level==="N5"?25:50;
+  const clips=historyOf(account).filter(e=>e.type==="speaking_attempt" && e.payload.lesson===target && e.payload.recordingId);
   return (
     <div className="study">
       <p>
@@ -69,6 +74,10 @@ function Listener({ level, account, record }) {
               fd = new FormData(form);
             const answers = questions.map((_, i) => fd.get("q" + i).trim());
             const confirmed = fd.has("confirm");
+            if(fd.has("naturalConfirmed")&&!fd.get("recordingId")){
+              form.querySelector("output").textContent="Chọn bản ghi đã nghe trước khi xác nhận độ tự nhiên.";
+              return;
+            }
             if (confirmed && (answers[0] !== "Có" || Number(answers[1]) > 1)) {
               form.querySelector("output").textContent =
                 "Để xác nhận, người nghe cần hiểu ngay và chỉ hỏi lại tối đa một lần.";
@@ -77,6 +86,7 @@ function Listener({ level, account, record }) {
             if (
               await account.save("listener_review", {
                 actor: "listener",
+                ...(fd.get("recordingId")?{recordingId:fd.get("recordingId"),naturalConfirmed:fd.has("naturalConfirmed")}:{}),
                 level,
                 name: fd.get("name").trim(),
                 date: fd.get("date"),
@@ -100,6 +110,15 @@ function Listener({ level, account, record }) {
             <input required type="date" name="date" />
           </label>
           <Ratings />
+          {!legacyStudy&&<>
+            <label>Bản ghi bài {target} đã nghe
+              <select name="recordingId" defaultValue="">
+                <option value="">Chỉ đánh giá nghe hiểu</option>
+                {clips.map(({ts,payload:p})=><option key={p.recordingId} value={p.recordingId}>{new Date(ts).toLocaleString("vi-VN")} · {p.recordingId}</option>)}
+              </select>
+            </label>
+            <label><input type="checkbox" name="naturalConfirmed" disabled={!clips.length}/> Tôi là người Nhật hoặc giáo viên, đã nghe bản ghi đã chọn và xác nhận độ tự nhiên.</label>
+          </>}
           {questions.map((q, i) => (
             <label key={q}>
               {q}
@@ -140,6 +159,7 @@ function Listener({ level, account, record }) {
   );
 }
 function Dossier({ level, account }) {
+  const natural=naturalReviews(historyOf(account));
   const history = historyOf(account),
     records = evidence(history, level);
   const latest = history
@@ -147,80 +167,90 @@ function Dossier({ level, account }) {
     .at(-1);
   return (
     <section className="box">
-      <h3>Hồ sơ sáu cổng · {level}</h3>
+      <h3>Hồ sơ nói của tôi · {level}</h3>
       <p>
         Chỉ xác nhận khi có bằng chứng. Bạn có thể cập nhật bằng một lần ghi
         mới.
       </p>
-      {gates.map(([id, name, desc]) => {
-        const p = records[id];
-        return (
-          <details key={id}>
-            <summary>
-              {name} · {p?.confirmed ? "Đã xác nhận" : "Chờ xác nhận"}
-            </summary>
-            <p>{desc}</p>
-            {id === "listener" ? (
-              <Listener {...{ account, level }} record={p} />
-            ) : (
-              <>
-                {p && (
-                  <p>
-                    {p.date} · {p.note}
-                  </p>
-                )}
-                {id === "jlpt" && (
-                  <p>
-                    {latest
-                      ? "Lần tự kiểm gần nhất · " + latest.payload.note
-                      : "Ghi kết quả ở mục JLPT trước."}
-                  </p>
-                )}
-                <form
-                  className="evidence-form"
-                  onSubmit={async (e) => {
-                    e.preventDefault();
-                    const form = e.currentTarget,
-                      fd = new FormData(form),
-                      note = fd.get("note").trim();
-                    if (
-                      note &&
-                      (await account.save("gate_evidence", {
-                        level,
-                        gate: id,
-                        actor: "learner",
-                        note,
-                        confirmed: fd.has("confirm"),
-                        date: fd.get("date"),
-                        sourceId: id === "jlpt" ? latest?.id || null : null,
-                      }))
-                    )
-                      form.reset();
-                  }}
-                >
-                  <label>
-                    Ngày thực hiện
-                    <input name="date" type="date" required />
-                  </label>
-                  <label>
-                    Bằng chứng cho {name}
-                    <textarea maxLength={500} required name="note" />
-                  </label>
-                  <label>
-                    <input
-                      type="checkbox"
-                      name="confirm"
-                      disabled={id === "jlpt" && !latest}
-                    />{" "}
-                    Tôi xác nhận đã đạt tiêu chí này
-                  </label>
-                  <button>Lưu bằng chứng</button>
-                </form>
-              </>
-            )}
-          </details>
-        );
-      })}
+      {gates
+        .filter(([id]) => legacyStudy || id !== "jlpt")
+        .map(([id, name, desc]) => {
+          const p = records[id];
+          return (
+            <details key={id}>
+              <summary>
+                {name} · {p?.confirmed ? "Đã xác nhận" : "Chờ xác nhận"}
+              </summary>
+              <p>{desc}</p>
+              {id === "listener" ? (
+                <Listener {...{ account, level }} record={p} />
+              ) : (
+                <>
+                  {p && (
+                    <p>
+                      {p.date} · {p.note}
+                    </p>
+                  )}
+                  {id === "jlpt" && (
+                    <p>
+                      {latest
+                        ? "Lần tự kiểm gần nhất · " + latest.payload.note
+                        : "Ghi kết quả ở mục JLPT trước."}
+                    </p>
+                  )}
+                  <form
+                    className="evidence-form"
+                    onSubmit={async (e) => {
+                      e.preventDefault();
+                      const form = e.currentTarget,
+                        fd = new FormData(form),
+                        note = fd.get("note").trim();
+                      if (
+                        note &&
+                        (await account.save("gate_evidence", {
+                          level,
+                          gate: id,
+                          actor: "learner",
+                          note,
+                          confirmed: fd.has("confirm"),
+                          date: fd.get("date"),
+                          sourceId: id === "jlpt" ? latest?.id || null : null,
+                        }))
+                      )
+                        form.reset();
+                    }}
+                  >
+                    <label>
+                      Ngày thực hiện
+                      <input name="date" type="date" required />
+                    </label>
+                    <label>
+                      Bằng chứng cho {name}
+                      <textarea maxLength={500} required name="note" />
+                    </label>
+                    <label>
+                      <input
+                        type="checkbox"
+                        name="confirm"
+                        disabled={id === "jlpt" && !latest}
+                      />{" "}
+                      Tôi xác nhận đã đạt tiêu chí này
+                    </label>
+                    <button>Lưu bằng chứng</button>
+                  </form>
+                </>
+              )}
+            </details>
+          );
+        })}
+      {!legacyStudy&&<details>
+        <summary>Tự nhiên · {natural.confirmed?"Đạt":natural.records[25]&&natural.records[50]?"Chưa đạt":"CHỜ người nghe"}</summary>
+        <p>Người Nhật hoặc giáo viên điền Phiếu người nghe, chọn bản ghi bài 25 ở N5 và bài 50 ở N4, đánh giá đủ 5 tiêu chí cho từng bản.</p>
+        {[25,50].map(n=>{
+          const p=natural.records[n];
+          return <p key={n}>Bài {n} · {p?<>{p.name} · {p.date} · {p.naturalConfirmed?"Đã xác nhận":"Chưa đạt"} <button onClick={()=>download(p.level,p)}>Xuất phiếu bài {n}</button></>:"CHỜ người nghe"}</p>;
+        })}
+      </details>}
     </section>
   );
 }
@@ -288,7 +318,7 @@ function Exam({ account, level }) {
             {elapsed[i] !== undefined
               ? "Đã ghi khoảng " + Math.round(elapsed[i] / 1000) + " giây. "
               : ""}
-            Nghe lại trước khi chuyển lượt. Chỉ lưu thời lượng.
+            Nghe lại trước khi chuyển lượt. Âm thanh lưu trên thiết bị. Phiếu lưu thời lượng và nhận xét.
           </p>
           <Action onClick={() => set(i + 1)}>
             {elapsed[i] !== undefined ? "Lượt tiếp" : "Tự xác nhận đã nói"}
@@ -356,6 +386,7 @@ function MapView({ account }) {
     .slice(0, 5);
   const cards = milestones(
     hist
+      .filter((e) => legacyStudy || e.payload.courseVersion === 3)
       .filter((e) =>
         ["reflex_attempt", "reflex_check", "review_progress"].includes(e.type),
       )
@@ -365,40 +396,44 @@ function MapView({ account }) {
     <section className="box">
       <h3>Phản xạ</h3>
       <p>
-        Đã biết {cards.known.size} · Đã kiểm {cards.checked.size}
+        {legacyStudy?"Đã biết":"Đã bật ra"} {cards.known.size} · Đã kiểm {cards.checked.size}
       </p>
-      <h3>Bản đồ ngữ pháp</h3>
-      {due.length > 0 && (
-        <div className="tint">
-          Ôn hôm nay · {due.map((g) => g.label).join(" · ")}
-        </div>
-      )}
-      {frequent.length > 0 && (
-        <details>
-          <summary>Điểm hay nhầm</summary>
-          {frequent.map((g) => (
-            <p key={g.id}>
-              {g.label} ↔ {g.trap} · {g.use}
-            </p>
+      {legacyStudy && (
+        <>
+          <h3>Bản đồ ngữ pháp</h3>
+          {due.length > 0 && (
+            <div className="tint">
+              Ôn hôm nay · {due.map((g) => g.label).join(" · ")}
+            </div>
+          )}
+          {frequent.length > 0 && (
+            <details>
+              <summary>Điểm hay nhầm</summary>
+              {frequent.map((g) => (
+                <p key={g.id}>
+                  {g.label} ↔ {g.trap} · {g.use}
+                </p>
+              ))}
+            </details>
+          )}
+          {lot.map((l) => (
+            <details key={l.lesson}>
+              <summary>
+                {l.lesson <= 25 ? "N5" : "N4"} · Bài {l.lesson} · Đã nắm{" "}
+                {l.grammar.filter((g) => states[g.id]?.level >= 4).length}/
+                {l.grammar.length} · Vững{" "}
+                {l.grammar.filter((g) => states[g.id]?.level === 5).length}
+              </summary>
+              {l.grammar.map((g) => (
+                <p key={g.id}>
+                  {g.label} · {g.use} · Bậc {states[g.id]?.level || 1}/5
+                </p>
+              ))}
+            </details>
           ))}
-        </details>
+          {lot.length <= 25 && <p>N4 chờ học liệu được duyệt.</p>}
+        </>
       )}
-      {lot.map((l) => (
-        <details key={l.lesson}>
-          <summary>
-            {l.lesson <= 25 ? "N5" : "N4"} · Bài {l.lesson} · Đã nắm{" "}
-            {l.grammar.filter((g) => states[g.id]?.level >= 4).length}/
-            {l.grammar.length} · Vững{" "}
-            {l.grammar.filter((g) => states[g.id]?.level === 5).length}
-          </summary>
-          {l.grammar.map((g) => (
-            <p key={g.id}>
-              {g.label} · {g.use} · Bậc {states[g.id]?.level || 1}/5
-            </p>
-          ))}
-        </details>
-      ))}
-      {lot.length <= 25 && <p>N4 chờ học liệu được duyệt.</p>}
     </section>
   );
 }
@@ -425,7 +460,12 @@ export function Progress({ account, go, lesson }) {
         <button onClick={() => go("lessons")}>Xem lộ trình</button>
       </section>
       <Modes
-        items={["Hồ sơ", "Bản đồ", "Kiểm tra nói", "JLPT"]}
+        items={[
+          "Hồ sơ",
+          "Bản đồ",
+          "Kiểm tra nói",
+          ...(legacyStudy ? ["JLPT"] : []),
+        ]}
         index={tab}
         change={set}
       />
@@ -442,6 +482,8 @@ export function Progress({ account, go, lesson }) {
         {tab === 0 && (
           <>
             <Dossier {...{ account, level }} />
+            {!legacyStudy&&<h2>Hồ sơ nói của tôi · {level}</h2>}
+            {lot.filter(l=>(l.lesson<=25)===(level==="N5")).map(l=><CanDo key={l.lesson} lesson={l.lesson} account={account} summary/>)}
             {exam && (
               <section className="box">
                 <h3>Tự đánh giá gần nhất</h3>
@@ -461,7 +503,7 @@ export function Progress({ account, go, lesson }) {
         )}
         {tab === 1 && <MapView account={account} />}
         {tab === 2 && <Exam {...{ account, level }} />}
-        {(tab === 0 || tab === 3) && (
+        {legacyStudy && (tab === 0 || tab === 3) && (
           <Jlpt {...{ account, level }} practice={tab === 3} />
         )}
       </div>

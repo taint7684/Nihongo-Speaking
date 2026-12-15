@@ -48,6 +48,12 @@ npm.cmd run test:rls   # PostgreSQL cục bộ, auth giả lập
 - Reducer thuần, tất định. Test viết trước cho logic thuần (chấm độ trễ, FSRS, parser, validator, reducer).
 
 ## Phase hiện tại
+15/12/2026 · Sau sửa phát âm thanh, kiểm tra bản build bằng node scripts/check-audio.mjs và node scripts/audio-coverage.mjs --complete. Đọc audit/AUDIO-2026-12-15.md. Không bỏ public/audio/speaking khi đóng gói.
+15/12/2026 · FINAL v3 · P9 hồi quy và nghiệm thu. [Đặc tả](docs/MASTER_PROMPT.md) trùng tệp FINAL ở gốc. Đọc [STATE](docs/STATE.md), [quyết định](docs/DECISIONS.md), [nguồn](docs/SOURCES.md) và [kiểm thủ công](audit/OWNER_CHECKS.md). Chưa có ủy quyền đưa bản này lên GitHub/Vercel.
+
+Ứng dụng dùng content/v3/lot-01.json … lot-10.json. Đọc scripts/compile-v3.js và scripts/validate-v3.js trước khi sửa nguồn. Chỉ làm một lô tại một thời điểm. 50 bài và 1.000 câu ở trạng thái auto_checked, 0 lô được duyệt. Giữ SHA và dữ liệu học cũ. Không chạy trình sinh kho cũ. Thử bản build bằng node scripts/test-speaking-build.mjs, node scripts/check-scenes.mjs và node scripts/check-p9.mjs. Playwright mặc định chạy chế độ tương thích. Báo cáo kiểm kê v3 bằng node scripts/audit-v3.mjs.
+
+## Lịch sử trước FINAL v3
 13/12/2026 · Đã rà P0–P11. Đọc docs/STATE.md, audit/REVIEW-P0-P11.md và docs/VERCEL.md. Chưa push hay deploy. Lô 1 có mã nhưng thiếu biên bản. Bộ 06–49 lặp lại dữ liệu, 50 thiếu. Không chạy lại trình sinh cả kho. scripts/course-data.js chỉ đọc và kiểm dữ liệu cho Vite. Chưa mở Lô 2.
 
 Lịch sử P2
@@ -61,3 +67,5 @@ P2 dùng src/lib/{events,store,sync,backup}.js, config/fsrs.json, src/app/accoun
 - Không sinh cả 50 bài một lúc; không khóa cứng bài; không thanh tab ngang trùng menu.
 - Không tự proclaim "hoàn thành thực tế" mic/Whisper/iPhone/Safari/Brave/Edge/đồng bộ 2 thiết bị khi chưa thử thiết bị thật.
 - Xem thêm: docs/STATE.md, docs/SOURCES.md, docs/DECISIONS.md, audit/QUESTIONS.md, Nihongo-Speaking-Master-Prompt-FINAL.md.
+
+14/12/2026 · FINAL v3 • P4 đã qua kiểm tự động, P5 đang dừng ở cổng Hôm nay sau 2 hướng. Xem audit/QUESTIONS.md và audit/PHASE_REPORT_P5.md. Chưa khóa Lô 1 v3, chưa duyệt bản xứ, chưa triển khai. Không thay đổi SHA cũ.

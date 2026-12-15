@@ -1,0 +1,24 @@
+﻿npm.cmd run build exit=0
+✓ built in 1m
+npm.cmd run lint exit=0
+✖ 75 problems (0 errors, 75 warnings)
+npx.cmd tsc --noEmit exit=0
+npm.cmd test exit=1
+Error: [vitest-pool]: Failed to start forks worker for test files C:/Users/LENOVO/Desktop/Nihongo-Speaking/tests/gym.test.js.
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+Error: [vitest-pool]: Failed to start forks worker for test files C:/Users/LENOVO/Desktop/Nihongo-Speaking/tests/course.test.js.
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ Test Files  14 passed (14)
+      Tests  43 passed (43)
+npm.cmd run validate:content exit=0
+{ lessons: 5, cards: 100, locked: 0, complete: false }
+50 bài 1000 câu · chưa duyệt bản xứ
+npm.cmd run test:backup exit=0
+OK: backup roundtrip + State Hash bằng nhau và idempotent
+Chạy lại npm.cmd test với --maxWorkers=1
+npm.cmd test exit=0
+ Test Files  21 passed (21)
+      Tests  65 passed (65)
+npx.cmd playwright test --workers=1 exit=0
+  1 skipped
+  63 passed (3.4m)

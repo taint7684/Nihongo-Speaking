@@ -1,4 +1,16 @@
-# Trạng thái 13/12/2026
+# Trạng thái FINAL v3 · 15/12/2026
+
+[Bảng nghiệm thu](../audit/FINAL_CONFORMANCE.md) có 197/492 dòng đủ bằng chứng, 277 dòng còn thiếu hoặc chưa kiểm đủ và 18 dòng chờ người. Xem [thống kê theo phase](../audit/v3/coverage.json) và [việc cần thử](../audit/OWNER_CHECKS.md). Chưa nghiệm thu toàn bộ P0–P9.
+
+[Kiểm tra âm thanh](../audit/AUDIO-2026-12-15.md) ghi kết quả 2.488 MP3 và phiên 30 phút. Người dùng đã thu được giọng của mình. Chưa xác nhận Whisper. Bản sửa ở máy, chưa phát hành.
+
+P0–P9 đã được rà trong workspace. Không có ủy quyền commit, push hoặc deploy cho đợt này. Dùng docs/MASTER_PROMPT.md, trùng nội dung tệp FINAL ở gốc. Phần lịch sử bên dưới mô tả các phiên bản trước, không phải hướng dẫn triển khai.
+
+Ứng dụng lấy 10 lô riêng từ content/v3/lot-*.json. 50 bài, 1.000 phản xạ, 250 đề và 25 tranh. Tất cả lô đều chờ duyệt. Giữ nguyên dữ liệu và SHA cũ. Không dùng dữ liệu cũ để suy ra phê duyệt. Xem [bảng nghiệm thu](../audit/FINAL_CONFORMANCE.md), [cổng P9](../audit/PHASE_REPORT_P9.md) và [kiểm thủ công](../audit/OWNER_CHECKS.md).
+
+P9 đã kiểm luồng AI-off 50 bài và hai mốc 25/50 bằng mic giả. Chưa xác nhận thiết bị, đồng bộ thật hoặc dịch vụ thật. Xem [ADR](DECISIONS.md) và [câu hỏi mở](../audit/QUESTIONS.md). Dùng trình biên dịch một lô mỗi lần. Không thay đổi mã khóa đã chốt.
+
+## Lịch sử 13/12/2026
 
 Chủ dự án đã cho phép commit và push bản thử lên main. Bản sao từ Git index qua build và 47 kiểm thử Vitest. Đối chiếu HEAD với GitHub để xác nhận kết quả push. Chưa thực hiện triển khai Vercel. Các ghi chú về chưa được phép push ở dưới là lịch sử.
 
@@ -29,3 +41,23 @@ P3–P8 có bản cục bộ. Xem báo cáo từng phase trong audit, [gói duy�
 - Đã đo Whisper với audio tổng hợp trên Chromium. Kết quả và giới hạn xem [báo cáo](../audit/PHASE_REPORT_P0.md). Chưa kiểm micro vật lý, giọng Nhật hoặc tốc độ điện thoại của chủ dự án.
 - Xem [quyết định](DECISIONS.md), [bảng nguồn](SOURCES.md) và [câu hỏi](../audit/QUESTIONS.md). Cần duyệt hướng kiến trúc trước khi mở rộng. Còn chờ kết quả thiết bị, đặc biệt lỗi nhận dạng và thời gian lần hai.
 - Phiên sau ghi tên thiết bị, trình duyệt, giọng, thời gian vào báo cáo sau khi chủ dự án cung cấp. Không ghi âm cá nhân hoặc bí mật vào Git.
+
+14/12/2026 · FINAL v3 P0 đã chạy lại trên Chromium mô phỏng. Xem audit/PHASE_REPORT_P0.md. CHỜ chủ dự án kiểm điện thoại. Không áp dụng kết luận P0–P11 cũ cho v3.
+
+14/12/2026 · FINAL v3 P1 qua ma trận bản build. Xem audit/PHASE_REPORT_P1.md. CHỜ chủ dự án duyệt trên điện thoại.
+
+14/12/2026 · FINAL v3 P2, Dexie/JSON v4 và đọc lại v3. Không hạ phiên bản. CHỜ kiểm đồng bộ thật hai thiết bị.
+
+14/12/2026 · FINAL v3 P3 đã có khung 50 bài và Lô 1 auto_checked, CHỜ duyệt audit/v3/REVIEW-01.md. Không khóa bản này. Đọc audit/PHASE_REPORT_P3.md trước khi sửa.
+
+14/12 · P4 v3 đã kiểm cổng tự động. 404 MP3. CHỜ thử điện thoại và duyệt Lô 1. Xem audit/PHASE_REPORT_P4.md. Sang P5.
+
+14/12/2026 · FINAL v3 • P4 đã qua kiểm tự động, P5 đang dừng ở cổng Hôm nay sau 2 hướng. Xem audit/QUESTIONS.md và audit/PHASE_REPORT_P5.md. Chưa khóa Lô 1 v3, chưa duyệt bản xứ, chưa triển khai. Không thay đổi SHA cũ.
+
+P5 · Đã sửa Hôm nay tra screens thay cho pages. Luồng build 6 bước AI-off qua đồng hồ mô phỏng.
+
+P6 · Đã kiểm bản build 25 đề × 2 chế độ, AI-off, khách 403 giữ chữ. CHỜ Groq/Gemini thật và ngân sách ở Supabase.
+
+P7 · 6 cổng trên build. CHỜ người nghe bài 25 và 50. Hai bài kiểm tra nói đi đến phần tự đánh giá bằng tự xác nhận.
+
+P8 · 50 bài · 1.000 câu · 250 nhiệm vụ hai mẫu · 10 gói duyệt · 0 approved · 0 khóa v3. CHỜ người Nhật/giáo viên và chủ dự án.

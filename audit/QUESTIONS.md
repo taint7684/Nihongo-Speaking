@@ -24,3 +24,14 @@
 - Đã chuyển sang SVG gốc cho Tả tranh. Không phát hành JPG cũ.
 - Mã Lô 1 có sẵn nhưng thiếu chứng cứ phê duyệt. Giữ nguyên mã, không suy diễn đã duyệt. Xem PHASE_REPORT_P10.md.
 - Bài 6–49 bị trùng mã và nội dung. Giữ tệp để đối chiếu, chỉ nạp Lô 1. Nếu từng học bằng bản lỗi cần đối chiếu tiến độ từ sao lưu trước khi quyết định xử lý.
+
+14/12/2026 · CHỜ chủ dự án kiểm máy thật theo báo cáo P0. Chưa biết tốc độ Whisper, quyền mic, giọng ja trên từng máy. Giữ nguyên SHA nháp Lô 1. Vite còn khác Next.js tại mục 4.
+
+14/12/2026 · P5 v3 chưa qua cổng buổi Chuẩn. scripts/test-speaking-build.mjs trên Chromium 390×844 chặn API, sau khi dùng page.clock cho 6 câu Phản xạ chớp. Hướng 1 vào / chờ Bắt đầu luyện nói quá 6000 ms. Hướng 2 vào /today chọn Chuẩn cũng quá 6000 ms. Chưa biết do ứng dụng hay môi trường đồng hồ mô phỏng. Chưa chạy được 6 hoạt động kết thúc buổi. Dừng theo giới hạn 2 hướng. Khi tiếp tục cần thu DOM, lỗi trang và trace trước khi chỉnh.
+P5 đã giải quyết lỗi trang Hôm nay do tra nhầm danh sách. Xem PHASE_REPORT_P5.md.
+
+15/12/2026 · Còn mở
+- Có chấp nhận thứ tự và mức lịch sự của từng lô không? Giữ auto_checked đến khi có nhận xét giáo viên và quyết định chủ dự án.
+- Giữ Vite để tiếp tục học và tránh thay nền đăng nhập, PWA, API trong lượt này. Sai khác stack được ghi ở DECISIONS.
+- Những câu không có MP3 dùng giọng Nhật trên máy. Cần ghi lại trình duyệt, tên giọng, kết quả nghe và thời gian Whisper.
+- V3 giữ riêng lịch sử. So State Hash trên cùng phiên bản. Không tự chuyển trạng thái đã biết của một câu cũ sang câu có nội dung khác.

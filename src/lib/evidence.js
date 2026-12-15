@@ -6,6 +6,21 @@ export const rubric = [
   "Mức lịch sự",
 ];
 export const bands = ["Chưa", "Gần được", "Được", "Tự nhiên"];
+export const pictureModes = n => ["Tả","Kể","Ý kiến","Dạy lại"].slice(0,n>=31?4:n>=21?3:n>=19?2:1);
+export function naturalReviews(history){
+  const clips=new Map(), records={};
+  for(const {type,payload:p} of history){
+    if(type==="speaking_attempt" && typeof p.recordingId==="string" && p.recordingId)
+      clips.set(p.recordingId,p.lesson);
+    if(type!=="listener_review" || p.actor!=="listener" || !["N5","N4"].includes(p.level))continue;
+    const lesson=p.level==="N5"?25:50;
+    if(clips.get(p.recordingId)!==lesson || typeof p.name!=="string" || !p.name.trim() ||
+      !p.date || typeof p.naturalConfirmed!=="boolean" || !Array.isArray(p.ratings) ||
+      p.ratings.length!==5 || !p.ratings.every(b=>bands.includes(b)))continue;
+    records[lesson]=p;
+  }
+  return {records,confirmed:[25,50].every(n=>records[n]?.naturalConfirmed===true)};
+}
 export const questions = [
   "Lần đầu đã hiểu ý chính chưa?",
   "Phải hỏi lại bao nhiêu lần trong 5 phút?",
@@ -20,6 +35,8 @@ export function listenerSheet(level, record = {}) {
     "Người nghe tự điền · " + bands.join(" / "),
     "Tên người nghe · " + (record.name || "________"),
     "Ngày · " + (record.date || "________"),
+    "Bản ghi · "+(record.recordingId || "________"),
+    "Người nghe xác nhận độ tự nhiên · "+(record.recordingId?(record.naturalConfirmed?"Có":"Chưa"):"________"),
     ...rubric.map(
       (r, i) => "- " + r + " · " + (record.ratings?.[i] || "________"),
     ),
@@ -70,8 +87,10 @@ export function evidence(history, level) {
       p.actor === "listener" &&
       p.name &&
       p.date &&
-      p.answers?.length === 6 &&
-      p.ratings?.length === 5
+      Array.isArray(p.answers) && p.answers.length === 6 &&
+      Array.isArray(p.ratings) && p.ratings.length === 5 &&
+      p.ratings.every(b=>bands.includes(b)) &&
+      (!p.confirmed || (p.answers[0]==="Có" && /^[01]$/.test(String(p.answers[1]))))
     )
       result.listener = p;
     if (

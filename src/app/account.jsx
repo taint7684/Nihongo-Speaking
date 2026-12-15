@@ -1,5 +1,72 @@
 import { useEffect, useState, useRef, useCallback } from "react";
 import { liveQuery } from "dexie";
+import { legacyStudy } from "../lib/features";
+import { MyInfo } from "./my-info";
+import samples from "../data/speaking-audio.json";
+import { stopSample } from "../lib/sample-audio";
+function VoiceChoice() {
+  const [voices, update] = useState([]);
+  const [selected, select] = useState("");
+  const [error, warn] = useState("");
+  useEffect(() => {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    const refresh = () =>
+      update(synth.getVoices().filter((v) => /^ja(?:[-_]|$)/i.test(v.lang)));
+    refresh();
+    try {
+      select(localStorage.getItem("nihongo.voice") || "");
+    } catch {
+      warn("Trình duyệt đang chặn lưu lựa chọn.");
+    }
+    synth.addEventListener?.("voiceschanged", refresh);
+    return () => synth.removeEventListener?.("voiceschanged", refresh);
+  }, []);
+  return (
+    <>
+      <h3>Giọng đọc tiếng Nhật</h3>
+      <label>
+        Giọng tổng hợp
+        <select
+          style={{ maxWidth: "100%", minHeight: 44 }}
+          value={selected}
+          onChange={(e) => {
+            try {
+              localStorage.setItem("nihongo.voice", e.target.value);
+              select(e.target.value);
+            } catch {
+              warn("Trình duyệt đang chặn lưu lựa chọn.");
+            }
+          }}
+        >
+          <option value="">Tự động · ưu tiên MP3</option>
+          {voices.map((v) => (
+            <option key={v.voiceURI} value={v.voiceURI}>
+              {v.name}
+              {v.localService ? "" : " (qua mạng)"}
+            </option>
+          ))}
+        </select>
+      </label>
+      <p>{Object.keys(samples).length} MP3 · Giọng tổng hợp VOICEVOX:四国めたん</p>
+      <details>
+        <summary>Thử loa bằng MP3 tiếng Nhật</summary>
+        <p>Nhấn phát để nghe 「こんにちは。」. Đoạn này không cần giọng Nhật của máy.</p>
+        <audio controls preload="none" style={{maxWidth:"100%"}}
+          src={samples["こんにちは。"]} onPlay={stopSample}
+          onError={()=>warn("Không tải được MP3. Hãy kiểm tra mạng và tải lại trang.")}/>
+        <p>Nếu thanh thời gian chạy mà vẫn im, hãy bật tiếng tab, kiểm tra loa hoặc tai nghe và âm lượng trình duyệt trong bộ trộn âm lượng.</p>
+        <a href={samples["こんにちは。"]} target="_blank" rel="noreferrer">Mở MP3 ở tab mới</a>
+      </details>
+      {!voices.length && (
+        <p>
+          Chưa thấy giọng Nhật để đọc câu mới. Bạn vẫn nghe được các câu có MP3.
+        </p>
+      )}
+      {error && <p role="status">{error}</p>}
+    </>
+  );
+}
 import { CloudOff, RefreshCw, Download, FileUp } from "lucide-react";
 import { getSupabaseClient, syncConfigured } from "../data/supabaseClient";
 import {
@@ -8,6 +75,7 @@ import {
   readEvents,
   scoped,
   append,
+  saveRecording,
   mergeGuest,
 } from "../lib/store";
 import { digest, replay, guest } from "../lib/events";
@@ -87,7 +155,19 @@ export function useAccount() {
               hash,
               count: events.length,
               preferences: state.preferences,
-              progress: state.lessonProgress,
+              progress: legacyStudy
+                ? state.lessonProgress
+                : state.history.reduce((steps, e) => {
+                    if (
+                      e.type === "lesson_step_done" &&
+                      e.payload.courseVersion === 3
+                    ) {
+                      const list = (steps[e.payload.lesson] ??= []);
+                      if (!list.includes(e.payload.step))
+                        list.push(e.payload.step);
+                    }
+                    return steps;
+                  }, {}),
               study: state,
               ...rest,
             });
@@ -166,9 +246,21 @@ export function useAccount() {
       );
       return;
     }
-    return append(db, profile, type, payload).catch(() =>
-      fail("Không lưu được thay đổi trên máy."),
-    );
+    const versioned = [
+      "lesson_step_done",
+      "review_progress",
+      "reflex_attempt",
+      "reflex_check",
+      "roleplay_attempt",
+    ];
+    return append(
+      db,
+      profile,
+      type,
+      !legacyStudy && versioned.includes(type)
+        ? { ...payload, courseVersion: 3 }
+        : payload,
+    ).catch(() => fail("Không lưu được thay đổi trên máy."));
   }
   async function merge(accept) {
     try {
@@ -227,6 +319,15 @@ export function useAccount() {
     sync,
     busy,
     save,
+    async saveClip(blob, payload) {
+      if (!ready || !secure || active.current !== profile) return false;
+      try {
+        return await saveRecording(db, profile, blob, payload);
+      } catch {
+        fail("Chưa lưu được âm thanh. Kiểm tra dung lượng trên thiết bị.");
+        return false;
+      }
+    },
     proposal: proposal?.profile === profile ? proposal : null,
     merge,
     preview: async () =>
@@ -422,6 +523,8 @@ export function Settings({ account, theme, dark }) {
           >
             Sao chép mã
           </button>
+          <VoiceChoice />
+          <MyInfo account={account} />
           <h3>Giao diện</h3>
           <button onClick={theme}>
             {dark ? "Bật nền sáng" : "Bật nền tối"}

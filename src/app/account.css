@@ -49,6 +49,10 @@
 .ns .settings label {
   margin-top: 18px;
 }
+/* Switching from disabled to enabled must not interpolate two low-contrast colors. */
+.ns .settings button.action {
+  transition: none;
+}
 
 @media (max-width: 370px) {
   .ns .bar .avatar {

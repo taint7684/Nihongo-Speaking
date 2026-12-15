@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { Modes, Listen, Action, speak } from "./kit";
 import { Studio, lot, HintText } from "./studio";
-import { match } from "../lib/course";
+import { match,integratedTurns } from "../lib/course";
+import {legacyStudy} from "../lib/features";
+import { PersonalizedIntro } from "./my-info";
 import { soundLessons, kanaRows, voicedKanaRows } from "../data/phonetics";
 
 export function Sounds({ account }) {
@@ -81,10 +83,16 @@ export function Sounds({ account }) {
 function Role({ data, account, tier, review }) {
   const script = data.roleplays[tier - 1];
   const [nodes] = useState(() =>
-    review
+    review==="integrated"
+      ? integratedTurns(lot,data.lesson,[data.lesson,...Object.keys(account.info.progress??{}).filter(k=>account.info.progress[k]?.length).map(Number)],Math.floor(Date.now()/86400000))
+      : review
       ? lot
           .slice(data.lesson - 5, data.lesson)
-          .flatMap((l) => l.roleplays[2].nodes.slice(1, 3))
+          .flatMap((l) =>
+            l.roleplays[2].nodes
+              .filter((n) => n.target === "L" + l.lesson)
+              .slice(0, 3),
+          )
       : [
           ...script.nodes,
           ...(tier === 3
@@ -120,7 +128,7 @@ function Role({ data, account, tier, review }) {
     retry(false);
     if (next.length === nodes.length)
       account.save("roleplay_attempt", {
-        scriptId: review ? "review" + data.lesson : script.scriptId,
+        scriptId: review==="integrated"?"integrated"+data.lesson:review ? "review" + data.lesson : script.scriptId,
         tier,
         hintsUsed: next.reduce((a, t) => a + t.hints, 0),
         goalDone: true,
@@ -128,66 +136,73 @@ function Role({ data, account, tier, review }) {
       });
   }
   return (
-    <section>
-      <p>
-        {review
-          ? "Ôn chặng · 2–3 phút"
-          : !turns.length
-            ? "Cầu nối · " + data.bridgeIn
-            : turns.length === script.nodes.length
-              ? "Thay đổi bất ngờ"
-              : "Lượt " + (turns.length + 1) + " / " + nodes.length}
-      </p>
-      <h3 className="jp" lang="ja">
-        {node.partner}
-      </h3>
-      <Listen line={node.partner}>Nghe đối tác</Listen>
-      {tier === 1 && <p lang="ja">{node.expects[0]}</p>}
-      {tier === 2 && (
-        <HintText
-          key={node.target}
-          account={account}
-          text={node.vi}
-          id={node.target}
-        />
-      )}
-      <Studio
-        key={turns.length}
-        account={account}
-        lesson={data.lesson}
-        task="roleplay"
-        onText={edit}
-      />
-      <textarea
-        aria-label="Lời đáp"
-        placeholder="Có thể nhập hoặc sửa lời đáp"
-        value={text}
-        onChange={(e) => edit(e.target.value)}
-      />
-      {miss && (
-        <p className="notice">
-          {node.onMiss} · Thử nói lại hoặc tự xác nhận nếu máy nghe chưa đúng.
+    <section className="split">
+      <div className="box">
+        <h2>{data.goal}</h2>
+        <p>
+          {review==="integrated"?"Nhiệm vụ tổng hợp · 5 phút · Bài "+node.target.slice(1):review
+            ? "Ôn chặng · 2–3 phút"
+            : node.target === "L" + (data.lesson - 1)
+              ? "Ôn nối tiếp · " + data.bridgeIn
+              : turns.length === script.nodes.length
+                ? "Thay đổi bất ngờ"
+                : "Lượt " + (turns.length + 1) + " / " + nodes.length}
         </p>
-      )}
-      {hints > 0 && <p lang="ja">{node.hints[hints - 1]}</p>}
-      <div className="row">
-        {tier < 3 && (
-          <button
-            disabled={hints === 3}
-            onClick={() => {
-              hint(hints + 1);
-              account.save("lifeline_used", {
-                tier,
-                level: hints + 1,
-                id: node.target,
-              });
-            }}
-          >
-            Gợi ý thêm
-          </button>
+        <h3 className="jp" lang="ja">
+          {node.partner}
+        </h3>
+        <Listen line={node.partner}>Nghe đối tác</Listen>
+        {tier === 1 && <p lang="ja">{node.expects[0]}</p>}
+        {tier === 2 && (
+          <HintText
+            key={node.target}
+            account={account}
+            text={node.vi}
+            id={node.target}
+          />
         )}
-        <button onClick={() => advance(false)}>Đối chiếu</button>
-        <Action onClick={() => advance(true)}>Tự xác nhận đã nói</Action>
+      </div>
+      <div className="box">
+        <Studio
+          key={turns.length}
+          line={node.partner}
+          account={account}
+          lesson={data.lesson}
+          task="roleplay"
+          onText={edit}
+        />
+        <textarea
+          aria-label="Lời đáp"
+          placeholder="Có thể nhập hoặc sửa lời đáp"
+          value={text}
+          onChange={(e) => edit(e.target.value)}
+        />
+        {miss && (
+          <p className="notice">
+            {node.onMiss} · Thử nói lại hoặc tự xác nhận nếu máy nghe chưa đúng.
+            {tier < 3 && <span lang="ja"> {node.expects[0]}</span>}
+          </p>
+        )}
+        {hints > 0 && <p lang="ja">{node.hints[hints - 1]}</p>}
+        <div className="row">
+          {tier < 3 && (
+            <button
+              disabled={hints === 3}
+              onClick={() => {
+                hint(hints + 1);
+                account.save("lifeline_used", {
+                  tier,
+                  level: hints + 1,
+                  id: node.target,
+                });
+              }}
+            >
+              Gợi ý thêm
+            </button>
+          )}
+          <button onClick={() => advance(false)}>Đối chiếu</button>
+          <Action onClick={() => advance(true)}>Tự xác nhận đã nói</Action>
+        </div>
       </div>
     </section>
   );
@@ -205,12 +220,13 @@ export function LessonStep({ lesson, account, index }) {
       <div className="study">
         <Modes
           items={[
-            "Tầng 1 · Theo mẫu",
-            "Tầng 2 · Theo ý",
-            "Tầng 3 · Tự nói",
+            "Tầng 1 · Có kịch bản",
+            "Tầng 2 · Gợi ý từ khóa",
+            "Tầng 3 · Tự do",
             ...(lesson % 5 === 0
               ? ["Ôn chặng " + (lesson - 4) + "–" + lesson]
               : []),
+            ...(!legacyStudy && lesson%10===0?["Nhiệm vụ tổng hợp · 5 phút"]:[]),
           ]}
           index={mode}
           change={set}
@@ -220,88 +236,171 @@ export function LessonStep({ lesson, account, index }) {
           data={data}
           account={account}
           tier={Math.min(mode + 1, 3)}
-          review={mode === 3}
+          review={mode===4?"integrated":mode === 3}
         />
       </div>
     );
   return (
-    <div className="study">
-      {!index ? (
-        <>
-          <Modes
-            items={[
-              "D1 · Mẫu",
-              "D2 · Biến thể",
-              "D3 · Thân mật",
-              "D4 · Hỏi lại",
-            ]}
-            index={mode}
-            change={set}
+    <div className="split lesson-practice">
+      <div className="lesson-prompts">
+        {!index ? (
+          <>
+            {lesson === 1 && <PersonalizedIntro account={account} />}
+            <Modes
+              items={[
+                "D1 · Mẫu",
+                "D2 · Biến thể",
+                "D3 · Thân mật",
+                "D4 · Hỏi lại",
+              ]}
+              index={mode}
+              change={set}
+            />
+            {mode === 2 && !d.D3?.length ? (
+              <p>Bắt đầu từ bài 20.</p>
+            ) : mode === 0 ? (
+              d.D1.map((t, j) => (
+                <div className="row" key={j}>
+                  <button
+                    lang="ja"
+                    aria-pressed={i === j}
+                    onClick={() => {
+                      pick(j);
+                      speak(t.ja);
+                    }}
+                  >
+                    {t.speaker} · {t.ja}
+                  </button>
+                  <HintText account={account} text={t.vi} id={"D1-" + j} />
+                </div>
+              ))
+            ) : (
+              (mode === 1 ? d.D2 : mode===2 ? d.D3 : d.D4).map((t, j) => (
+                <div className="row" key={j}>
+                  <Listen line={t.partner}>{t.partner}</Listen>
+                  <Listen line={t.expects[0]}>{t.expects[0]}</Listen>
+                </div>
+              ))
+            )}
+            <details>
+              <summary>Cách giao tiếp</summary>
+              {Object.values(d.guide).map((v) => (
+                <p key={v}>{v}</p>
+              ))}
+            </details>
+          </>
+        ) : index === 1 && data.patternCards ? (
+          <OralPatterns
+            account={account}
+            key={lesson}
+            cards={data.patternCards}
           />
-          {mode === 2 ? (
-            <p>Bắt đầu từ bài 20.</p>
-          ) : mode === 0 ? (
-            d.D1.map((t, j) => (
-              <div className="row" key={j}>
-                <button
-                  lang="ja"
-                  aria-pressed={i === j}
-                  onClick={() => {
-                    pick(j);
-                    speak(t.ja);
-                  }}
-                >
-                  {t.speaker} · {t.ja}
-                </button>
-                <HintText account={account} text={t.vi} id={"D1-" + j} />
-              </div>
-            ))
-          ) : (
-            (mode === 1 ? d.D2 : d.D4).map((t, j) => (
-              <div className="row" key={j}>
-                <Listen line={t.partner}>{t.partner}</Listen>
-                <Listen line={t.expects[0]}>{t.expects[0]}</Listen>
-              </div>
-            ))
-          )}
-          <details>
-            <summary>Cách giao tiếp</summary>
-            {Object.values(d.guide).map((v) => (
-              <p key={v}>{v}</p>
-            ))}
-          </details>
-        </>
-      ) : index === 4 ? (
-        <p className="jp" lang="ja">
-          {data.situation_ja}
-        </p>
-      ) : (
-        <>
-          <h3 lang="ja">{card.cue}</h3>
-          <Listen line={card.cue}>Nghe câu dẫn</Listen>
-          {index === 1 || show ? (
-            <p lang="ja" className="jp">
-              {line}
-            </p>
-          ) : (
-            <button onClick={() => reveal(true)}>Xem mẫu</button>
-          )}
-          <button
-            onClick={() => {
-              pick((i + 1) % 9);
-              reveal(false);
-            }}
-          >
-            Đổi câu
-          </button>
-        </>
-      )}
+        ) : index === 4 ? (
+          <p className="jp" lang="ja">
+            {data.situation_ja}
+          </p>
+        ) : (
+          <>
+            <h3 lang="ja">{card.cue}</h3>
+            <Listen line={card.cue}>Nghe câu dẫn</Listen>
+            {index === 1 || show ? (
+              <p lang="ja" className="jp">
+                {line}
+              </p>
+            ) : (
+              <button onClick={() => reveal(true)}>Xem mẫu</button>
+            )}
+            <button
+              onClick={() => {
+                pick((i + 1) % 9);
+                reveal(false);
+              }}
+            >
+              Đổi câu
+            </button>
+          </>
+        )}
+      </div>
       <Studio
-        key={line}
-        line={index === 4 ? null : line}
+        key={index === 0 ? "listen" : line}
+        line={index === 4 || (index === 1 && data.patternCards) ? null : line}
         lesson={lesson}
         account={account}
       />
     </div>
+  );
+}
+
+function OralPatterns({ cards, account }) {
+  const [index, select] = useState(0),
+    [turn, next] = useState(0),
+    [shown, set] = useState(false);
+  const card = cards[index],
+    row = card.drill[turn];
+  return (
+    <section>
+      <label>
+        Thẻ mẫu câu
+        <select
+          value={index}
+          onChange={(e) => {
+            select(Number(e.target.value));
+            next(0);
+            set(false);
+          }}
+        >
+          {cards.map((p, n) => (
+            <option key={p.formula} value={n}>
+              {p.formula}
+            </option>
+          ))}
+        </select>
+      </label>
+      <details>
+        <summary>Nghe ví dụ và xem lỗi dễ nhầm</summary>
+        {card.examples.map((line) => (
+          <div key={line}>
+            <Listen line={line}>{line}</Listen>
+          </div>
+        ))}
+        {card.vnErrors.map((e) => (
+          <p key={e.wrong}>
+            <mark>{e.wrong}</mark> → <strong>{e.right}</strong> · {e.why}
+          </p>
+        ))}
+      </details>
+      <p>
+        Thay cụm rồi nói thành câu · {turn + 1}/{card.drill.length}
+      </p>
+      <p className="jp" lang="ja">
+        {row.cue}
+      </p>
+      <div className="row">
+        <Listen line={row.cue}>Nghe cụm</Listen>
+        {!shown ? (
+          <button
+            onClick={() => {
+              set(true);
+              account.save("model_viewed", {
+                taskId: "pattern-" + card.formula + turn,
+                before: true,
+              });
+            }}
+          >
+            Xem mẫu
+          </button>
+        ) : (
+          <Listen line={row.ja}>{row.ja}</Listen>
+        )}
+        <button
+          onClick={() => {
+            next((turn + 1) % card.drill.length);
+            set(false);
+          }}
+        >
+          Đổi cụm
+        </button>
+      </div>
+    </section>
   );
 }

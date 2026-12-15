@@ -13,7 +13,7 @@
     "lint": "eslint src tests --ext .ts,.tsx,.js,.jsx",
     "check:p7": "node scripts/check-p7-content.js",
     "verify:content": "node scripts/verify-content.js",
-    "validate:content": "node scripts/validate-content.js && node scripts/validate-lot.js && node scripts/coverage.js",
+    "validate:content": "node scripts/validate-content.js && node scripts/validate-lot.js && node scripts/coverage.js && node scripts/validate-v3.js",
     "review:lot": "node scripts/review-lot.js",
     "lock-sha": "node scripts/lock-sha.js",
     "coverage:course": "node scripts/coverage.js",

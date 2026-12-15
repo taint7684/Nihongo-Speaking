@@ -1,0 +1,508 @@
+{
+  "decoded": 2488,
+  "minimumPeak": 0.19058828055858612,
+  "seconds": 5371.103999999989,
+  "complete": 50,
+  "coverage": [
+    {
+      "lesson": 1,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 2,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 3,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 4,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 5,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 6,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 7,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 8,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 9,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 10,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 11,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 12,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 13,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 14,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 15,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 16,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 17,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 18,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 19,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 20,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 21,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 22,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 23,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 24,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 25,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 26,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 27,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 28,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 29,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 30,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 31,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 32,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 33,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 34,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 35,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 36,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 37,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 38,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 39,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 40,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 41,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 42,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 43,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 44,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 45,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 46,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 47,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 48,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 49,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    },
+    {
+      "lesson": 50,
+      "missing": {
+        "speaking": 0,
+        "reflex": 0,
+        "dialogues": 0,
+        "roleplay": 0,
+        "shadowing": 0
+      }
+    }
+  ]
+}

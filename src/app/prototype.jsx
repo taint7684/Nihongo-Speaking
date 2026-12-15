@@ -43,7 +43,9 @@ import { Action, Skeleton, Denied, Empty } from "./kit";
 import ErrorPage from "./error";
 import { Reflex, Vocab } from "./cards";
 import { Grammar } from "./grammar";
-import { Sounds } from "./dialogues";
+import { Sounds, LessonStep } from "./dialogues";
+import { legacyStudy } from "../lib/features";
+import Skills from "./skills";
 import { ReadAloudPlayer, Pictures } from "./visual";
 import { Speaking, FreeTalk } from "./talk";
 import { Shadowing } from "./practice";
@@ -55,22 +57,36 @@ import "@fontsource-variable/noto-sans-jp";
 import "./prototype.css";
 import "./course.css";
 
+function Stage({ lesson, account }) {
+  return (
+    <LessonStep key={lesson} lesson={lesson} account={account} index={3} />
+  );
+}
 const pages = {
   today: ["Hôm nay", Sun, Today, ""],
-  speaking: ["Nói theo chủ đề", Mic, Speaking, "Luyện nói"],
-  reflex: ["Câu phản xạ", Layers, Reflex, "Luyện nói"],
   dialogue: ["Hội thoại bài học", MessagesSquare, LessonPlayer, "Luyện nói"],
+  reflex: ["Câu phản xạ", Layers, Reflex, "Luyện nói"],
+  speaking: ["Nói theo chủ đề", Mic, Speaking, "Luyện nói"],
   pictures: ["Tả tranh", Image, Pictures, "Luyện nói"],
   "free-talk": ["Free Talk", MessageCircle, FreeTalk, "Luyện nói"],
   shadowing: ["Nhại & kể lại", Headphones, Shadowing, "Luyện nói"],
   sounds: ["Âm & phát âm", AudioLines, Sounds, "Luyện nói"],
-  lessons: ["Lộ trình 50 bài", Map, Lessons, "Nền tảng"],
-  vocab: ["Từ vựng", Languages, Vocab, "Nền tảng"],
-  grammar: ["Ngữ pháp", BookText, Grammar, "Nền tảng"],
-  reading: ["Đọc", BookMarked, ReadAloudPlayer, "Nền tảng"],
+  ...(!legacyStudy ? { skills:["Phòng kỹ năng",MessagesSquare,Skills,"Luyện nói"] } : {}),
+  lessons: ["Lộ trình 50 bài", Map, Lessons, "Lộ trình"],
+  ...(legacyStudy
+    ? {
+        vocab: ["Từ vựng", Languages, Vocab, "Nền tảng"],
+        grammar: ["Ngữ pháp", BookText, Grammar, "Nền tảng"],
+        reading: ["Đọc", BookMarked, ReadAloudPlayer, "Nền tảng"],
+      }
+    : {}),
   notebook: ["Sổ tay", NotebookPen, Later, "Của tôi"],
   settings: ["Cài đặt", Settings, DataSettings, "Tài khoản"],
   progress: ["Tiến bộ", TrendingUp, Progress, "Của tôi"],
+};
+const screens = {
+  ...pages,
+  stage: ["Sân khấu nhập vai", MessagesSquare, Stage, "Luyện nói"],
 };
 function Later({ go, account }) {
   const phrases = Object.values(account.info.study?.myPhrases ?? {});
@@ -92,12 +108,18 @@ function Later({ go, account }) {
     </section>
   );
 }
-const path = () =>
+const requestedPath = () =>
   location.pathname === "/picture-talk"
     ? "pictures"
     : location.pathname.slice(1).split("/")[0] ||
       location.hash.slice(1) ||
       "today";
+function path() {
+  const route = requestedPath();
+  return !legacyStudy && ["grammar", "vocab", "reading", "jlpt"].includes(route)
+    ? "lessons"
+    : route;
+}
 const pad = (n) => String(n).padStart(2, "0");
 function readLesson(profile) {
   try {
@@ -123,6 +145,18 @@ function Brand() {
   );
 }
 
+function focusedRoute(page){
+  return page==="dialogue"||(!legacyStudy&&["stage","skills","speaking","pictures","reflex","free-talk","shadowing","sounds"].includes(page));
+}
+function PlaybackNotice(){
+  const [message,setMessage]=useState("");
+  useEffect(()=>{
+    const listener=event=>setMessage(event.detail);
+    window.addEventListener("sample-failure",listener);
+    return ()=>window.removeEventListener("sample-failure",listener);
+  },[]);
+  return message ? <aside className="notice" role="status">{message} <a href="/settings">Thử loa trong Cài đặt</a></aside> : null;
+}
 export default function Prototype() {
   const account = useAccount();
   const [page, setPage] = useState(path);
@@ -131,18 +165,14 @@ export default function Prototype() {
   );
   const [menu, open] = useState("");
   const [lesson, select] = useState(() => readLesson(account.profile));
-  const [focus, enter] = useState(path() === "dialogue");
+  const [focus, enter] = useState(focusedRoute(path()));
   const dialog = useRef(null);
   const main = useRef(null);
-  const [name, , Screen, group] = pages[page] || [
-    "Không tìm thấy bài",
-    null,
-    ErrorPage,
-    "",
-  ];
+  const [name, , Screen, group] = (Object.hasOwn(screens, page) &&
+    screens[page]) || ["Không tìm thấy bài", null, ErrorPage, ""];
   function go(key, practice = false) {
     open("");
-    enter(practice === true || key === "dialogue");
+    enter(practice === true || focusedRoute(key));
     if (page !== key || location.search) history.pushState({}, "", "/" + key);
     setPage(key);
     requestAnimationFrame(() => main.current?.focus({ preventScroll: true }));
@@ -173,7 +203,7 @@ export default function Prototype() {
   useEffect(() => {
     const back = () => {
       open("");
-      enter(path() === "dialogue");
+      enter(focusedRoute(path()));
       setPage(path());
     };
     window.addEventListener("popstate", back);
@@ -200,7 +230,13 @@ export default function Prototype() {
     }
   }, [storedTheme, currentLesson, account.profile]);
   function nav(onlyPractice = false) {
-    return ["", "Luyện nói", "Nền tảng", "Của tôi"]
+    return [
+      "",
+      "Luyện nói",
+      "Lộ trình",
+      ...(legacyStudy ? ["Nền tảng"] : []),
+      "Của tôi",
+    ]
       .filter((g) => !onlyPractice || g === "Luyện nói")
       .map((g) => (
         <div key={g}>
@@ -254,6 +290,7 @@ export default function Prototype() {
           {focus ? (
             <button
               onClick={() => go(page === "dialogue" ? "lessons" : "today")}
+                style={{whiteSpace:"nowrap",flexShrink:0}}
             >
               <ArrowLeft />
               Thoát
@@ -272,12 +309,13 @@ export default function Prototype() {
               </div>
             </>
           )}
+          {(!focus||legacyStudy)&&<>
           <small className="mock">
             {page === "settings"
               ? account.status
               : lesson > lot.length
                 ? "Bản nháp"
-                : "Lô 1 · Nháp"}
+                : "Lô "+Math.ceil(lesson/5)+" · Nháp"}
           </small>
           <button className="current" onClick={() => open("Chọn bài")}>
             <BookOpen />
@@ -303,6 +341,7 @@ export default function Prototype() {
           >
             K
           </button>
+          </>}
         </header>
         <main
           data-screen={page}
@@ -310,6 +349,7 @@ export default function Prototype() {
           ref={main}
           key={account.profile + page + lesson}
         >
+          <PlaybackNotice />
           {page === "settings" ? (
             <DataSettings
               key={account.profile}
@@ -327,12 +367,21 @@ export default function Prototype() {
             <Denied resume={() => location.assign("/speaking")} />
           ) : (
             <>
-              <h1 className={["today","progress"].includes(page) ? "sr-only" : ""}>{name}</h1>
+              <h1
+                className={
+                  ["today", "progress"].includes(page) ? "sr-only" : ""
+                }
+              >
+                {name}
+              </h1>
               <ConnectionGate
                 online={
                   account.online ||
                   ![
                     "speaking",
+                    "stage",
+                    "skills",
+                    "pictures",
                     "reflex",
                     "dialogue",
                     "sounds",
@@ -345,9 +394,12 @@ export default function Prototype() {
               >
                 {lesson > lot.length &&
                 [
+                  ...(!legacyStudy ? ["reflex"] : []),
                   "grammar",
                   "vocab",
                   "reading",
+                  "stage",
+                  "skills",
                   "shadowing",
                   "speaking",
                   "free-talk",
@@ -359,6 +411,7 @@ export default function Prototype() {
                   </div>
                 ) : (
                   <Screen
+                    key={page+"-"+lesson}
                     go={go}
                     lesson={lesson}
                     pick={pick}
@@ -441,7 +494,8 @@ export default function Prototype() {
             <>
               <p>
                 Học liệu đang chờ duyệt. AI mặc định tắt. Bấm Space để nói, R để
-                nghe lại, Esc để hủy. Nút nghe dùng giọng Nhật của thiết bị.
+                nghe lại, Esc để hủy. Nút nghe ưu tiên MP3 có sẵn, rồi dùng
+                giọng Nhật của thiết bị. Bạn có thể chọn giọng trong Cài đặt.
               </p>
               <div className="row">
                 <Action asChild>
@@ -467,7 +521,13 @@ export default function Prototype() {
   );
 }
 
-const routine = ["shadowing", "reflex", "dialogue", "grammar", "free-talk"];
+const routine = [
+  "shadowing",
+  "reflex",
+  "dialogue",
+  ...(legacyStudy ? ["grammar"] : ["stage","skills"]),
+  "free-talk",
+];
 function Today({ go, lesson, account }) {
   const [time, setTime] = useState(() => {
     try {
@@ -480,12 +540,27 @@ function Today({ go, lesson, account }) {
   });
   const duration = account.info.preferences.dailyMinutes;
   useEffect(() => {
-    if (duration) setTime(duration);
+    if (duration || duration===0) setTime(duration);
   }, [duration]);
   const [stage, move] = useState(-1),
     [started, begin] = useState(0);
   const [queue, update] = useState(routine);
-  const items = queue.slice(0, time === 5 ? 2 : time === 10 ? 3 : 5);
+  const items = queue.slice(0, time === 5 ? 2 : time === 10 ? 3 : routine.length);
+  const resumeKey="today.v3."+account.profile+"."+lesson;
+  function resumePoint(){
+    try {
+      const point=JSON.parse(sessionStorage.getItem(resumeKey));
+      if(point?.time===time && point.items.join()===items.join() && point.stage>=0 && point.stage<items.length)return point.stage;
+    }catch{/* lưu trữ bị chặn */}
+    return 0;
+  }
+  useEffect(()=>{
+    if(legacyStudy||stage<0)return;
+    try{
+      if(stage>=items.length)sessionStorage.removeItem(resumeKey);
+      else sessionStorage.setItem(resumeKey,JSON.stringify({time,stage,items}));
+    }catch{/* chỉ giữ trong bộ nhớ */}
+  },[stage,time,resumeKey,items]);
   const recordedMs = (account.info.study?.history || [])
     .filter(
       (e) =>
@@ -508,20 +583,20 @@ function Today({ go, lesson, account }) {
           </p>
           <p>
             Đã thu khoảng {Math.round(recordedMs / 1000)} giây, gồm cả khoảng
-            nghỉ. Mục tiêu nói ít nhất {Math.ceil(time * 0.6)} phút.
+            nghỉ. {time>0 && <>Mục tiêu nói ít nhất {Math.ceil(time * 0.6)} phút.</>}
           </p>
           <p>Ngày mai hãy thử kể lại một câu vừa học.</p>
           <button onClick={() => move(-1)}>Về hôm nay</button>
         </div>
       );
-    const [label, , Activity] = pages[key];
+    const [label, , Activity] = screens[key];
     return (
       <ConnectionGate online={account.online}>
         <div className="study">
           <div className="between">
             <h2>
               {stage + 1}/{items.length} · {label} ·{" "}
-              {Math.round(time / items.length)} phút
+              {time?Math.round(time / items.length)+" phút":"Tự do"}
             </h2>
             <button onClick={() => move(-1)}>Thoát buổi</button>
             <Action
@@ -576,15 +651,15 @@ function Today({ go, lesson, account }) {
             onClick={() => {
               if (lesson > lot.length) return go("lessons");
               begin(Date.now());
-              move(0);
+              move(legacyStudy?0:resumePoint());
             }}
           >
             <Play />
-            Bắt đầu luyện nói
+            {!legacyStudy&&resumePoint()?"Tiếp tục luyện nói":"Bắt đầu luyện nói"}
             <ArrowRight />
           </Action>
           <span>
-            <Clock /> {time} phút
+            <Clock /> {time?time+" phút":"Tự do"}
           </span>
         </div>
       </section>
@@ -597,7 +672,7 @@ function Today({ go, lesson, account }) {
         </div>
         <p>Chọn thời lượng vừa với nhịp của bạn.</p>
         <div className="times">
-          {[5, 10, 30, 60].map((n, i) => (
+          {[5, 10, 30, 60,...(legacyStudy?[]:[0])].map((n, i) => (
             <button
               key={n}
               aria-pressed={n === time}
@@ -614,14 +689,14 @@ function Today({ go, lesson, account }) {
                 }
               }}
             >
-              <b>{["Ngày nhẹ", "Nhanh", "Chuẩn", "Sâu"][i]}</b>
-              <span>{n} phút</span>
+              <b>{["Ngày nhẹ", "Nhanh", "Chuẩn", "Sâu","Tự do"][i]}</b>
+              <span>{n?n+" phút":"Không giới hạn"}</span>
               {n === time && <Check />}
             </button>
           ))}
         </div>
         {items.map((id, i) => {
-          const [label, Icon] = pages[id];
+          const [label, Icon] = screens[id];
           return (
             <div key={id} className="task">
               <button onClick={() => go(id, true)}>
