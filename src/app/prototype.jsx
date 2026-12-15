@@ -1,5 +1,6 @@
 import { lot } from "./studio";
 import { Progress } from "./evidence";
+import { UserGuide } from "./user-guide";
 import {
   useAccount,
   Settings as DataSettings,
@@ -83,6 +84,7 @@ const pages = {
   notebook: ["Sổ tay", NotebookPen, Later, "Của tôi"],
   settings: ["Cài đặt", Settings, DataSettings, "Tài khoản"],
   progress: ["Tiến bộ", TrendingUp, Progress, "Của tôi"],
+  guide: ["Hướng dẫn sử dụng", BookOpen, UserGuide, "Của tôi"],
 };
 const screens = {
   ...pages,
@@ -246,7 +248,7 @@ export default function Prototype() {
             .map(([id, [label, Icon]]) => (
               <button
                 key={id}
-                aria-current={page === id ? "page" : undefined}
+                aria-current={page === id || (page === "stage" && id === "dialogue") ? "page" : undefined}
                 onClick={() => go(id)}
               >
                 <Icon />
@@ -259,19 +261,18 @@ export default function Prototype() {
   const themeLabel = dark ? "Bật nền sáng" : "Bật nền tối";
   const state = new URLSearchParams(location.search).get("state");
   return (
-    <div className={"ns shell" + (focus ? " focus" : "")}>
-      {!focus && (
+    <div className="ns shell">
         <aside className="rail">
           <Brand />
           <nav aria-label="Thanh bên">{nav()}</nav>
           <div className="foot">
             <button
-              title="Hướng dẫn"
-              aria-label="Hướng dẫn"
+              title="Trợ giúp nhanh"
+              aria-label="Trợ giúp nhanh"
               onClick={() => open("Hướng dẫn")}
             >
               <HelpCircle />
-              Hướng dẫn
+              Trợ giúp nhanh
             </button>
             <button
               title="Cài đặt"
@@ -284,11 +285,11 @@ export default function Prototype() {
             <small>{account.status}</small>
           </div>
         </aside>
-      )}
       <div className="workspace">
         <header className="bar">
           {focus ? (
             <button
+              className="exit-practice"
               onClick={() => go(page === "dialogue" ? "lessons" : "today")}
                 style={{whiteSpace:"nowrap",flexShrink:0}}
             >
@@ -309,7 +310,6 @@ export default function Prototype() {
               </div>
             </>
           )}
-          {(!focus||legacyStudy)&&<>
           <small className="mock">
             {page === "settings"
               ? account.status
@@ -341,7 +341,6 @@ export default function Prototype() {
           >
             K
           </button>
-          </>}
         </header>
         <main
           data-screen={page}
@@ -423,7 +422,6 @@ export default function Prototype() {
           )}
         </main>
       </div>
-      {!focus && (
         <nav className="bottom" aria-label="Điều hướng chính">
           {[
             ["today", "Hôm nay", Sun],
@@ -438,7 +436,7 @@ export default function Prototype() {
                 id === page ||
                 (id === "practice" && group === "Luyện nói") ||
                 (id === "more" &&
-                  ["grammar", "vocab", "reading", "notebook"].includes(page))
+                  ["grammar", "vocab", "reading", "notebook","guide","settings"].includes(page))
                   ? "page"
                   : undefined
               }
@@ -449,7 +447,6 @@ export default function Prototype() {
             </button>
           ))}
         </nav>
-      )}
       <dialog
         ref={dialog}
         aria-labelledby="dialog-title"
@@ -501,6 +498,7 @@ export default function Prototype() {
                 <Action asChild>
                   <a href="/mic-test">Thử micro thật</a>
                 </Action>
+                <button onClick={() => go("guide")}>Hướng dẫn sử dụng</button>
                 <button onClick={theme}>{themeLabel}</button>
               </div>
             </>
@@ -509,7 +507,7 @@ export default function Prototype() {
               {nav(menu === "Luyện nói")}
               {menu === "Thêm" && (
                 <>
-                  <button onClick={() => open("Hướng dẫn")}>Hướng dẫn</button>
+                  <button onClick={() => open("Hướng dẫn")}>Trợ giúp nhanh</button>
                   <button onClick={() => go("settings")}>Cài đặt</button>
                 </>
               )}

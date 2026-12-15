@@ -1,5 +1,7 @@
 # Trạng thái FINAL v3 · 15/12/2026
 
+Sau bản phát hành 9ae7333, bản làm việc giữ thanh điều hướng trên màn luyện và thêm /guide dưới Tiến bộ. Kiểm bằng node scripts/check-navigation.mjs sau build. Thay đổi điều hướng chưa phát hành.
+
 [Bảng nghiệm thu](../audit/FINAL_CONFORMANCE.md) có 197/492 dòng đủ bằng chứng, 277 dòng còn thiếu hoặc chưa kiểm đủ và 18 dòng chờ người. Xem [thống kê theo phase](../audit/v3/coverage.json) và [việc cần thử](../audit/OWNER_CHECKS.md). Chưa nghiệm thu toàn bộ P0–P9.
 
 [Kiểm tra âm thanh](../audit/AUDIO-2026-12-15.md) ghi kết quả 2.488 MP3 và phiên 30 phút. Người dùng đã thu được giọng của mình. Chưa xác nhận Whisper. Bản sửa ở máy, chưa phát hành.

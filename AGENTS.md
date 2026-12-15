@@ -48,6 +48,7 @@ npm.cmd run test:rls   # PostgreSQL cục bộ, auth giả lập
 - Reducer thuần, tất định. Test viết trước cho logic thuần (chấm độ trễ, FSRS, parser, validator, reducer).
 
 ## Phase hiện tại
+Giữ thanh bên khi luyện trên desktop và thanh dưới trên mobile. Khi thêm màn hình, cập nhật src/app/user-guide.jsx và kiểm tra node scripts/check-navigation.mjs sau build.
 15/12/2026 · Sau sửa phát âm thanh, kiểm tra bản build bằng node scripts/check-audio.mjs và node scripts/audio-coverage.mjs --complete. Đọc audit/AUDIO-2026-12-15.md. Không bỏ public/audio/speaking khi đóng gói.
 15/12/2026 · FINAL v3 · P9 hồi quy và nghiệm thu. [Đặc tả](docs/MASTER_PROMPT.md) trùng tệp FINAL ở gốc. Đọc [STATE](docs/STATE.md), [quyết định](docs/DECISIONS.md), [nguồn](docs/SOURCES.md) và [kiểm thủ công](audit/OWNER_CHECKS.md). Chưa có ủy quyền đưa bản này lên GitHub/Vercel.
 

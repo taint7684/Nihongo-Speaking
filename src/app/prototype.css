@@ -238,9 +238,6 @@ body:has(.ns) {
   grid-template-columns: 232px minmax(0, 1fr);
   min-height: 100dvh;
 }
-.ns.shell.focus {
-  grid-template-columns: 1fr;
-}
 .ns .rail,
 .ns .bar,
 .ns .bottom {
@@ -1314,4 +1311,26 @@ body:has(dialog[open]) {
   .ns .split > .box + .box {
     margin-top: 0;
   }
+}
+
+.ns .user-guide {max-width: 850px; margin-inline: auto; display: grid; gap: 12px; min-width: 0;}
+.ns .user-guide .box {margin: 0; min-width: 0;}
+.ns .guide-start {background: var(--wash);}
+.ns .guide-start p {margin: 8px 0 16px;}
+.ns .guide-search {display:flex; align-items:center; gap:10px; padding:0 14px; border:1px solid var(--line); border-radius:12px; background:var(--panel); color:var(--jade);}
+.ns .guide-search input {min-width:0; width:100%; min-height:48px; border:0; background:transparent; padding:0;}
+.ns .user-guide details.guide-topic.box {padding: 0 18px; margin:0;}
+.ns .guide-topic summary {list-style:none; display:flex; align-items:center; justify-content:space-between; cursor:pointer; padding:14px 6px; gap:12px;}
+.ns details.guide-topic summary::after {content:none;}
+.ns .guide-topic summary::-webkit-details-marker {display:none;}
+.ns .guide-topic summary small {display:block; margin-top:3px; color:var(--muted-ink); font-size:14px;}
+.ns .guide-topic summary svg {color:var(--jade); flex-shrink:0;}
+.ns .guide-topic[open] summary svg {transform:rotate(180deg);}
+.ns .guide-topic ol {list-style:decimal; padding:12px 0 0 23px; border-top:1px solid var(--line);}
+.ns .guide-topic li {padding-left:5px; margin-bottom:12px; line-height:1.65;}
+.ns .guide-topic li::marker {font-weight:700; color:var(--jade);}
+.ns .guide-topic button {margin:0 0 16px; color:var(--jade);}
+@media (max-width: 520px) {
+  .ns .bar:has(.exit-practice) .mock {display:none;}
+  .ns .bar .exit-practice {margin-right:auto;}
 }
